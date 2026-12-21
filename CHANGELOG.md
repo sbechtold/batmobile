@@ -1,5 +1,9 @@
 # Change record
 
+## V84 · Continuous spine arcs
+
+Revised the height of all four outer ridges, retaining the V83 plan coordinates. Compared measured ridge traces with single-arc guides, checked reflection and local intersections. See [results](evidence/v84-ribs.txt) and [study limitations](cad/study84/README.md). No mechanical changes.
+
 ## V83 · Local fin corrections
 
 Tapered the lowest rib along the fender and changed the rounded crown end to a short bevel. The middle band matches V82 exactly. No mechanical changes. See [checks](evidence/v83-ribs.txt) and [study limitations](cad/study83/README.md).

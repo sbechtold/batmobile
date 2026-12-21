@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V84 · One arc per spine
+
+Use a single concave-down parabola for each outer ridge in the XZ projection. Only the upper surface of the crown gets a bevel. Keep V83 plan coordinates. Compare the mesh edge crossings with each guide and preserve four distinct trailing peaks. See [measurements](../evidence/v84-ribs.txt).
+
 ## V83 · Fin end conditions
 
 Start from V82. Carry the low fold along the fender into one tapered point. Keep the top ridge nearly level through X 109 mm before an abrupt bevel. Preserve the middle spines and the intervening shell at Z 35.9–48 mm exactly. Keep the XZ mirror. See [measurements](../evidence/v83-ribs.txt).
