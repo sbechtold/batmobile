@@ -1,6 +1,14 @@
 # 13 · Rear axle
 
-## V30 current design
+## Hex B production update
+
+86 long, 4.00 across flats, track 78, Z15.125. Two 11.75 outer spacers. [Assembly](../print/hex-b/PRINT.md) · [CAD and checks](../cad/hex-b/README.md)
+
+---
+
+**Previous configurations follow for reference.**
+
+## V30 history
 
 Retain the 92 shaft, track 78 and Z15.125. New front center is 2.125 lower.
 

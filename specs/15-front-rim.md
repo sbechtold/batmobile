@@ -1,6 +1,14 @@
 # 15 · Front rim
 
-## V30 current design
+## Hex B production update
+
+Two common 19.5 rims, 12 deep Hex B sockets, M2×6 end screws with 4.4 × 2.3 head pockets. Keep front tires. [Assembly](../print/hex-b/PRINT.md) · [CAD and checks](../cad/hex-b/README.md)
+
+---
+
+**Previous configurations follow for reference.**
+
+## V30 history
 
 Fit two V29 keyed PETG rims at Y ±34, Z13, each with the V30 front tire.
 

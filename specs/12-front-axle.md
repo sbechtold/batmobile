@@ -1,6 +1,14 @@
 # 12 · Front axle
 
-## V30 current design
+## Hex B production update
+
+76 long, 4.00 across flats, track 68, Z13. Two 9.75 outer spacers. Center before tightening the hub. [Assembly](../print/hex-b/PRINT.md) · [CAD and checks](../cad/hex-b/README.md)
+
+---
+
+**Previous configurations follow for reference.**
+
+## V30 history
 
 Retain the 82 shaft, track 68 and V23 socket series. Install at Z13, 2.125 below V28.
 

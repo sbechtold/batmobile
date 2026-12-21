@@ -1,6 +1,14 @@
 # 11 · Axle bearings and slots
 
-## V33 current design
+## Hex B production update
+
+Retain 5.50 front and 5.20 rear bearing bores. Hex corners span 4.619. Outer sleeves leave 0.25 per side nominal. [Assembly](../print/hex-b/PRINT.md) · [CAD and checks](../cad/hex-b/README.md)
+
+---
+
+**Previous configurations follow for reference.**
+
+## V33 history
 
 Keep chassis bearings. Provide 7.1 mm open shell slots, wheel radii plus 1.28 mm and vertical drop access.
 

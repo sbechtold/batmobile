@@ -1,6 +1,14 @@
 # 24 · Front bi-cone gear
 
-## V30 current design
+## Hex B production update
+
+Keep V8 teeth and nominal gear position. Add 4.80 hub opposite the pinion with radial M2×2 headless screw into 1.65 pilot, 4.30 across flats through socket, 2.94 thrust spacer on the steep side. Check axial float and eccentricity. [Assembly](../print/hex-b/PRINT.md) · [CAD and checks](../cad/hex-b/README.md)
+
+---
+
+**Previous configurations follow for reference.**
+
+## V30 history
 
 Keep the existing cross and tooth profiles on the 82 shaft at Z13. Turn the steep face toward the compound drive and hand-test mesh.
 

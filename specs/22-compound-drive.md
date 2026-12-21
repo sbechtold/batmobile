@@ -1,6 +1,14 @@
 # 22 · Compound drive
 
-## V30 current design
+## Hex B production update
+
+Compound assembly unchanged. Verify mesh by hand after seating the hub screw. [Assembly](../print/hex-b/PRINT.md) · [CAD and checks](../cad/hex-b/README.md)
+
+---
+
+**Previous configurations follow for reference.**
+
+## V30 history
 
 Translate the original compound gear by +3 in Z from its legacy datum. Tooth geometry and front drive ratio are unchanged.
 

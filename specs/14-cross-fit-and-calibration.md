@@ -1,6 +1,14 @@
-# 14 · Cross fit and calibration
+# 14 · Hex fit and calibration
 
-## V30 current design
+## Hex B production update
+
+Sample A was too tight. B slid through and was selected for screw retention. Both shaft profiles are 4.00 across flats, sockets 4.30. End pilots 1.65 × 5.50. Verify grip and rotational play on printed parts. [Assembly](../print/hex-b/PRINT.md) · [CAD and checks](../cad/hex-b/README.md)
+
+---
+
+**Previous configurations follow for reference.**
+
+## V30 history
 
 Reuse the V29 rim and V23 calibration series across both tracks. Only the front TPU tire changes in the wheel set.
 

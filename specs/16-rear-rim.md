@@ -1,6 +1,14 @@
 # 16 · Rear rim
 
-## V30 current design
+## Hex B production update
+
+Use the same screw-retained wheels on both axles. Retain six keys and vents. 2.30 clearance through the 1.70 web, 4.30 across flats, 12 deep. Keep rear tires. [Assembly](../print/hex-b/PRINT.md) · [CAD and checks](../cad/hex-b/README.md)
+
+---
+
+**Previous configurations follow for reference.**
+
+## V30 history
 
 Same four V29 rims with 19.5 flange, 18.1 barrel, six keys and 16 width. Pair the rear with V29 tires at Y ±39, Z15.125.
 

@@ -1,5 +1,9 @@
 # Change record
 
+## Hex B screw-retained drive
+
+B slid through the user test. Preserve the 4.30 socket and 4.00 shaft. Recess four M2×6 wheel screws and locate the bi-cone with an M2×2 set screw. [Assembly](print/hex-b/PRINT.md). Preserved wheel and tooth exteriors, 68/78 tracks and M2 chassis. Seven valid single solids and closed connected meshes. Checked axle fit, spacer and hub clearance, driver access, screw seats and both archives. Printed pilots, tooth mesh, axial play and under-load drive remain untested.
+
 ## V40 · head-on intake study
 
 Specs 02–04. Lowered the study cavity locally. Extended the round barrel, separated the wing contours and raised the smaller rotor. Maximum upper silhouette change from V39 is 0.15 mm at 0.25 mm sampling. The wheelbase and nose overhang are unchanged. The reference camera is approximate. The production plate still interferes and the fine vanes have not been print-tested.

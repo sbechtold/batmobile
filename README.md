@@ -4,7 +4,7 @@
 
 Use **V36 shell and V30 chassis with direct M2 strap pilots**, two 26 mm front tires, two 30.25 mm rear tires and four common 19.5 mm rims. [Print guide](cad/wing36/PRINT.md) · [Rebuild](cad/wing36/README.md).
 
-[25 active specs and one retired](specs/README.md) · [Change history](CHANGELOG.md) · [Fit instructions](cad/matched23/README.txt) · [Update rules](AGENTS.md)
+[25 active specs and one retired](specs/README.md) · [Change history](CHANGELOG.md) · [Fit instructions](print/hex-b/PRINT.md) · [Update rules](AGENTS.md)
 
 ![V36 side profile and assembly](evidence/Batmobile-V36-preview.jpg)
 
@@ -29,18 +29,18 @@ On Windows use `py -3.12` and activate with `.venv\Scripts\Activate.ps1`. The cu
 
 Use the updated [chassis STL](print/direct-m2/Batmobile-Chassis-M2.stl) or [STEP](print/direct-m2/Batmobile-Chassis-M2.step) in place of the old insert plate. Only the four shell mounts use inserts. Rebuild the plate alone with `python cad/direct-m2/build.py` after generating the V30 STEP. The V36 packaging script uses the checked-in direct M2 models.
 
-Use the [V36 print list](cad/wing36/PRINT.md). V30 through V35 owners need only the shell. V29 owners need the new body, chassis and two front tires. Keep the 82 and 92 mm shafts and drive parts.
+Use the [V36 print list](cad/wing36/PRINT.md). Use the [Hex B kit](print/Batmobile-Hex-B.zip) for both axles, four rims, spacers and front bi-cone. Keep the compound gear and tires. [Rebuild the drive](cad/hex-b/README.md).
 
 ## Assembly checks
 
 1. Test the chosen shafts through the bearings and hubs. Snap tires over the aligned rim keys. Confirm assembled diameters of 26 mm front and 30.25 mm rear.
-2. Lower the compound gear into the open cradle and fit the flat cover with four M2×6 screws. Slide the front shaft through the bearing, bi-cone and opposite bearing. Point the short steep bevel toward the compound pinion. Keep power disconnected and turn the assembly by hand.
+2. Lower the compound gear into the open cradle and fit the flat cover with four M2×6 screws. Install the thrust spacer, hex drive and recessed fasteners per the [assembly guide](print/hex-b/PRINT.md). Point the short steep bevel toward the compound pinion. Keep power disconnected and turn the assembly by hand.
 3. Fit the motor with its original pinion, the two forward clips and the rear strap. Check flange clearance. Mount the 9 V battery with two bridges and fit the switch with direct-thread M2 screws. Check actual fastener lengths, insert fit, voltage compatibility and wire clearance.
 4. Center the axles, set tracks and check tire rotation. Lower the shell vertically and secure it from below with four recessed M2×6 screws. See [body fasteners](specs/10-body-screws-and-insert-seats.md). Check that the car rolls straight before applying power.
 
 ## How the source fits together
 
-- [V23 generator](cad/matched23/generate.py) takes three STEP inputs, preserves the external geometry and cuts a common cross. The previous rim and gear scripts explain how to change the exteriors. If changing a parent part, explicitly refresh its STEP input here. The gear input uses assembly coordinates.
+- Historical [V23 generator](cad/matched23/generate.py) takes three STEP inputs, preserves the external geometry and cuts a common cross. The previous rim and gear scripts explain how to change the exteriors. If changing a parent part, explicitly refresh its STEP input here. The gear input uses assembly coordinates.
 - [V14 chassis](cad/rev7/front-bore-v14/fix_front_bores.py) applies the front bearing cut to the saved [nose revision](cad/rev7/nose-v12). [V7 construction](cad/rev7/build.py), [drop-in clearance](cad/rev7/drop-in-v9), [column and cover cleanup](cad/rev7/cleanup-v10) and [sliver removal](cad/rev7/sliver-v11) document earlier operations. Changes to an upstream operation require refreshing downstream STEP inputs.
 - [V24 fin roots](cad/detail24/bridge.py) join both slots in Blender. [Relief](cad/detail24/sculpt.py) applies the details to the V22 assembly. The shell job keeps the V22 parent in build for comparison. V25 adds the front rotor, hood, roof and side intake changes. V26 rounds the hood and arcs the rear deck. Use V26 as input to V28. [Validation and preview instructions](cad/detail26/README.md).
 - [V22 hood](cad/rev7/hood-v22/reshape.py) uses the V21 export mask and a split, compressed V21 geometry checkpoint. [Checkpoint utility](tools/checkpoint.py) restores ordered triangles and vertices. VTK regenerates normals. The [original Blender control model](cad/rev4-input/batmobile-v3-exterior.blend) is V3. Later shell edits are scripted. Blender 4.3.2 was used for the preview. The final shell is a mesh.
