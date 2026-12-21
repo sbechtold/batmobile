@@ -1,6 +1,12 @@
 # 01 · Assembly and datums
 
-## V35 current design
+## V36 current design
+
+Fit the V36 body over the unchanged V30 plate and staggered tires. Preserve the four mounting seats and 139 mm wheelbase.
+
+[Generation and checks](../cad/wing36/README.md)
+
+## V35 history
 
 Use the V35 shell on the original V30 chassis and existing staggered wheels.
 

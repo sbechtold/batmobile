@@ -1,6 +1,12 @@
 # 05 · Cockpit and roof intake
 
-## V35 current design
+## V36 current design
+
+Set the center glass transition to X −23.65 at hood height. Blend the lower windshield into the shallow shoulder minimum. Retain the split panes and roof scoop.
+
+[Generation and checks](../cad/wing36/README.md)
+
+## V35 history
 
 Start the center windshield at X −24.8 at the hood datum and wrap it farther back on each side. Shape the lower edge on the rising glass. Retain two panes and the upper scoop.
 

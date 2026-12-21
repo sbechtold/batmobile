@@ -1,6 +1,12 @@
 # 03 · Hood and front fenders
 
-## V35 current design
+## V36 current design
+
+Hold the level crown at 36.95 above road and bring the wheel shoulder just above it at X −72.12. Keep the shoulder within 0.5 of crown height at X −24. Measure X −84 through −27 at Y 2. The fender panels follow the new shoulders.
+
+[Generation and checks](../cad/wing36/README.md)
+
+## V35 history
 
 Hold a level 36.95 mm longitudinal crown datum above road. Keep transverse rounding and a recessed center seam. Check height range on a line at Y = 2, X −90 to −27 mm.
 

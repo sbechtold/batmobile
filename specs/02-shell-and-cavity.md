@@ -1,6 +1,12 @@
 # 02 · Shell and cavity
 
-## V35 current design
+## V36 current design
+
+Maintain the equipment envelope. The high strap pocket spans X −19.44 to −10.56. Check vertical installation with the motor, straps and clips.
+
+[Generation and checks](../cad/wing36/README.md)
+
+## V35 history
 
 Keep the original plate, arched interior and seats. Contour the motor ceiling below the level hood. The high bridge sits beneath the windshield.
 

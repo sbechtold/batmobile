@@ -1,6 +1,12 @@
 # 07 · Rear fins
 
-## V35 current design
+## V36 current design
+
+Keep the V35 swept wing, scallops and cant. Taper the four ribs in both width and relief to points toward the root. Peak relief stays at 0.55 for the upper rib and 0.49 for the others.
+
+[Generation and checks](../cad/wing36/README.md)
+
+## V35 history
 
 Use one canted, continuous web per wing. Model raised ribs along the surface spreading from a common root toward the four points. Relief per rib is 0.49 to 0.55 mm per face at full strength. Do not use transverse plates.
 

@@ -1,6 +1,12 @@
 # 04 · Nose and turbine
 
-## V35 current design
+## V36 current design
+
+Set inlet lip X to −99.5 + 0.68 × (Z − 18.9), sweeping the top back into the ramp. Preserve the rotor and backing.
+
+[Generation and checks](../cad/wing36/README.md)
+
+## V35 history
 
 Round the top of the inlet housing into the level hood. Keep the V34 rotor, lip angle and tapered center.
 

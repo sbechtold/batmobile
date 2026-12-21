@@ -1,5 +1,13 @@
 # Change record
 
+## V36 · fender crest, windshield base and wing ribs
+
+Specs 01–05 and 07. Crown relative to the front fender changed from +4.33 to −0.36 mm. The windshield now meets the shoulder near its minimum. The lip sweeps back and the wing ribs taper into the web. The unchanged motor and mounts put the hood about 3 mm above the length-scaled photograph. The second registration uses wheel centers and gives a larger offset. Neither corrects lens distortion.
+
+One connected shell with no open or nonmanifold edges. Nominal drop and seat checks passed. Physical assembly, rib resolution, global wall thickness and support removal still need testing. The chassis and drivetrain are unchanged.
+
+[Views](evidence/Batmobile-V36-preview.jpg) · [Angles](evidence/Batmobile-V36-angles.jpg) · [Sections](evidence/v36-profiles.txt) · [Photo samples](evidence/v36-outlines.txt) · [Clearances](evidence/v36-fit.txt) · [Hashes](evidence/v36.sha256)
+
 ## V35 · level hood and wing membranes
 
 Specs 01–05 and 07. The level crown meets a forward-shifted windshield over the motor bridge. Continuous fins carry shallow ribs from the root to a scalloped edge. Shell dimensions are 234.86 × 97.22 × 53.70 mm. Same V30 running gear and angled side ducts. Sampled clearance and seat checks passed. The shell has one connected region with no open or nonmanifold edges. Actual print, uniform wall thickness and support removal remain unverified.

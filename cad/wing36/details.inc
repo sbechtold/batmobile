@@ -1,0 +1,90 @@
+if(details){
+ // Deep turbine throat. Vanes stand proud of a continuous backing disc.
+ if(x<-84 && y<17){
+  double rr=len(y,z-20.4);
+  d=max(d,-join(r-13.45,x+87.2+3.1*ease((12-z)/4),1.2));
+  d=min(d,len(r-14.43,lipX-.53)-.96);
+  d=min(d,max(x+86.5,max(-89.8-x,rr-10.25)));
+  d=min(d,len(rr-9.98,x+89.84)-.54);
+  if(rr<10.1){
+   double slot=abs(sin(18*atan2(y,z-20.4)))*rr/18;
+   d=min(d,max(slot-.30,abs(x+90.1)-.73));
+  }
+  d=min(d,max(rr-4.1,abs(x+90.2)-2.25));
+  d=min(d,(len(len(y,(z-20.4)*.89),(x+92.2)*.265)-3.28));
+ }
+ if(x<-87 && y>16){
+  double lip=join(side-.64,abs(z-4.75)-1.35,.8);
+  d=min(d,max(lip,max(17-y,max(-117.45-x+.033*sq(y-21),x+87.7))));
+ }
+ if(x<-89 && y>16){
+  d=max(d,-max(box(y-23.4,z-8.1,5.9,1.65,1),x+111.6));
+  for(int n=0;n<3;n++)
+   d=max(d,-max(box(x+105-4*n+.65*(z-11),z-11,1,3.85,.85),-side-2.4));
+ }
+ // Separate glass recesses follow the same canopy skin
+ if(x>-29 && x<29 && z>31){
+  double mask=join(1.12-y,x-21+.38*(z-40),2);
+  mask=join(mask,max(37.46-.0008*y*y-.35*ease((x+19)/22)-z,z-roof+1.3+.003*y*y),2);
+  mask=join(mask,abs(glass)-2.15,1);
+  d+=.65*ease((.46-mask)/.86)*ease((z-31)/2);
+  double scoop=box(y,z-50.52,13.6-.46*(z-51),2.05,1.91);
+  d=max(d,-join(scoop,x-32,1.15));
+ }
+ if(x<-20 && x>-99 && z>25){
+  double door=box(x+58,y-(29.3-3.9*ease((x+70)/32)),18.3,4.0,4.1);
+  d+=.68*ease((.63-abs(door))/.45)*ease((z-26)/3);
+  if(abs(y-27.2)<2.9 && abs(x+52)<5.9)
+   d=max(d,-max(abs(remainder(x+52,1.95))-.50,ftop-z-1.45));
+  if(x>-83 && x<-25)d+=.38*ease((.77-y)/.56)*ease((z-27)/4);
+ }
+ // Duct, exposed pump, ribbed coupler, pipes and access panel
+ if(x>-54 && x<50 && y>25){
+  // Forward-looking ducts in mirrored local coordinates.
+  double angle=.53, sn=sin(angle), cs=cos(angle);
+  double along=(y-36.55)*cs-(x-12)*sn;
+  double across=(x-12)*cs+(y-36.55)*sn;
+  double rr=len(across,z-14.15);
+
+  if(x>-32 && x<-16 && z>18)d+=.58*ease((.64-abs(box(x+24,z-22,5.5,3.3,1.5)))/.56)*ease((y-26)/3);
+  double panel=box(x+41,z-21.8,9.4,2.75,1);
+  if(panel<0)d=max(d,-max(panel,-side-1.2));
+  double pipe=box(x+22,z-10.6-.17*(x+22),23,2.16,2);
+  if(x<3){
+   for(int n=0;n<3;n++) d=min(d,max(abs(x+31+6*n)-.55,len(z-10.6-.17*(x+22),side)-2.52));
+   d=min(d,max(pipe,abs(side)-1.37));
+   if(abs(x+19)<4.15)
+    d=min(d,max(abs(z-11.15)-3.1,abs(side)-1.75-.48*cos(4*x)));
+   double tube=abs(z-6.8-.03*(x+10));
+   d=min(d,max(abs(x+12)-15,len(tube,side-.2)-1.1));
+   d=min(d,max(len(x+3.6,z-14.6)-3.5,abs(side)-1.75));
+   d=min(d,max(len(x+3.6,z-14.6)-1.45,abs(side)-2.65));
+  }
+  if(x>25 && x<43){
+   for(int n=0;n<6;n++)
+    d=max(d,-max(box(x-34+.32*n,z-7-3.5*n,6.5,1.11,1),-side-2.25));
+  }
+  double fairing=join(rr-10.08,max(along,27-y),1.1);
+  d=blend(d,fairing,2.9);
+  d=max(d,-join(rr-8.79,join(-11.7-along,27.4-y,5.4),1.7));
+  d=min(d,len(rr-9.39,along)-.66);
+ }
+ if(x>58){
+  if(x<88 && y>3 && y<15 && z>28){
+   double l=box(x-72-.021*y*y,y-9,9,5.9,1.2);
+   if(l<0)d=max(d,-max(abs(remainder(x-72-.021*y*y,3.25))-.83,roof+5.8*(1-ease((x-30)/74))-.007*y*y-z-2));
+  }
+  if(x>94){
+   double jet=len(y,z-15.4);
+   d=blend(d,max(jet-10.4,abs(x-105)-5.7),1.4);
+   d=max(d,-max(jet-8.4,105-x));
+   d=min(d,len(jet-9.6,x-110.5)-.91);
+   d=min(d,max(jet-5.2,abs(x-105.2)-1));
+   double light=min(len(y-36.8,z-14)-3.3,len(y-36.8,z-7.7)-2.27);
+   d=min(d,max(light,abs(x-105.8)-1.9));
+   double exhaust=len(abs(y-18.6)-3.65,z-6.5);
+   d=min(d,max(exhaust-2.55,abs(x-106)-4));
+   d=max(d,-max(exhaust-1.43,105.2-x));
+  }
+ }
+}

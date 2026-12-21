@@ -1,0 +1,30 @@
+Body 35 X and crown height in mm [[-84.     36.936]
+ [-78.     36.932]
+ [-72.     36.932]
+ [-66.     36.932]
+ [-60.     36.932]
+ [-54.     36.932]
+ [-48.     36.932]
+ [-42.     36.932]
+ [-36.     36.932]
+ [-30.     36.932]]
+Total rise, mm -0.0033
+Full elevation range, mm 0.0038
+Fender height at front axle 32.605125427246094
+Outer shoulder near windshield 32.0588264465332
+Crown minus front fender 4.326915740966797
+Body 36 X and crown height in mm [[-84.     36.936]
+ [-78.     36.932]
+ [-72.     36.932]
+ [-66.     36.932]
+ [-60.     36.932]
+ [-54.     36.932]
+ [-48.     36.932]
+ [-42.     36.932]
+ [-36.     36.932]
+ [-30.     36.932]]
+Total rise, mm -0.0041
+Full elevation range, mm 0.0041
+Fender height at front axle 37.292694091796875
+Outer shoulder near windshield 37.067344665527344
+Crown minus front fender -0.3606529235839844
