@@ -1,5 +1,9 @@
 # Change record
 
+## V86 full car and exterior print proof
+
+Rendered six complete views and rebuilt the body as an independent visual proof. Reopened the reduced STL and verified one closed region, positive volume and no degenerate triangles. The simplified underside has no mounting seats. The printable appearance, support removal and equipment fit remain untested. Production files are unchanged. See [checks](evidence/v86-proof.txt).
+
 ## V86 · Outer rear wheel opening
 
 Revised the rear lip and shoulder only. The minimum sampled upper gap in the outer band rose from 1.27 to 1.64 mm with the same 30.25 mm tires. Both tires retained coverage. Reflection and protected vertex checks passed. No new local intersection pairs appeared. The 14 inherited underside pairs, open edges and inner wheel clearance still require work before print testing. See [checks](evidence/v86-arch.txt) and [generator](cad/study86/README.md).

@@ -1,5 +1,9 @@
 # 02 · Shell and cavity
 
+## V86 exterior proof derivative
+
+For slicer inspection only. Preserve V86 as the source. Mirror the sampled body across XZ. Cut a 42 mm wide underside opening from X −80 to 83 with an arched ceiling up to Z23 in assembly space. Relieve the wheel pockets to radii 13.9 and 16.05 mm for the front and rear respectively, with 7 mm nominal bottom-open axle slots. Rebase to Z0 after meshing. Dimensions are nominal before smoothing. No fastener or motor interface is specified for this proof. [Build procedure](../cad/review86/README.md)
+
 ## V86 exterior study · Rear wheel arch
 
 Keep the V85 fin, tire placement and deep pocket. Limit the contour change to a radius below 23.8 mm about the rear axle in XZ and absolute Y greater than 38 mm. Mirror across XZ. Retain a narrow rolled lip, a continuous shoulder and gently rounded ends at the sill. Check at least 0.25 mm of overhead cover outboard of each rear tire and preserve the sampled minimum upper clearance. This study does not change the production shell or cavity. See [procedure](../cad/study86/README.md).
