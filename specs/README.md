@@ -1,5 +1,9 @@
 # Component specifications
 
+## V97 • 5 mm ride height
+
+Use V97 for current rear drive. Earlier ride heights are historical. [Printing](../cad/ride97/PRINT.md) · [Clearances](../cad/ride97/CLEARANCE.md) · [Evidence](../evidence/v97-ride.txt)
+
 [V95 rear drive](../cad/rwd95/PRINT.md) supersedes front-drive specifications for this build. Component IDs stay fixed, including 24 for the 18T now on the rear axle.
 
 All dimensions are in millimeters. The V36 baseline uses a V36 shell and flush split bearing plate, Hex B rims, V30 front and V29 rear tires and 4.00/4.30 mm Hex B interfaces. Earlier scripts document how features were built. Follow the current parts list in the [project guide](../README.md).

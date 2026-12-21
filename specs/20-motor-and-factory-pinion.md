@@ -1,5 +1,9 @@
 # 20 · Motor and factory pinion
 
+## V97 • 5 mm ride height
+
+Motor stays at road Z24.125, nominal bridge gap to shell 2.62. [Printing](../cad/ride97/PRINT.md) · [Clearances](../cad/ride97/CLEARANCE.md) · [Evidence](../evidence/v97-ride.txt)
+
 ## V95 rear drive
 
 Motor points aft along +X at Y −3 Z24.125. Verify actual factory pinion. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)

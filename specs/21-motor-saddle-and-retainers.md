@@ -1,5 +1,9 @@
 # 21 · Motor saddle and retainers
 
+## V97 • 5 mm ride height
+
+Mount feet stay at Z22.625. Shortened supports retain the direct screw pilots. [Printing](../cad/ride97/PRINT.md) · [Clearances](../cad/ride97/CLEARANCE.md) · [Evidence](../evidence/v97-ride.txt)
+
 ## V95 rear drive
 
 Bridge X9.76 and opposing retainers X33.76, direct pilots at Y −20 and 14. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)

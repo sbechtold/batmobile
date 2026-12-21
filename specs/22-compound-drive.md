@@ -1,5 +1,9 @@
 # 22 · Compound drive
 
+## V97 • 5 mm ride height
+
+Keep V95 gears at original road coordinates. Upper floor relief under spur to Z7.5. [Printing](../cad/ride97/PRINT.md) · [Clearances](../cad/ride97/CLEARANCE.md) · [Evidence](../evidence/v97-ride.txt)
+
 ## V95 rear drive
 
 Use V95 10T max OD 8.10 with unchanged 11T spur. Compound Y4.80161 Z15.125. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)

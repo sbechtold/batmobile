@@ -1,0 +1,3 @@
+# V97 • 5 mm rear-drive chassis
+
+Start from GitHub sbechtold/batmobile main input 648712c364203ed780c728866efad782579feb0c plus cad/ride97. Use the verified Batmobile-V95-complete.zip at repository root. Rebuild in a clean checkout using sh cad/ride97/run.sh. Requires CadQuery, manifold3d 4, NumPy, VTK, Blender 4.3 and ImageMagick. Input ZIP SHA-256 0eebce67992a475b4a5281064392e6f97419670d2b0e787db49bfa1fc745f0d0. V96 riser and V95 gear train are retained. Read PRINT.md, DRIVE.md in the package, and CLEARANCE.md for physical checks. Print only the new chassis if you already have the V95 assembly and V96 riser. A separate reduced section is supplied for bench testing.

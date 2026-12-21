@@ -1,5 +1,9 @@
 # 24 · Front bi-cone gear
 
+## V97 • 5 mm ride height
+
+Output gear pocket floor Z7.8. Same 18T and locator. [Printing](../cad/ride97/PRINT.md) · [Clearances](../cad/ride97/CLEARANCE.md) · [Evidence](../evidence/v97-ride.txt)
+
 ## V95 rear drive
 
 Move wide10 18T to rear axle, hub toward negative Y, headless M2×3 locator. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)

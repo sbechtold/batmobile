@@ -1,5 +1,9 @@
 # 25 · Battery tray and straps
 
+## V97 • 5 mm ride height
+
+Battery rests at Z8.5, strap seats Z17. [Printing](../cad/ride97/PRINT.md) · [Clearances](../cad/ride97/CLEARANCE.md) · [Evidence](../evidence/v97-ride.txt)
+
 ## V95 rear drive
 
 Body 51 × 26 × 17 centered X −27.24. Strap centers −43.24 and −11.24. Verify terminals. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)

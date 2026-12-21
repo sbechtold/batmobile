@@ -1,5 +1,9 @@
 # 1989 Batmobile · motorized print project
 
+## V97 • 5 mm ride height
+
+Use V97 chassis and rear test section, V96 riser and unchanged V95 mechanical parts, wheels and shell with V91 exterior. Four body seats, 59-mesh assembly, gear sweeps, shell installation and wheel clearance passed digital checks. Physical pinion, wiring, slider and loaded wheel checks remain. [Printing](cad/ride97/PRINT.md) · [Clearances](cad/ride97/CLEARANCE.md) · [Evidence](evidence/v97-ride.txt)
+
 ## V96 switch retrofit for V95
 
 Print one [2.4 mm riser](cad/switch96/build.py) flat in PETG at 100%. Place between the V95 deck and switch, centered X −61 Y0, holes along Y. Use two M2 screws with under-head length equal to flange thickness plus 2.4 plus about 2.5 mm deck engagement. Verify no protrusion, both detents and access from below. Nominal actuator clearance 3.4 mm, flush floor still 3 mm. [Static fit checks](evidence/v96-switch.txt) passed. Confirm actual switch and screw dimensions before use. This standalone addition supersedes the V95 switch height and screw-length instructions only.

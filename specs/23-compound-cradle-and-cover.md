@@ -1,5 +1,9 @@
 # 23 · Compound cradle and cover
 
+## V97 • 5 mm ride height
+
+Retain snap cover and thrust stop. Use the V97 rear-drive-test before printing chassis. [Printing](../cad/ride97/PRINT.md) · [Clearances](../cad/ride97/CLEARANCE.md) · [Evidence](../evidence/v97-ride.txt)
+
 ## V95 rear drive
 
 Extended thrust cheek limits total axial travel to 0.25. Retain the dual-hook cover and two M2×6. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)

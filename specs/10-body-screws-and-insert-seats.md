@@ -1,5 +1,9 @@
 # 10 · Body screws and insert seats
 
+## V97 • 5 mm ride height
+
+All four seats Z8.5. Screw heads Z5.1 and tip relief 1.08. [Printing](../cad/ride97/PRINT.md) · [Clearances](../cad/ride97/CLEARANCE.md) · [Evidence](../evidence/v97-ride.txt)
+
 ## V95 rear drive
 
 Four M2×6 at X −95 and 91, Y ±23. Ø3.26 × 3.45 shell pilots, Ø2.39 relief to depth 5.68. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)

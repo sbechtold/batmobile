@@ -1,5 +1,9 @@
 # 11 · Axle bearings and slots
 
+## V97 • 5 mm ride height
+
+Front and rear journal centers sit 8 and 10.125 above the underside. Keep V95 shafts and split caps. [Printing](../cad/ride97/PRINT.md) · [Clearances](../cad/ride97/CLEARANCE.md) · [Evidence](../evidence/v97-ride.txt)
+
 ## V95 rear drive
 
 Split caps retained. Front bearing centers Y ±13.2, rear ±15. Journals Ø3.6 × 5.6. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)

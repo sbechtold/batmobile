@@ -1,5 +1,9 @@
 # 02 · Shell and cavity
 
+## V97 • 5 mm ride height
+
+Use the exact V95 shell at road Z5. V91 exterior retained, seat Z8.5. [Printing](../cad/ride97/PRINT.md) · [Clearances](../cad/ride97/CLEARANCE.md) · [Evidence](../evidence/v97-ride.txt)
+
 ## V95 rear drive
 
 V91 exterior with mirrored pockets for rear drive. Seat Z6.5, perimeter allowance 0.28. Preserve original wheel wells. Check loaded tire clearance. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)
