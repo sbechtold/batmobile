@@ -1,0 +1,7 @@
+CHECK 1 self hits 0 shell contacts 2858 other rib contacts []
+CHECK 2 self hits 0 shell contacts 2376 other rib contacts [0]
+CHECK 3 self hits 0 shell contacts 2400 other rib contacts [0, 0]
+CHECK 4 self hits 0 shell contacts 3136 other rib contacts [2296, 3240, 3292]
+CHECK V73 identical vertices
+CHECK V73 identical loops
+CHECK V73 identical corner_normals

@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V74 · Ribs
+
+Keep the V73 shell intact. Add three swept ribs below each crown, arcing upward across the back and tapering toward the outside. Use a shared tapered fillet between ribs and mirror across XZ. Preserve the wheel openings and rear details. See [study](../cad/study74/README.md).
+
 ## V73 · Outer fender
 
 Follow the forward three-quarter reference. Bring the opening closer to the tread and remove the narrow raised lip and indentation around the outer face. Preserve V71 fins, XZ symmetry and the fixed wheel positions. No ribs yet. Before printing, clear the inner tire faces and verify vertical installation. See [study](../cad/study73/README.md).

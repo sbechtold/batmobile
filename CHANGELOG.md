@@ -1,5 +1,9 @@
 # Change record
 
+## V74 · Arched ribs
+
+Added three mirrored rib pairs and shared fillets as separate solids. Verified unchanged V73 shell positions, loop indices and shading normals. Checked symmetry, local intersections and new geometry against rear tires. See [measurements](evidence/v74-ribs.txt). No fusion, physical print or fit test. V73 inner tire interference and tip printability remain open.
+
 ## V73 · Outer rear fender
 
 Reprofiled both rear outer cheeks and reduced the upper gap. Verified protected triangles, reflection, outer tire cover and local self-intersections. The sampled minimum upper clearance at absolute Y34–47 is 1.27 mm. The lower insertion margin in this band is only 0.125 mm. The inner backing intersects both rear tires in V72 and V73. Exterior only, blocked for printing until the inner wall and fit are addressed. See [measurements](evidence/v73-profile.txt).
