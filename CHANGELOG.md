@@ -1,5 +1,9 @@
 # Change record
 
+## V50 · reference comparison only
+
+Rear rejected. [Matched camera check](cad/study50/README.md) · [Projected fin spans](evidence/v50-audit.txt). V50 splays the tips beyond the OBJ and retains its boxy outer ledge. The photo shows broad arched ribs flowing into rounded quarters. No model changes.
+
 ## Wide-tip 10T and 18T matched gears
 
 Restored the original counts with broader crests and larger peak diameters. Preserved the motor spur, 5/9 axle speed ratio, split plate, shaft and set screw. Updated all three packages and print guides. [Checks](evidence/wide10.txt) include two valid solids, closed STLs, nominal engagement, split mounts, V36 drop and a geometric contact comparison. Physical print, radial play, torque and smoothness still need testing.

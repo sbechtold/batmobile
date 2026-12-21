@@ -1,0 +1,8 @@
+V50 Z 41 positive fin Y range 27.6 41.5 projected width 13.9
+V50 Z 45 positive fin Y range 29.2 42.3 projected width 13.1
+V50 Z 48 positive fin Y range 32.2 42.9 projected width 10.7
+V50 Z 50 positive fin Y range 35.1 43.4 projected width 8.3
+OBJ Z 41 positive fin Y range 27.5 39.1 projected width 11.6
+OBJ Z 45 positive fin Y range 28.6 38.4 projected width 9.8
+OBJ Z 48 positive fin Y range 29.9 39.0 projected width 9.1
+OBJ Z 50 positive fin Y range 31.0 38.9 projected width 7.9
