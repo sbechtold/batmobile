@@ -1,5 +1,7 @@
 # 1989 Batmobile · motorized print project
 
+[V90 mirrored exterior and vent cuts](cad/study90/README.md) · Body-only appearance proof.
+
 [V89 exterior detail pass](cad/study89/README.md) · Body-only appearance proof.
 
 [V88 three-spine fins](cad/study88/README.md) · Exterior proof only.

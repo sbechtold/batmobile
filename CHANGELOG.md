@@ -1,5 +1,9 @@
 # Change record
 
+## V90 · Turbine support, vents, rear hardware and fender
+
+Replaced the front fan with a backed 28-blade unit, recut hood slots and trunk louvers, rebuilt nozzle, lamps and four outlets, and filled the depression ahead of the rear wheel. Mirrored the positive Y surface across XZ. The reopened proof passed directed edge, single region, signed volume, degeneracy, mirrored triangle, sampled intake and nonadjacent intersection checks. The three-spine layout and mechanical design carry forward. Mesh simplification and mirroring can shift outer bounds by hundredths of a millimeter. Production seats, drivetrain fit, sliced fine detail and minimum walls remain unverified. [Checks](evidence/v90-detail.txt) · [Generator](cad/study90/README.md)
+
 ## V89 · Local detail pass
 
 Added definition to the flush hood doors and vents, cockpit seams, fan, pipe bands, louvers, rear lamps and exhaust. Local relief was reduced where facets collided. One closed region with no detected nonadjacent intersections on reload. Bounds and checked original fin, wheel lip and floor vertices were retained. Production interfaces are unchanged. Slicer resolution, wall thickness and print quality still need physical verification. [Checks](evidence/v89-detail.txt) · [Generator](cad/study89/README.md)
