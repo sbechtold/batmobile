@@ -1,5 +1,9 @@
 # Change record
 
+## V47 · front inspection STL
+
+[Generator and reimport](cad/study47/README.md). Private solid sample only, 113.04 × 85.15 × 38.50 mm. Reopened in Blender and checked 2,502,372 triangles with zero boundary or non-manifold edges in VTK. Grid texture and filled wheel recesses remain. No physical or mechanical check. Production geometry unchanged.
+
 ## Split bearing chassis and located front gear
 
 Four open saddles, common caps with eight M2×8 screws, two journaled shafts and one blind seat for an M2×3 hub screw. Retained Hex B rims, gear, original tracks and direct M2 accessories. Removed loose spacers from current packages. [Build](cad/split/README.md) · [Assembly](print/split/PRINT.md). Checked five single solids and closed meshes, nominal rotation envelopes, shaft drop, screw access, hub alignment and V36 shell drop over cap heads. Both archives verified against inputs. No physical print, running test or study shell approval.
