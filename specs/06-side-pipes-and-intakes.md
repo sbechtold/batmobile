@@ -10,6 +10,12 @@ V24 replaces the softened side relief with three swept headers on each side. Cou
 
 [Current geometry and checks](../cad/detail24/README.md)
 
+## V25 revision
+
+Remove the twelve vanes and hub on both sides. Use plain blind ducts centered at X16.35 Z18.5 with a flared lip and a floor 2.7 mm inboard of the local fairing. Retain the three pipes and collector.
+
+[Generator and validation](../cad/detail25/README.md)
+
 ## Acceptance checks
 
 Inspect side and underside slices. Check for isolated pipe ends, softened grooves, blocked wheel space or an unintended opening into the electronics cavity.

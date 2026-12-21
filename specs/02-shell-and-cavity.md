@@ -10,6 +10,12 @@ V24 adds two solid bridges at the inner fin roots. Preserve the open underside a
 
 [Current geometry and checks](../cad/detail24/README.md)
 
+## V25 revision
+
+Retain V24 mounting surfaces, fin webs and axle slots. Keep the side and roof recesses closed to the equipment bay.
+
+[Generator and validation](../cad/detail25/README.md)
+
 ## Acceptance checks
 
 Check the entire downward path over wheels, motor, cover, straps, switch and battery. Inspect thin spots with sections. A closed mesh alone does not prove a 2 mm minimum. Review support access in the slicer.

@@ -1,0 +1,22 @@
+v25-assembly.stl faces 2049772 open/nonmanifold edges 0 regions 1
+Batmobile-V25-shell.stl faces 2049772 open/nonmanifold edges 0 regions 1
+changes under z8 0
+-1 old open columns 182 thin under 2 mm 203 min total 0.0
+-1 new open columns 0 thin under 2 mm 0 min total 3.5999999999999996
+1 old open columns 182 thin under 2 mm 204 min total 0.0
+1 new open columns 0 thin under 2 mm 0 min total 3.5999999999999996
+wheel -72.12 axle and tire swept intersections 0 0
+wheel 66.88 axle and tire swept intersections 0 0
+batmobile-front-drive-chassis-v14-front-bore-5p5-assembly.stl drop-on interference voxels 0
+motor-strap-1-assembly.stl drop-on interference voxels 0
+motor-strap-0-assembly.stl drop-on interference voxels 0
+battery-strap-1-assembly.stl drop-on interference voxels 0
+battery-strap-0-assembly.stl drop-on interference voxels 0
+motor-pinion-visual.stl drop-on interference voxels 0
+motor-hub-visual.stl drop-on interference voxels 0
+motor-flange-visual.stl drop-on interference voxels 0
+motor-can-visual.stl drop-on interference voxels 0
+front-drive-one-piece-cover-v8-flange-relief-assembly.stl drop-on interference voxels 0
+front-drive-compound-gear-test-assembly.stl drop-on interference voxels 0
+front-axle-bicone-gear-v8-tight-assembly.stl drop-on interference voxels 0
+Four mount neighborhoods unchanged through Z17 on 0.30 mm grid.

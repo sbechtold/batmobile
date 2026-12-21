@@ -4,6 +4,12 @@
 
 Two windshield panes with one central divider, a low narrow canopy and a tapered roof. Preserve the recessed intake above the cockpit and its smooth transition to the rear deck. V21 refines the scoop and divider.
 
+## V25 revision
+
+Broaden the scoop at its base. Arch the crown, sweep the ends rearward and blend the outer corners locally. Keep a recessed closed back.
+
+[Generator and validation](../cad/detail25/README.md)
+
 ## Acceptance checks
 
 Review front and overhead renders. Reject extra window divisions, visible gaps in the roof scoop or interior ribs intruding into the arched cavity.

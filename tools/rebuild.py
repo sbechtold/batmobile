@@ -62,3 +62,11 @@ with tempfile.TemporaryDirectory(dir=out) as work:
   if args.check and digest!=(root/'evidence/v24.sha256').read_text().split()[0]:
    raise ValueError('V24 hash differs. Inspect Blender version and geometry before promoting the build.')
   for path in [v24,dst/'v24-assembly.stl']:shutil.copy2(path,out)
+  subprocess.run(['blender','-b','-t','6','--python-exit-code','1','--python',str(cad/'detail25/rotor.py'),'--',str(dst)],check=True)
+  subprocess.run([sys.executable,str(cad/'detail25/refine.py'),str(dst)],check=True)
+  v25=dst/'Batmobile-V25-shell.stl'
+  digest=hashlib.sha256(v25.read_bytes()).hexdigest()
+  print(digest,v25.name,flush=True)
+  if args.check and digest!=(root/'evidence/v25.sha256').read_text().split()[0]:
+   raise ValueError('V25 hash differs. Inspect shell before promoting the build.')
+  for path in [v25,dst/'v25-assembly.stl']:shutil.copy2(path,out)

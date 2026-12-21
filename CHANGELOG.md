@@ -1,5 +1,11 @@
 # Change record
 
+## V25 · intake and hood corrections
+
+Specs 02–06. Plain side ducts replace the fans. The roof scoop flares at the base. Add paired fender vents, a central hood contour and a fixed 24-blade nose rotor. Chassis and wheel files unchanged. Proportions interpreted from photos.
+
+[Reproduction](cad/detail25/README.md) · [Mesh and drop path](evidence/v25-checks.txt) · [Local overlaps](evidence/v25-overlaps.txt) · [Mesh renders](evidence/Batmobile-V25-preview.jpg). One connected component, zero open or nonmanifold edges. No modeled interference at 0.30 mm sampling. Physical print, support access and hardware fit remain untested.
+
 ## Matched kit · retaining collars retired
 
 Specs 13, 16 and 19. Both rear rims now use the cross profile. Removed the obsolete collar STEP input and printable STL. No dimensions changed. The original recovery record below covers the earlier kit.
