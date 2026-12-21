@@ -15,15 +15,15 @@ Print the 76 mm front shaft, one cap and the optional test seat. The test seat d
 | Front axle 76 mm | 1 | Long flat down, locating hole up |
 | Rear axle 86 mm | 1 | Long flat down |
 | Hex B rim | 4 | Hex opening down, decorative face up |
-| 9T bi-cone with Hex B socket | 1 | Extended hub down |
-| Compound gear, 5T bevel | 1 | Small bevel down, shaft vertical |
+| 18T bi-cone with Hex B socket | 1 | Extended hub down |
+| Compound gear, 10T bevel | 1 | Small bevel down, shaft vertical |
 
 Use the B test profile at 100% scale in mm. Start with solid PETG and 0.12 mm layers for the small parts. Add a brim to the axles if needed. Check the slicer for short bridges under the journals. Keep supports out of holes and bearing faces. Install both matched gears from 05-drive together. See 05-drive/GEARS.md. Print at 0.10–0.12 mm, 100% infill. Check the slicer for support beneath the large spur, keeping support contacts off the working teeth. Trim any brim from the bevel tips. Use the original tires, cover and direct M2 straps. Omit all previous loose axle spacers and the old smooth-length hex shafts.
 
 ## Fasteners
 
 - Eight M2×8 screws, two per cap. Flat underside, head up to 4 mm wide × 2 mm high. Each passes through a 2.30 mm cap hole into a 1.65 mm pilot 5 mm deep. Nominal engagement is 4 mm. No inserts or washers.
-- One M2×3 flat-point headless set screw in the 9T bi-cone hub. The hub takes the threads. The axle has a blind clearance hole for the tip. The old 2 mm screw is too short to locate the shaft reliably.
+- One M2×3 flat-point headless set screw in the 18T bi-cone hub. The hub takes the threads. The axle has a blind clearance hole for the tip. The old 2 mm screw is too short to locate the shaft reliably.
 - Four M2×6 wheel screws with the same head limit. No washers. Heads sit 0.30 mm below the wheel face.
 
 ## Assembly

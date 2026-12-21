@@ -9,7 +9,7 @@ Use the V36 shell with the included chassis, with split axle mounts and direct M
 | 01-new | One shell and one chassis |
 | 03-split-drive | Two grooved axles, four caps, four rims, one bi-cone and optional test seat. See the enclosed PRINT.md. |
 | 04-wheels | Two front and two rear TPU tires |
-| 05-drive | One compound-5T, one bi-cone-9T and one cover. Follow GEARS.md for printing and checking the matched pair. |
+| 05-drive | One compound-wide-10T, one bi-cone-wide-18T and one cover. Follow GEARS.md for printing and checking the matched pair. |
 | 06-straps | Two motor side clips, one motor bridge and two battery bridges |
 | CAD | Optional STEP files in mm. Use STL for printing. The shell is a mesh. |
 

@@ -1,5 +1,11 @@
 # 22 · Compound drive
 
+## Wide-tip production pair
+
+Use the 10T wide-tip pinion with a 7.80 mm crest circle. Unchanged 11T spur, 1.65:1 overall reduction. Install both new gears together. [Instructions](../print/wide10/GEARS.md) · [CAD checks](../cad/wide10/README.md)
+
+Earlier designs follow for reference.
+
 ## Matched coarse gears
 
 5T bevel and unchanged 11T motor spur. Axial bevel width 1.75, maximum tip circle 7.70. Pair with 9T axle gear only. Overall reduction remains 1.65:1. [Print and test](../print/coarse/GEARS.md) · [Validation](../cad/coarse/README.md)

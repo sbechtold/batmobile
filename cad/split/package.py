@@ -14,8 +14,8 @@ def parts():
     return files
 
 def gears():
-    base=Path('print/coarse')
-    names=['compound-5T','bi-cone-9T']
+    base=Path('print/wide10')
+    names=['compound-wide-10T','bi-cone-wide-18T']
     files={folder+'/'+name+'.'+ext:base/(name+'.'+ext)
            for name in names for folder,ext in [('05-drive','stl'),('CAD','step')]}
     for name in ['GEARS.md','comparison.jpg']:

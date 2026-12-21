@@ -1,5 +1,11 @@
 # 23 · Compound cradle and cover
 
+## Wide-tip production pair
+
+Keep the split plate and cover. Minimum sampled plate and cover gaps at the 18T sweep are 0.37 and 0.31 mm respectively. Install both new gears together. [Instructions](../print/wide10/GEARS.md) · [CAD checks](../cad/wide10/README.md)
+
+Earlier designs follow for reference.
+
 ## Matched coarse gears
 
 Retain split plate, cover and screws. At nominal centers the new pinion sweep clears the plate by 0.79 and cover by 0.92. The 9T sweep clears the cover by 0.35. [Print and test](../print/coarse/GEARS.md) · [Validation](../cad/coarse/README.md)

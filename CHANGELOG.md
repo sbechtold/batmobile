@@ -1,5 +1,9 @@
 # Change record
 
+## Wide-tip 10T and 18T matched gears
+
+Restored the original counts with broader crests and larger peak diameters. Preserved the motor spur, 5/9 axle speed ratio, split plate, shaft and set screw. Updated all three packages and print guides. [Checks](evidence/wide10.txt) include two valid solids, closed STLs, nominal engagement, split mounts, V36 drop and a geometric contact comparison. Physical print, radial play, torque and smoothness still need testing.
+
 ## V50 · OBJ rear sweep and thin arch
 
 [Rebuild](cad/study50/README.md) · [Checks](evidence/v50-rear.txt). Specs 07 and 08. Removed the V49 overlay, restored the OBJ-based fender, softened the quarter and compressed the upper deck rim. Wheel lip unchanged against V47. Rear, oblique, profile and angled-light review show squarer outer shoulders than the photograph. No production or drivetrain change. Solid integration, fit and print checks pending.

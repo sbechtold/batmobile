@@ -33,7 +33,7 @@ def bolt(x,y,z,r,h):
 x=-72.12
 part('split/chassis',(0,0,0),(0,0,0),(.34,.41,.50))
 part('split/front-axle-76-x1',(x,-38,17),(0,0,90),(.97,.4,.045))
-part('coarse/bi-cone-9T',(x,5.69839,19),(90,0,0),(.02,.46,.38))
+part('wide10/bi-cone-wide-18T',(x,5.69839,19),(90,0,0),(.02,.46,.38))
 bolt(x,3.84839,26,1,3)
 for y in [-13.2,13.2]:
     part('split/bearing-cap-x4',(x,y-2.6,25),(-90,0,0),(.03,.29,.77))

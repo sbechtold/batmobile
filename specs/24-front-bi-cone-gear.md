@@ -1,5 +1,11 @@
 # 24 · Front bi-cone gear
 
+## Wide-tip production pair
+
+Use the 18T wide-tip bi-cone with 12.64 mm crest circle, 8.40 mm length, B hex socket and M2×3 locator. Install both new gears together. [Instructions](../print/wide10/GEARS.md) · [CAD checks](../cad/wide10/README.md)
+
+Earlier designs follow for reference.
+
 ## Matched coarse gears
 
 9T bi-cone with 12.56 maximum tip circle, 8.45 overall width, unchanged 4.30 Hex B opening and M2×3 side locator. Mate only with the 5T pinion. [Print and test](../print/coarse/GEARS.md) · [Validation](../cad/coarse/README.md)

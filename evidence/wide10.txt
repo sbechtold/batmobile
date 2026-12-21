@@ -1,0 +1,47 @@
+bounds (-6.523604393005371, 6.731657028198242, -6.693820476531982, 6.693820476531982, -2.664535364979494e-16, 19.170000076293945) bad edges 0 regions 1
+bounds (-6.320000171661377, 6.320000171661377, -6.272891521453857, 6.272891521453857, -6.938893903907228e-17, 8.399999618530273) bad edges 0 regions 1
+Spur and journal unchanged
+plate 3.95 minimum distance 1.7331969736113941 overlap 0.0
+cover 3.95 minimum distance 1.6700000000000017 overlap 0.0
+plate 4.65 minimum distance 0.7632779619657555 overlap 0.0
+cover 4.65 minimum distance 0.9200000000000017 overlap 0.0
+ring plate 2.1 -0.2 0.77238420969962 0.0
+ring cover 2.1 -0.2 0.30890639547731175 0.0
+ring plate 2.1 0 0.603293187677217 0.0
+ring cover 2.1 0 0.30890639547731175 0.0
+ring plate 2.1 0.2 0.4351201654299524 0.0
+ring cover 2.1 0.2 0.30890639547731175 0.0
+ring plate 3.16 -0.2 0.6329373205732901 0.0
+ring cover 3.16 -0.2 0.30890639547731175 0.0
+ring plate 3.16 0 0.5013203655595048 0.0
+ring cover 3.16 0 0.30890639547731175 0.0
+ring plate 3.16 0.2 0.36970341054574973 0.0
+ring cover 3.16 0.2 0.30890639547731175 0.0
+Cover Vector: (-57.83295921106741, -5.576208403837651, 16.50000000000001)
+front-axle-76-x1 -13.2 cap, pilots, rotation and drop pass
+front-axle-76-x1 13.2 cap, pilots, rotation and drop pass
+rear-axle-86-x1 -15 cap, pilots, rotation and drop pass
+rear-axle-86-x1 15 cap, pilots, rotation and drop pass
+pinion 0 V36 shell drop hits 0
+bi-cone -0.2 V36 shell drop hits 0
+bi-cone 0 V36 shell drop hits 0
+bi-cone 0.2 V36 shell drop hits 0
+Wide 10/18 pair
+Axial shift -0.2 output offset 0 intersections 0 /72
+Axial shift -0.2 output offset -4 intersections 72 /72
+Axial shift -0.2 output offset 4 intersections 72 /72
+Axial shift -0.1 output offset 0 intersections 0 /72
+Axial shift -0.1 output offset -4 intersections 72 /72
+Axial shift -0.1 output offset 4 intersections 72 /72
+Axial shift 0 output offset 0 intersections 0 /72
+Axial shift 0 output offset -4 intersections 72 /72
+Axial shift 0 output offset 4 intersections 72 /72
+Axial shift 0.1 output offset 0 intersections 0 /72
+Axial shift 0.1 output offset -4 intersections 72 /72
+Axial shift 0.1 output offset 4 intersections 72 /72
+Axial shift 0.2 output offset 0 intersections 0 /72
+Axial shift 0.2 output offset -4 intersections 72 /72
+Axial shift 0.2 output offset 4 intersections 72 /72
+One-direction first contact, degrees 0.96875 1.78125
+Coarse 5/9 pair
+One-direction first contact, degrees 2.0625 4.21875
