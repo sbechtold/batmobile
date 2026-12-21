@@ -2,7 +2,13 @@
 
 ## Design and interfaces
 
-Three supported pipe runs per side from about X −38 to +6. Retain couplings near −35, −14 and +2, bellmouth intakes, engine relief and six haunch louvers per side. Keep the pipes attached along their length.
+Three supported pipe runs per side from about X −38 to +6. Retain couplings at the V24 stations, bellmouth intakes, engine relief and six haunch louvers per side. Keep the pipes attached along their length.
+
+## V24 revision
+
+V24 replaces the softened side relief with three swept headers on each side. Couplings sit at X −34, −20, −8 and +4.8. Keep the ribbed collector, six-slot service panel, annular intake and twelve radial vanes. These are blind relief features. Apply after body smoothing.
+
+[Current geometry and checks](../cad/detail24/README.md)
 
 ## Acceptance checks
 

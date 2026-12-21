@@ -1,5 +1,11 @@
 # Change record
 
+## V24 · closed fin roots and sharper mechanical details
+
+Shell only. Specs 02, 06, 07 and 08. V22 had two real slots despite zero open mesh edges. Joined tapered webs and locally blended them into the deck. Rebuilt the side pipes, couplings, panel, intake and both rear louver banks after the smooth body pass. Intake vanes and panel details are cosmetic interpretations. Existing chassis, tire, axle and gear files are unchanged.
+
+Run `python tools/rebuild.py shell --check`. See [mesh and fit results](evidence/v24-checks.txt) and [local overlap results](evidence/v24-overlaps.txt). Both repair strips went from 182 empty grid columns per side to zero. Print and support removal remain untested.
+
 ## Recovery baseline · V22 body and V23 matched drivetrain
 
 - [Repository instructions](https://github.com/sbechtold/batmobile/commit/f44c8ed16ed7db635ca05fe1280c17e1af795af6) establish source, specification and commit reporting rules.

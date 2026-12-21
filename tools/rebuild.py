@@ -47,3 +47,15 @@ with tempfile.TemporaryDirectory(dir=out) as work:
   name='batmobile-body-v22-refined-hood.stl'
   export(r/'hood-v22'/name,out/name)
   shutil.copy2(next((r/'hood-v22').glob('*-assembly.stl')),out)
+  # Keep the approved V22 parent and generate the current V24 print separately.
+  dst=Path(work)/'v24'
+  dst.mkdir()
+  shutil.copy2(next((r/'hood-v22').glob('*-assembly.stl')),dst)
+  subprocess.run(['blender','-b','-t','6','--python-exit-code','1','--python',str(cad/'detail24/bridge.py'),'--',str(dst)],check=True)
+  subprocess.run([sys.executable,str(cad/'detail24/sculpt.py'),str(dst)],check=True)
+  v24=dst/'Batmobile-V24-shell.stl'
+  digest=hashlib.sha256(v24.read_bytes()).hexdigest()
+  print(digest,v24.name,flush=True)
+  if args.check and digest!=(root/'evidence/v24.sha256').read_text().split()[0]:
+   raise ValueError('V24 hash differs. Inspect Blender version and geometry before promoting the build.')
+  for path in [v24,dst/'v24-assembly.stl']:shutil.copy2(path,out)

@@ -4,6 +4,12 @@
 
 Twin swept fins grow out of the rear haunches, with flared rounded crowns and a scalloped trailing edge. The V21 loft in cosmetic-v21/build_v21.py is the current shape. The outer crown targets Z53.5 and the rear loft is capped at X117.
 
+## V24 revision
+
+V24 joins a tapered web to each haunch between X43.25 and 89.25. Keep the wing crowns and scallops. Check the former slits at X47 to 86 and absolute Y22.5 to 24.9 on a 0.30 grid. No vertical ray there may miss the entire shell.
+
+[Current geometry and checks](../cad/detail24/README.md)
+
 ## Acceptance checks
 
 Compare rear, side and rear three-quarter views. Keep both roots continuous. Check tips in layer preview for thin islands and avoid sharp zigzags on the top edge.

@@ -4,6 +4,12 @@
 
 V22 inherits the V21 open underside and barrel-roof cavity. Nominal skin 2, with local relief and thicker features. Keep only the four body fastener seats and necessary webs. Close unused fender pockets while preserving wheel space. Both pairs of axle slots open downward for vertical shell removal.
 
+## V24 revision
+
+V24 adds two solid bridges at the inner fin roots. Preserve the open underside and the original four seats. Check roof continuity separately from edge counts.
+
+[Current geometry and checks](../cad/detail24/README.md)
+
 ## Acceptance checks
 
 Check the entire downward path over wheels, motor, cover, straps, switch and battery. Inspect thin spots with sections. A closed mesh alone does not prove a 2 mm minimum. Review support access in the slicer.
