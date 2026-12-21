@@ -1,5 +1,7 @@
 # 1989 Batmobile · motorized print project
 
+[V53 covered tires and swept ribs](cad/study53/README.md) · Exterior review only.
+
 [V52 rounded rear corners](cad/study52/README.md) · Exterior review only.
 
 [V51 rear wing and wheel arch study](cad/study51/README.md) · Exterior review only.

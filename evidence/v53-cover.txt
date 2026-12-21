@@ -1,0 +1,7 @@
+CHECK V52 tire outer 47.0 stations missing 0.25 mm cover 155
+CHECK V52 tire.001 outer 47.0 stations missing 0.25 mm cover 155
+CHECK moved 6507 max mm 4.5613065
+CHECK affected triangles 13668 normal reversals 0 collapsed 0
+CHECK mesh objects 34 other objects unchanged, protected coordinates unchanged
+CHECK V53 tire outer 47.0 stations missing 0.25 mm cover 0
+CHECK V53 tire.001 outer 47.0 stations missing 0.25 mm cover 0

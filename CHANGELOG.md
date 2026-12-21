@@ -1,5 +1,9 @@
 # Change record
 
+## V53 · rear study
+
+Widened both rear fenders over the 30.25 mm tires and spread the lower fin ribs. Kept the wheels, upper sweep, afterburner and lower hardware. Checked projected coverage, arch profile and triangle orientation against V52. See [results](evidence/v53-cover.txt). Inner clearance and printable thickness unverified. No production changes.
+
 ## V52 · rear corner study
 
 Rounded both outer shoulders toward the fin roots, with reduced taper above the wheels. Checked protected coordinates, wheel opening projection and affected triangles against V51. See [measurements](evidence/v52-corners.txt). Physical clearances and wall thickness remain unverified. No production parts changed.

@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V53 rear tire cover and fin ribs
+
+Keep wheel positions and sizes unchanged. Extend the outer lip over the tread by at least 0.25 mm in plan at the sampled stations. Preserve the rounded rear return and wheel aperture in side view. Flare lower ribs toward the outside while retaining the V51 sweep at the top. Hold the mesh above 48 mm fixed. See [study](../cad/study53/README.md).
+
 ## V52 rear shoulders
 
 Round the outer quarters into the lower fin roots. Keep the V51 crown sweep, center afterburner, lights and lower hardware. Preserve the XZ opening over the rear tire. Allow the outer shoulder to narrow laterally, with the strongest taper behind the tire. Hold the center strip within 34 mm of the centerline, the bottom through 16 mm and the upper fins from 44 mm up fixed. See the [study](../cad/study52/README.md).
