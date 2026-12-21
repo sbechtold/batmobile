@@ -1,5 +1,9 @@
 # Change record
 
+## Compound mount · motor-side hooks
+
+Replaced four posts and the 3 mm cover with two 2 mm hook caps and two outer M2×6 screws. Added headed locator relief and a 36 mm test section. Reuse the wide-tip gears, shafts and axle caps. Exported single solids and closed single-region meshes. The Ø4 × 2 seated head sweep cleared the plate by 0.54 mm including front axle travel. Motor pinion and flange cleared caps by 0.55 and 0.60 mm. Drop, shaft, bevel and package checks passed. Test the actual hardware, PETG hooks, motor fit and loaded rotation before use. [Results](evidence/snap.txt) · [Guide](print/snap/SNAP.md)
+
 ## V90 · Turbine support, vents, rear hardware and fender
 
 Replaced the front fan with a backed 28-blade unit, recut hood slots and trunk louvers, rebuilt nozzle, lamps and four outlets, and filled the depression ahead of the rear wheel. Mirrored the positive Y surface across XZ. The reopened proof passed directed edge, single region, signed volume, degeneracy, mirrored triangle, sampled intake and nonadjacent intersection checks. The three-spine layout and mechanical design carry forward. Mesh simplification and mirroring can shift outer bounds by hundredths of a millimeter. Production seats, drivetrain fit, sliced fine detail and minimum walls remain unverified. [Checks](evidence/v90-detail.txt) · [Generator](cad/study90/README.md)

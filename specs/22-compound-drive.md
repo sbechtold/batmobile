@@ -1,5 +1,9 @@
 # 22 · Compound drive
 
+## Current compound mount
+
+Keep the 11T spur and wide-tip bevel pair. Drop the shaft into the open saddles. Thrust faces allow 0.50 mm total side play. [Rebuild and checks](../cad/snap/README.md) · [Test first](../print/snap/SNAP.md)
+
 ## Wide-tip production pair
 
 Use the 10T wide-tip pinion with a 7.80 mm crest circle. Unchanged 11T spur, 1.65:1 overall reduction. Install both new gears together. [Instructions](../print/wide10/GEARS.md) · [CAD checks](../cad/wide10/README.md)

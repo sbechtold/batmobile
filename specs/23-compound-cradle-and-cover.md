@@ -1,8 +1,12 @@
 # 23 · Compound cradle and cover
 
+## Current compound mount
+
+Replace the entire four-post cover and cradle with two 3.60 mm wide supports, two identical 2 mm bridge caps with motor-side snaps and one outer M2×6 per cap. Use 4.10 mm seats around 3.60 mm journals. [Rebuild and checks](../cad/snap/README.md) · [Test first](../print/snap/SNAP.md)
+
 ## Wide-tip production pair
 
-Keep the split plate and cover. Minimum sampled plate and cover gaps at the 18T sweep are 0.37 and 0.31 mm respectively. Install both new gears together. [Instructions](../print/wide10/GEARS.md) · [CAD checks](../cad/wide10/README.md)
+Historical four-post version. Minimum sampled plate and cover gaps at the 18T sweep are 0.37 and 0.31 mm respectively. Install both new gears together. [Instructions](../print/wide10/GEARS.md) · [CAD checks](../cad/wide10/README.md)
 
 Earlier designs follow for reference.
 
@@ -16,7 +20,7 @@ Earlier gear versions follow for reference.
 
 Retain cradle, bottom pocket and cover. The new bevel sweep clears the plate by 0.87 mm and cover by 0.92 mm minimum at nominal centers. [Checks](../cad/pinion/README.md) · [Print and test](../print/split/PRINT.md)
 
-## V30 current design
+## V30 datum
 
 Lower the V28 cradle, screw mounts and cover together by 2.125. Keep the cover file and flange relief. Check the compound drop path.
 

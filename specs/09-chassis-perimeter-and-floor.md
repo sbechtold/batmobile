@@ -1,5 +1,9 @@
 # 09 · Chassis perimeter and floor
 
+## Current compound mount
+
+Use print/snap/chassis.stl. Preserve the perimeter and body seats. The headed locator has a 7.20 mm radius floor relief with 2.80 mm remaining deck. [Rebuild and checks](../cad/snap/README.md) · [Test first](../print/snap/SNAP.md)
+
 ## Split bearing production update
 
 Keep the direct M2 strap pilots and four body clearance seats. Replace the four bearing towers with lower saddles and removable caps. [Print instructions](../print/split/PRINT.md) · [Rebuild](../cad/split/README.md)

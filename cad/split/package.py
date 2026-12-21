@@ -1,9 +1,18 @@
 """Build and verify a standalone kit or supply its exact files to the full packager."""
 from pathlib import Path
 from zipfile import ZipFile,ZIP_DEFLATED
+def snap():
+    root=Path('print/snap')
+    files={'03-split-drive/'+n:root/n for n in ['SNAP.md','snap-assembly.jpg']}
+    for name in ['chassis','compound-cap-x2','test-mount-x1']:
+        folder='01-new' if name=='chassis' else '03-split-drive'
+        files[folder+'/'+name+'.stl']=root/(name+'.stl')
+        files['CAD/'+name+'.step']=root/(name+'.step')
+    return files
+
 def parts():
-    files={}
-    for name in ['chassis','bearing-cap-x4','front-axle-76-x1','rear-axle-86-x1','test-seat-x1','rim-x4']:
+    files=snap()
+    for name in ['bearing-cap-x4','front-axle-76-x1','rear-axle-86-x1','test-seat-x1','rim-x4']:
         src=Path('print/hex-b' if name=='rim-x4' else 'print/split')
         for ext in ['stl','step']:
             folder='CAD' if ext=='step' else ('01-new' if name=='chassis' else '03-split-drive')
@@ -33,5 +42,6 @@ def pack(out,files):
     print('Verified',len(files),'files in',out)
 
 if __name__=='__main__':
+    pack('print/Batmobile-Snap-Mount.zip',snap())
     pack('print/Batmobile-Matched-Gears.zip',gears())
     pack('print/Batmobile-Split-Axles.zip',parts())

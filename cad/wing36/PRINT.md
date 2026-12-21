@@ -7,9 +7,9 @@ Use the V36 shell with the included chassis, with split axle mounts and direct M
 | File or folder | Quantity |
 | --- | --- |
 | 01-new | One shell and one chassis |
-| 03-split-drive | Two grooved axles, four caps, four rims, one bi-cone and optional test seat. See the enclosed PRINT.md. |
+| 03-split-drive | Two grooved axles, four axle caps, four rims, two compound caps and optional test sections. See PRINT.md and SNAP.md. |
 | 04-wheels | Two front and two rear TPU tires |
-| 05-drive | One compound-wide-10T, one bi-cone-wide-18T and one cover. Follow GEARS.md for printing and checking the matched pair. |
+| 05-drive | One compound-wide-10T, one bi-cone-wide-18T. Follow GEARS.md for printing and checking the matched pair. |
 | 06-straps | Two motor side clips, one motor bridge and two battery bridges |
 | CAD | Optional STEP files in mm. Use STL for printing. The shell is a mesh. |
 
@@ -18,8 +18,8 @@ Use 100% scale. All four 19.5 mm rims take a 16 mm wide tire. Fit 26 mm OD at th
 ## Assembly
 
 1. Follow 03-split-drive/PRINT.md. Locate the bi-cone with one M2×3 set screw. Install both axles and four caps with eight M2×8 screws. Check free rotation.
-2. Fit the four shell inserts from the underside. The model assumes 3 mm long M2 inserts with nominal 3.26 mm pilots. Verify your insert data. Drive eight M2×6 screws through the 3 mm motor and battery feet into 1.65 mm diameter, 4.6 mm deep pilots. Start by hand and stop when snug. Only the shell takes inserts. The switch and compound cover use direct-thread pilots.
-3. Install the compound gear and cover with four M2×6 screws. Use four recessed M2×6 wheel screws. Omit loose spacers.
+2. Fit the four shell inserts from the underside. The model assumes 3 mm long M2 inserts with nominal 3.26 mm pilots. Verify your insert data. Drive eight M2×6 screws through the 3 mm motor and battery feet into 1.65 mm diameter, 4.6 mm deep pilots. Start by hand and stop when snug. Only the shell takes inserts. The switch and compound caps use direct-thread pilots.
+3. Install the compound gear and both hook caps with two M2×6 screws per SNAP.md. Use four recessed M2×6 wheel screws. Omit loose spacers.
 4. Seat the motor with its original pinion. Fit the two opposing clips and bridge. Install the battery bridges and bottom switch. Inspect wire routing, screw lengths and terminal clearance. With power disconnected, check several turns by hand. Check voltage compatibility before running.
 5. Lower the shell straight over the assembled wheels. The plate should sit level with the surrounding shell. Drive four M2×6 screws upward through the counterbores. Check the switch and free roll before power. Never use the screws to pull a binding plate into place.
 

@@ -31,7 +31,7 @@ def bolt(x,y,z,r,h):
     bpy.ops.mesh.primitive_cylinder_add(vertices=36,radius=r,depth=h,location=(x,y,z+h/2))
     color(bpy.context.object,(.145,.18,.22))
 x=-72.12
-part('split/chassis',(0,0,0),(0,0,0),(.34,.41,.50))
+part('snap/chassis',(0,0,0),(0,0,0),(.34,.41,.50))
 part('split/front-axle-76-x1',(x,-38,17),(0,0,90),(.97,.4,.045))
 part('wide10/bi-cone-wide-18T',(x,5.69839,19),(90,0,0),(.02,.46,.38))
 bolt(x,3.84839,26,1,3)

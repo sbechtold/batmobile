@@ -6,10 +6,12 @@ def clear(a,b,label):
     if v>1e-5: raise ValueError(label,v)
 def side(x,y,z,r,h):
     return pin(x,y,z,r,h,(0,1,0))
-plate=read(OUT/'chassis.step')
+plate=read('print/snap/chassis.step')
 cap=read(OUT/'bearing-cap-x4.step').translate((0,0,-WIDTH/2)).rotate((0,0,0),(1,0,0),-90)
 compound=read('print/wide10/compound-wide-10T.step').translate((0,0,3))
-cover=read('cad/rev7/cleanup-v10/front-drive-one-piece-cover-v8-flange-relief.step').translate((0,0,3))
+import runpy
+snap=runpy.run_path('cad/snap/build.py')
+cover=cq.Compound.makeCompound([snap['install'](read('print/snap/compound-cap-x2.step'),x) for x in snap['XS']])
 print('Cover',cover.Center())
 gear=read('print/wide10/bi-cone-wide-18T.step').rotate((0,0,0),(1,0,0),90).translate((-72.12,5.698390243295,13))
 clear(gear,plate,'gear')

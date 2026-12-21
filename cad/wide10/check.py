@@ -7,8 +7,10 @@ keep=cq.Solid.makeBox(20,22,20,(X+5.4,Y-11,0))
 for a,b in [(old,part),(part,old)]:
     assert a.intersect(keep).cut(b).Volume()<1e-5
 print('Spur and journal unchanged')
-plate=read('print/split/chassis.step')
-cover=read('cad/rev7/cleanup-v10/front-drive-one-piece-cover-v8-flange-relief.step').translate((0,0,3))
+plate=read('print/snap/chassis.step')
+import runpy
+snap=runpy.run_path('cad/snap/build.py')
+cover=cq.Compound.makeCompound([snap['install'](read('print/snap/compound-cap-x2.step'),x) for x in snap['XS']])
 for (x,r),(end,R) in zip([(x,r) for x,_,r,*a in PIN],[(x,r) for x,_,r,*a in PIN[1:]]):
     cone=cq.Solid.makeCone(r,R,end-x,(X+x,Y,13),(1,0,0))
     for label,item in [('plate',plate),('cover',cover)]:

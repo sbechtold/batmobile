@@ -111,12 +111,14 @@ On Windows use `py -3.12` and activate with `.venv\Scripts\Activate.ps1`. The cu
 
 ## What to print
 
-Use the [split axle kit](print/Batmobile-Split-Axles.zip) and [assembly guide](print/split/PRINT.md). The [chassis](print/split/chassis.stl) takes four removable caps and two grooved shafts. Test one cap and shaft on the small sample first. Keep the Hex B rims and M2×3 set screw. Install the [matched 10T and 18T gears](print/Batmobile-Matched-Gears.zip) together. [Gear instructions](print/wide10/GEARS.md) · [CAD and validation](cad/wide10/README.md). The previous plate and Hex B kit are historical inputs. [Drive rebuild](cad/split/README.md) · [Full print list](cad/wing36/PRINT.md).
+For the new compound supports, [download the snap mount kit](print/Batmobile-Snap-Mount.zip) and [test the 36 mm section first](print/snap/SNAP.md). Use two hook caps and two outer M2×6 screws. [CAD and checks](cad/snap/README.md)
+
+Use the [split axle kit](print/Batmobile-Split-Axles.zip) and [assembly guide](print/split/PRINT.md). The [chassis](print/snap/chassis.stl) takes four removable caps and two grooved shafts. Test one cap and shaft on the small sample first. Keep the Hex B rims and M2×3 set screw. Install the [matched 10T and 18T gears](print/Batmobile-Matched-Gears.zip) together. [Gear instructions](print/wide10/GEARS.md) · [CAD and validation](cad/wide10/README.md). The previous plate and Hex B kit are historical inputs. [Drive rebuild](cad/split/README.md) · [Full print list](cad/wing36/PRINT.md).
 
 ## Assembly checks
 
 1. With power disconnected, align the gear screw with the front axle hole and lower both axles into the split mounts. Seat the caps and check free rotation. Follow the [assembly guide](print/split/PRINT.md).
-2. Fit the compound gear and cover. Mount tires and rims. Check both front wheels turn together.
+2. Fit the compound gear and two hook caps. Mount tires and rims. Check both front wheels turn together.
 3. Fit the motor with its original pinion, the two forward clips and the rear strap. Check flange clearance. Mount the 9 V battery with two bridges and fit the switch with direct-thread M2 screws. Check actual fastener lengths, insert fit, voltage compatibility and wire clearance.
 4. Center the axles, set tracks and check tire rotation. Lower the shell vertically and secure it from below with four recessed M2×6 screws. See [body fasteners](specs/10-body-screws-and-insert-seats.md). Check that the car rolls straight before applying power.
 

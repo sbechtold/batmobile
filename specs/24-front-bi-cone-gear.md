@@ -1,5 +1,9 @@
 # 24 · Front bi-cone gear
 
+## Current compound mount
+
+Use a recessed M2×3 set screw or a fully seated M2×3 with head up to Ø4 × 2 on the snap plate. Check free rotation through the full side travel. [Rebuild and checks](../cad/snap/README.md) · [Test first](../print/snap/SNAP.md)
+
 ## Wide-tip production pair
 
 Use the 18T wide-tip bi-cone with 12.64 mm crest circle, 8.40 mm length, B hex socket and M2×3 locator. Install both new gears together. [Instructions](../print/wide10/GEARS.md) · [CAD checks](../cad/wide10/README.md)

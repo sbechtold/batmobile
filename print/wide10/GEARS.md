@@ -1,6 +1,6 @@
 # Wide-tip 10T and 18T bevel pair
 
-Print one compound-wide-10T and one bi-cone-wide-18T. Fit both together. Earlier gears with the same counts use different tooth profiles. Keep the existing split chassis, axle, M2×3 set screw, compound cover and motor. The motor spur still has 11 teeth.
+Print one compound-wide-10T and one bi-cone-wide-18T. Fit both together. Earlier gears with the same counts use different tooth profiles. Use the snap chassis and two hook caps with the split axle, M2×3 locator and motor. The motor spur still has 11 teeth.
 
 ![Original and revised 10T and 18T pairs at equal scale](comparison.jpg)
 
@@ -14,7 +14,7 @@ Use the upright STLs in 05-drive at 100% scale in mm. Start with the calibrated 
 ## Fit check
 
 1. Disconnect power. Point the steep face of the 18T gear toward the compound gear. Align the side pilot with the axle hole and lightly seat the M2×3 headless screw below the hub surface.
-2. Install the split axle caps. Lower the compound shaft while turning the wheels slightly to mesh. Secure the flat cover with four M2×6 screws.
+2. Install the split axle caps. Lower the compound shaft while turning the wheels slightly to mesh. Seat both motor-side hooks and secure each outer end with one M2×6.
 3. Before mounting the motor, turn the compound nine full turns by hand. Both front wheels should turn five times. Repeat in reverse and at each limit of axle side play. Add light wheel drag and check for slipping, shaft lift, rubbing at the cover or any tight spot. Stop if it binds. Inspect for print burrs before applying power.
 
-Printed smoothness, grip and durability are unverified. The cover has only 0.31 mm nominal clearance at the bi-cone.
+Printed smoothness, grip and durability are unverified. The bi-cone tooth sweep clears the new caps by at least 1.32 mm in the sampled positions.

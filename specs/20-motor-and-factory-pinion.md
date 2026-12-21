@@ -1,6 +1,10 @@
 # 20 · Motor and factory pinion
 
-## V30 current design
+## Current compound mount
+
+Fit the motor after both hooks engage. At nominal centers the pinion clears the caps by 0.55 mm and the flange by 0.60 mm. Check both with the motor secured. [Rebuild and checks](../cad/snap/README.md) · [Test first](../print/snap/SNAP.md)
+
+## V30 datum
 
 Use the original 24 × 33.5 can with attached pinion on axis Y3 Z22, 2.125 lower than V28.
 
