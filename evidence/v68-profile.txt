@@ -1,0 +1,28 @@
+CHECK adjusted 7104 max movement 3.4878388576764507
+CHECK concealed flange count 9174 max original height 41.03643798828125
+CHECK V68 tire outer 47.0 stations missing 0.25 mm cover 0
+CHECK V68 tire.001 outer 47.0 stations missing 0.25 mm cover 0
+CHECK nonadjacent fin triangle intersections 0
+CHECK symmetry 34 objects 456399 456399 on plane 2445
+CHECK reflected world max delta 0.0
+CHECK max crown center error mm 0.0224
+CHECK width at 0.45 mm depth X45:85 step 5 [3.002 2.989 3.088 2.639 2.433 2.252 2.135 2.105 2.08 ]
+CHECK max crown center error mm 0.0224
+CHECK width at 0.45 mm depth X45:85 step 5 [3.002 2.989 3.088 2.639 2.433 2.252 2.135 2.105 2.08 ]
+CHECK tip and wheel protection verified 97629
+CHECK Batmobile-V67-study.blend max side offset from best straight line Z29-48.75 mm 0.016
+CHECK center heights X40-94 step 2 [50.7359, 50.3398, 49.8651, 49.3232, 48.7238, 48.0754, 47.3851, 46.659, 45.9023, 45.1195, 44.3143, 43.4832, 42.5035, 41.5016, 40.5677, 39.6339, 38.7003, 37.7668, 36.8333, 35.8998, 34.9663, 34.0328, 33.0993, 32.0802, 31.0091, 29.231, 27.3746, 26.3156]
+CHECK Y 17 RMS second difference mm over 0.5 mm samples 0.01689
+CHECK Y 19 RMS second difference mm over 0.5 mm samples 0.00687
+CHECK Y 21 RMS second difference mm over 0.5 mm samples 0.00415
+CHECK maximum Y reversal X70-94 mm 0.9104175567626953
+CHECK V43 windshield roof and scoop positive side nonadjacent triangle overlaps 0
+CHECK Circle_Circle.002 positive side nonadjacent triangle overlaps 0
+CHECK Batmobile-V68-study.blend max side offset from best straight line Z29-48.75 mm 0.016
+CHECK center heights X40-94 step 2 [50.7359, 50.3398, 49.8651, 49.3232, 48.7238, 48.0754, 47.3851, 46.659, 45.9023, 45.1195, 44.3143, 43.4832, 42.5035, 41.5016, 40.5677, 39.6339, 38.7003, 37.7668, 36.8333, 35.8998, 34.9663, 34.0328, 33.0993, 32.0802, 31.0091, 29.231, 27.3746, 26.3156]
+CHECK Y 17 RMS second difference mm over 0.5 mm samples 0.01689
+CHECK Y 19 RMS second difference mm over 0.5 mm samples 0.00687
+CHECK Y 21 RMS second difference mm over 0.5 mm samples 0.00415
+CHECK maximum Y reversal X70-94 mm 0.0
+CHECK V43 windshield roof and scoop positive side nonadjacent triangle overlaps 0
+CHECK Circle_Circle.002 positive side nonadjacent triangle overlaps 0

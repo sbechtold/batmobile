@@ -1,0 +1,31 @@
+import bpy,numpy as np
+from mathutils.bvhtree import BVHTree
+def tree(n):
+ return BVHTree.FromObject(bpy.data.objects[n],bpy.context.evaluated_depsgraph_get())
+body=tree('Circle_Circle.002')
+Z=np.arange(29,49,.25)
+X=np.array([max(p.x for y in np.arange(33,46,.05) if (p:=body.ray_cast((125,y,z),(-1,0,0))[0])) for z in Z])
+print('CHECK',bpy.path.basename(bpy.data.filepath),'max side offset from best straight line Z29-48.75 mm',round(max(abs(X-np.polyval(np.polyfit(Z,X,1),Z))),4))
+panels=[tree(n) for n in ['V48 intake through rear arch','Circle.004_Circle.012','Circle.012_Circle.013']]
+def h(x,y):
+ return max(p.z for b in panels if (p:=b.ray_cast((x,y,65),(0,0,-1))[0]))
+print('CHECK center heights X40-94 step 2',np.round([h(x,0) for x in range(40,95,2)],4).tolist())
+for y in (17,19,21):
+ heights=np.array([h(x,y) for x in np.arange(58,93,.5)])
+ print('CHECK Y',y,'RMS second difference mm over 0.5 mm samples',round(np.mean(np.diff(heights,2)**2)**.5,5))
+# Cross the inner face diagonally, measuring reversals back toward the center.
+def reversal(x):
+ ys=[body.ray_cast((x,19,51.55-.36*x+s-19),(0,1,-1))[0].y for s in np.arange(26,42,.15)]
+ return max(np.maximum.accumulate(ys)-ys)
+print('CHECK maximum Y reversal X70-94 mm',max(map(reversal, np.arange(70,94.1,.5))))
+for name in ['V43 windshield roof and scoop','Circle_Circle.002']:
+ ob=bpy.data.objects[name]
+ m=ob.evaluated_get(bpy.context.evaluated_depsgraph_get()).data
+ m.calc_loop_triangles()
+ t=np.array([f.vertices[:] for f in m.loop_triangles])
+ v=np.array([p.co[:] for p in m.vertices])
+ x,y,z=v[t].mean(1).T
+ t=t[(x>36)&(y>21)&(z>12)]
+ b=BVHTree.FromPolygons(v,t,all_triangles=True)
+ hits=sum(1 for i,j in b.overlap(b) if i<j and not set(t[i]).intersection(t[j]))
+ print('CHECK',name,'positive side nonadjacent triangle overlaps',hits)

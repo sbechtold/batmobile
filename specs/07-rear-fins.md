@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V68 · Inside joins
+
+Carry the trunk into each inside fin face without inward folds. Preserve V67 side profile, flare and intake-to-exhaust arc. Defer any trailing curve and ribs. See [study](../cad/study68/README.md).
+
 ## V67 · Aft rake and trunk surface
 
 Follow a straight side line between the fin point and fender, rounding only into the ends. Fair the rear deck and inside channels while retaining the intake-to-trunk center arc, vents, tip positions, outward flare, wheel coverage and XZ reflection. No ribs. See [study](../cad/study67/README.md).

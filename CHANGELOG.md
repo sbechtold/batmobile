@@ -1,5 +1,9 @@
 # Change record
 
+## V68 · Inner fin channels
+
+Rebuilt the valley surfaces with a diagonal loft and recessed the old roof flange. Maximum measured inward travel at 49 stations dropped from 0.9104 mm to zero. Side straightness and center heights match V67. Verified mirrored geometry, tire coverage and local triangle checks. See [evidence](evidence/v68-profile.txt). Study only. No physical fit or print tests.
+
 ## V67 · Trailing edges and rear deck
 
 Straightened the main rake, subdivided inner channels locally and smoothed around the fixed center arc. Compared V66 and V67 side sections and deck heights. Local second differences vary by station. Verified exact reflection, protected wheel and tip vertices, tire cover samples and upper side triangle checks. See [evidence](evidence/v67-profile.txt). No production changes. Physical print and fit unverified.
