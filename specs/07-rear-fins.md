@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V65 rounded fin edge
+
+Let the broad shoulder narrow gradually into the rounded crest. Retain the straight outward guide, V64 pointed tip, wheel protection and XZ symmetry. See [study](../cad/study65/README.md).
+
 ## V64 leading edge
 
 Remove the inward turn above the side vents as the shoulder enters the fin. Retain the V63 wheel opening, straight crest and mirrored layout. See [study](../cad/study64/README.md).

@@ -1,5 +1,7 @@
 # 1989 Batmobile · motorized print project
 
+[V65 gradual fin rounding](cad/study65/README.md) · Exterior review only.
+
 [V64 leading fin transition](cad/study64/README.md) · Exterior review only.
 
 [V63 rear shoulder study](cad/study63/README.md) · Exterior review only.

@@ -1,5 +1,9 @@
 # Change record
 
+## V65 · eased fin edge
+
+The crest narrows from 3.11 to 2.08 mm measured 0.45 mm below its top over 40 mm of travel. Tip and protected wheel vertices matched V64. The seven leading shoulder checks showed no measurable inward reversal at four decimal places. See [checks](evidence/v65-profile.txt). No production changes. Print and physical fit remain unverified.
+
 ## V64 · leading fin transition
 
 Filled the leading shoulder dip on the master side. Maximum sampled inward travel dropped from 0.6861 to 0.0006 mm over seven diagonal sections. Symmetry, local overlap, sampled crest and tire coverage checks passed. See [results](evidence/v64-profile.txt). Exterior only. Physical fit and printability remain unverified.
