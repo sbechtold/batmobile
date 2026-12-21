@@ -43,6 +43,33 @@ for o in sc.objects:
  if o.name=='Cylinder':o.color=(.66,.042,.022,1)
  elif o.name.startswith('Circle.013') or o.name=='Cylinder.001':o.color=(.22,.24,.27,1)
 focal=68
+if '--inspect-roots' in sys.argv:
+ # Render-only diagnostic. Replace custom shading with geometric vertex
+ # normals on the inner fin roots. Do not save over the source study.
+ import numpy as np
+ m=sc.objects['Circle_Circle.002'].data
+ def vectors(data,key):
+  a=np.empty((len(data),3),'f')
+  data.foreach_get(key,a.ravel())
+  return a
+ p=vectors(m.vertices,'co')
+ ids=np.empty(len(m.loops),'i')
+ m.loops.foreach_get('vertex_index',ids)
+ n=vectors(m.corner_normals,'vector')
+ g=vectors(m.vertex_normals,'vector')[ids]
+ x,y,z=p[ids].T
+ def band(v,a,b):
+  t=np.clip(np.minimum(v-a,b-v)/2,0,1)
+  return t*t*(3-2*t)
+ w=band(x,44,96)*band(abs(y),19,36)*band(z,17,43)
+ print('Inverted corner normals in patch',np.sum(((g*n).sum(1)<0)&(w>.99)))
+ n+=w[:,None]*(g-n)
+ n/=np.maximum(np.linalg.norm(n,axis=1,keepdims=True),1.e-8)
+ m.normals_split_custom_set(n.tolist())
+ bpy.context.view_layer.update()
+ assert np.array_equal(p,vectors(m.vertices,'co'))
+ view('root-check',(9,0,23),(302,-306,140),0,(2100,1150))
+ sys.exit(0)
 view('front',(-7,0,22),(-298,-310,147),0,(2100,1150))
 view('rear',(9,0,23),(302,-306,140),0,(2100,1150))
 view('side',(0,0,27),(0,-300,0),245,(2100,660))

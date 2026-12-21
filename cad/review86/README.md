@@ -11,3 +11,11 @@ Import Batmobile-V86-exterior-proof.stl in mm. Check scale against the bounds in
 This proof uses a 0.2 mm symmetric surface grid, gap closure, interior flood fill and a one-cell allowance on exposed surfaces. The output has a generic arched underside relief and drop-on axle slots. It excludes the wheels and has no threaded seats, flush chassis interface or equipment fit certification. It cannot be bolted to the production chassis as supplied. Use the existing production revision for a mechanical build. Do not substitute this proof for the production shell.
 
 The checker reloads the STL and tests connected regions, positive volume, triangle area and opposite directed edge pairs. These tests do not detect all possible self-intersections or certify physical fit.
+
+## Fin root diagnostic
+
+After the complete renders, run `sh cad/review86/roots.sh`. It checks for opposing Blender corner and vertex normals, applies vertex normals locally for one render and asserts identical body vertex positions. The comparison isolates the large dark patch. A fine mark remains near its upper edge. This diagnostic changes neither the saved study nor the STL.
+
+## Fin root diagnostic
+
+After the complete renders, run `sh cad/review86/roots.sh`. It checks for opposing Blender corner and vertex normals, applies vertex normals locally for one render and asserts identical body vertex positions. The comparison isolates the large dark patch. A fine mark remains near its upper edge. This diagnostic changes neither the saved study nor the STL.
