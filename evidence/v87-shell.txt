@@ -1,0 +1,22 @@
+bounds (-112.75983428955078, 113.77510070800781, -48.46928787231445, 48.464332580566406, 0.0, 52.42647933959961) faces 818368
+volume mm3 345477.8375843856 degenerate 0
+repeated directed edges 0 mismatch 0
+regions [818368]
+V86 nonadjacent triangle intersections in review zones 0
+V86 1 side panel minus recess mm [9.642 8.737 7.059 6.496 4.258]
+V86 -1 side panel minus recess mm [9.648 8.741 7.07  6.482 4.243]
+V86 -1 root rows 10 median / p95 chord deviation (um) [0.134 3.977]
+V86 -1 folds rows 26 median / p95 chord deviation (um) [1.778 8.314]
+V86 1 root rows 10 median / p95 chord deviation (um) [0.195 3.653]
+V86 1 folds rows 26 median / p95 chord deviation (um) [1.781 7.702]
+V87 nonadjacent triangle intersections in review zones 0
+V87 1 side panel minus recess mm [3.202 3.266 3.12  3.26  3.203]
+V87 -1 side panel minus recess mm [3.209 3.263 3.098 3.257 3.216]
+V87 -1 root rows 10 median / p95 chord deviation (um) [0.07 2.62]
+V87 -1 folds rows 26 median / p95 chord deviation (um) [1.669 7.582]
+V87 1 root rows 10 median / p95 chord deviation (um) [0.136 3.714]
+V87 1 folds rows 26 median / p95 chord deviation (um) [1.689 7.411]
+8e5b0264116d993e2279e15d9412d7831074ea5d84d236f29f907b36295753b8  build/full86/solid.raw
+dbe85db3de437de66283fe9c70f8ad96707e69c7d2aed5eac0a1526c5855149f  build/m87/Batmobile-V87-car.jpg
+67a1f21706a060e1bcccfadc8b0f56bbb58d6cc75c4e22055487805875ba4c54  build/m87/Batmobile-V87-details.jpg
+9474ec6a10f466b30e336a70f285ae1c1bc3292aa6700c53f080e874c6423379  build/m87/Batmobile-V87-exterior-proof.stl

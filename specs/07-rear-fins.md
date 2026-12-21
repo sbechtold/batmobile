@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V87 exterior proof · Root and spine cleanup
+
+Regenerate from the symmetric V86 half grid without carrying Blender shading normals into the STL. Smooth along the four spines and blend the inner roots more broadly. Keep the original spine layout, crown bevel and trailing points. Restrict filtering around the wheel opening. Compare local variation on both sides with V86. [Measurements](../evidence/v87-shell.txt)
+
 ## V85 · Lateral continuity
 
 Keep V84 side arcs, tip stations and crown bevel. Reduce the turn toward the center at the ends of all four outer folds. Use a gradual taper along the bottom fold into the fender. Inspect from below and above. Preserve XZ reflection. See [measurements](../evidence/v85-ribs.txt).

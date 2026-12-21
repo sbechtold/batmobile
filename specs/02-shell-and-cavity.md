@@ -1,5 +1,9 @@
 # 02 · Shell and cavity
 
+## V87 exterior proof · Side pipe backing
+
+Bring the side pocket floor to approximately 3 mm inside the adjacent upper panel. Use two rounded runs in relief with collars, a ribbed coupling and circular fitting. Back the pipes with solid material to eliminate deep spaces behind them. Verify sample depths under 4 mm on both sides. Retain the V86 proof underside and wheel cuts. [Build notes](../cad/study87/README.md)
+
 ## V86 exterior proof derivative
 
 For slicer inspection only. Preserve V86 as the source. Mirror the sampled body across XZ. Cut a 42 mm wide underside opening from X −80 to 83 with an arched ceiling up to Z23 in assembly space. Relieve the wheel pockets to radii 13.9 and 16.05 mm for the front and rear respectively, with 7 mm nominal bottom-open axle slots. Rebase to Z0 after meshing. Dimensions are nominal before smoothing. No fastener or motor interface is specified for this proof. [Build procedure](../cad/review86/README.md)
