@@ -1,0 +1,6 @@
+Front-26mm one build item, two closed oriented meshes 16374 16628
+Rear-30.25mm one build item, two closed oriented meshes 16374 16628
+All-4-Wheels one build item, two closed oriented meshes 65496 66512
+Front-26mm aligned STL pair and shared boundary verified
+Rear-30.25mm aligned STL pair and shared boundary verified
+All-4-Wheels aligned STL pair and shared boundary verified

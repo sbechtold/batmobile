@@ -14,5 +14,7 @@ for name in ['preview.jpg','angles.jpg','outlines.png']:
 for p in sorted(B.glob('*.stl')):
     if not p.name.startswith('front-drive-') and 'tire' not in p.name and 'chassis' not in p.name:
         files[('05-drive/' if 'front-drive' in p.name else '06-straps/')+p.name]=p
-assert len(files)==38,len(files)
+for name in ['All-4-Wheels.3mf','Front-26mm.3mf','Rear-30.25mm.3mf','Aligned-STLs.zip','PRINT.md','plate.jpg']:
+    files['04-wheels/H2D/'+name]=Path('print/h2d')/name
+assert len(files)==44,len(files)
 kit['pack'](D/'Batmobile-V36-complete.zip',files)

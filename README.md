@@ -88,6 +88,8 @@
 
 [V43 exterior study](cad/study43/README.md) · [Hood and side renders](evidence/Batmobile-V43-side.jpg).
 
+[H2D four-wheel plate](print/h2d/All-4-Wheels.3mf) · [Aligned STL pairs](print/h2d/Aligned-STLs.zip) · [Two-material setup and test](print/h2d/PRINT.md) · [Preview](print/h2d/plate.jpg)
+
 Use **V36 shell and split bearing chassis with direct M2 strap pilots**, two 26 mm front tires, two 30.25 mm rear tires and four common 19.5 mm rims. [Print guide](cad/wing36/PRINT.md) · [Rebuild](cad/wing36/README.md).
 
 [25 active specs and one retired](specs/README.md) · [Change history](CHANGELOG.md) · [Fit instructions](print/split/PRINT.md) · [Update rules](AGENTS.md)

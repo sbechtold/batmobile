@@ -1,5 +1,9 @@
 # Change record
 
+## H2D dual-material wheels
+
+Added front, rear and four-wheel models, each with two material parts. The PETG Hex B mesh and V30/V29 tread surfaces are retained. The TPU follows the keys and lips without the snap preload. Reopened the three models in lib3mf and checked both aligned STL groups per layout. The full packager now includes this optional workflow. Bambu Studio slicing, material settings and physical retention remain untested. [Build](cad/h2d/README.md) · [Checks](evidence/h2d.txt)
+
 ## V91 · Local surface cleanup
 
 Smoothed the front flanks, rear quarters and cockpit surround on V90. The reopened STL retained the original bounds, topology and protected detail strips. One closed region, exact XZ mirror, no detected nonadjacent intersections. No mechanical edits. Sliced finish, minimum walls and physical fit remain unchecked. [Checks](evidence/v91-detail.txt) · [Generator](cad/study91/README.md)

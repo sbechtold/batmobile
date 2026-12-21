@@ -1,5 +1,9 @@
 # 18 · Rear tire
 
+## H2D dual-material option
+
+Keep the Hex B rim and its six keys. For simultaneous printing use the shared tire boundary without snap preload. Preserve the standard snap files for separate prints. [Print instructions](../print/h2d/PRINT.md) · [Build](../cad/h2d/README.md)
+
 ## V30 current design
 
 Two V29 TPU tires, 30.25 OD by 16 wide, rear only. Both ends use the same rim.

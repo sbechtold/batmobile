@@ -1,5 +1,9 @@
 # 17 · Front tire
 
+## H2D dual-material option
+
+Keep the Hex B rim and its six keys. For simultaneous printing use the shared tire boundary without snap preload. Preserve the standard snap files for separate prints. [Print instructions](../print/h2d/PRINT.md) · [Build](../cad/h2d/README.md)
+
 ## V30 current design
 
 Two 26 OD by 16 wide TPU tires on V29 rims. Maintain 0.10 radial bead interference and six matching key pockets. Check bead retention by hand.

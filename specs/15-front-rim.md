@@ -1,5 +1,9 @@
 # 15 · Front rim
 
+## H2D dual-material option
+
+Keep the Hex B rim and its six keys. For simultaneous printing use the shared tire boundary without snap preload. Preserve the standard snap files for separate prints. [Print instructions](../print/h2d/PRINT.md) · [Build](../cad/h2d/README.md)
+
 ## Hex B production update
 
 Two common 19.5 rims, 12 deep Hex B sockets, M2×6 end screws with 4.4 × 2.3 head pockets. Keep front tires. [Assembly](../print/hex-b/PRINT.md) · [CAD and checks](../cad/hex-b/README.md)

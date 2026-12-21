@@ -2,6 +2,10 @@
 
 Use the V36 shell with the included chassis, with split axle mounts and direct M2 strap pilots. Both seat on the Z3 underside plane, 3 mm above the road. The plate is 3.5 mm thick and nests inside a shell ledge with 0.28 mm nominal clearance per side. The mounting direction is unchanged. Dimensions in mm.
 
+## H2D wheel option
+
+For a dual-material print use 04-wheels/H2D/PRINT.md and All-4-Wheels.3mf. Skip the four loose rims, four loose tires and tire fitting steps below. Retain the four recessed wheel screws. The standard separate prints remain available for single-material use.
+
 ## Print list
 
 | File or folder | Quantity |

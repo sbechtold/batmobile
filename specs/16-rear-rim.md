@@ -1,5 +1,9 @@
 # 16 · Rear rim
 
+## H2D dual-material option
+
+Keep the Hex B rim and its six keys. For simultaneous printing use the shared tire boundary without snap preload. Preserve the standard snap files for separate prints. [Print instructions](../print/h2d/PRINT.md) · [Build](../cad/h2d/README.md)
+
 ## Hex B production update
 
 Use the same screw-retained wheels on both axles. Retain six keys and vents. 2.30 clearance through the 1.70 web, 4.30 across flats, 12 deep. Keep rear tires. [Assembly](../print/hex-b/PRINT.md) · [CAD and checks](../cad/hex-b/README.md)
