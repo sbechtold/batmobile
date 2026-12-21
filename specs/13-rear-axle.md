@@ -1,6 +1,12 @@
 # 13 · Rear axle
 
-## Hex B production update
+## Split bearing production update
+
+86 long. Round 3.60 journals, 5.60 wide at ±15.00 from center. Keep 78 track and recessed wheel screws. [Print instructions](../print/split/PRINT.md) · [Rebuild](../cad/split/README.md)
+
+Earlier designs follow for reference.
+
+## Hex B history
 
 86 long, 4.00 across flats, track 78, Z15.125. Two 11.75 outer spacers. [Assembly](../print/hex-b/PRINT.md) · [CAD and checks](../cad/hex-b/README.md)
 

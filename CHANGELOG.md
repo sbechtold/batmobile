@@ -1,5 +1,9 @@
 # Change record
 
+## Split bearing chassis and located front gear
+
+Four open saddles, common caps with eight M2×8 screws, two journaled shafts and one blind seat for an M2×3 hub screw. Retained Hex B rims, gear, original tracks and direct M2 accessories. Removed loose spacers from current packages. [Build](cad/split/README.md) · [Assembly](print/split/PRINT.md). Checked five single solids and closed meshes, nominal rotation envelopes, shaft drop, screw access, hub alignment and V36 shell drop over cap heads. Both archives verified against inputs. No physical print, running test or study shell approval.
+
 ## V47 · flush gun covers
 
 Spec 03. [Rebuild](cad/study47/README.md) · [Surface checks](evidence/v47-panels.txt). Both doors follow the wing skin with recessed seams, slots and latches. Checked 33,726 points per side and reviewed oblique and overview renders. Faint perimeter shading remains at grazing angles. Cosmetic depths are provisional. Open study surfaces still require integration and wall and clearance validation. Production parts unchanged.

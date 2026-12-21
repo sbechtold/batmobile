@@ -1,6 +1,12 @@
 # 12 · Front axle
 
-## Hex B production update
+## Split bearing production update
+
+76 long. Round 3.60 journals, 5.60 wide at ±13.2 from center. A 2.25 diameter blind seat 1.10 deep on the upper flat sits 3.84839 toward the hub from center. Fit gear before lowering into the saddles. [Print instructions](../print/split/PRINT.md) · [Rebuild](../cad/split/README.md)
+
+Earlier designs follow for reference.
+
+## Hex B history
 
 76 long, 4.00 across flats, track 68, Z13. Two 9.75 outer spacers. Center before tightening the hub. [Assembly](../print/hex-b/PRINT.md) · [CAD and checks](../cad/hex-b/README.md)
 

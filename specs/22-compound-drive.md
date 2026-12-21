@@ -1,6 +1,12 @@
 # 22 · Compound drive
 
-## Hex B production update
+## Split bearing production update
+
+Install the axle and bi-cone first. Rotate the shaft gently while lowering the compound into engagement. [Print instructions](../print/split/PRINT.md) · [Rebuild](../cad/split/README.md)
+
+Earlier designs follow for reference.
+
+## Hex B history
 
 Compound assembly unchanged. Verify mesh by hand after seating the hub screw. [Assembly](../print/hex-b/PRINT.md) · [CAD and checks](../cad/hex-b/README.md)
 

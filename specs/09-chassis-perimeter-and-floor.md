@@ -1,5 +1,11 @@
 # 09 · Chassis perimeter and floor
 
+## Split bearing production update
+
+Keep the direct M2 strap pilots and four body clearance seats. Replace the four bearing towers with lower saddles and removable caps. [Print instructions](../print/split/PRINT.md) · [Rebuild](../cad/split/README.md)
+
+Earlier designs follow for reference.
+
 ## Direct M2 chassis update
 
 The [revised plate](../cad/direct-m2/build.py) uses eight blind 1.65 mm diameter pilots, 4.6 mm deep, at the existing motor and battery centers. Use M2×6 through 3 mm feet for 3 mm engagement. Check printed grip by hand. The body screw counterbores and shell inserts remain unchanged.

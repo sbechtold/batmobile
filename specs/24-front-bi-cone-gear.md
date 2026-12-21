@@ -1,6 +1,12 @@
 # 24 · Front bi-cone gear
 
-## Hex B production update
+## Split bearing production update
+
+Reuse the Hex B gear. A flat-point M2×3 headless screw threads in the hub and enters the blind axle seat. Nominal hub pilot axis Y +3.84839. No loose thrust ring. [Print instructions](../print/split/PRINT.md) · [Rebuild](../cad/split/README.md)
+
+Earlier designs follow for reference.
+
+## Hex B history
 
 Keep V8 teeth and nominal gear position. Add 4.80 hub opposite the pinion with radial M2×2 headless screw into 1.65 pilot, 4.30 across flats through socket, 2.94 thrust spacer on the steep side. Check axial float and eccentricity. [Assembly](../print/hex-b/PRINT.md) · [CAD and checks](../cad/hex-b/README.md)
 

@@ -1,6 +1,12 @@
 # 19 · Retaining collar (retired)
 
-## Hex B production update
+## Split bearing production update
+
+Groove shoulders locate the shafts. Omit both outer sleeves and the thrust ring. Recessed wheel screws retain the rims. [Print instructions](../print/split/PRINT.md) · [Rebuild](../cad/split/README.md)
+
+Earlier designs follow for reference.
+
+## Hex B history
 
 Old collars remain retired. Loose spacers control side play. End screws secure the wheels. [Assembly](../print/hex-b/PRINT.md) · [CAD and checks](../cad/hex-b/README.md)
 

@@ -1,6 +1,12 @@
 # 14 · Hex fit and calibration
 
-## Hex B production update
+## Split bearing production update
+
+Retain B interfaces at the wheels and gear. Trial-fit the actual cap and journal with two M2×8 screws on the test seat. Check 0.20 nominal radial clearance and 0.40 total lateral play. [Print instructions](../print/split/PRINT.md) · [Rebuild](../cad/split/README.md)
+
+Earlier designs follow for reference.
+
+## Hex B history
 
 Sample A was too tight. B slid through and was selected for screw retention. Both shaft profiles are 4.00 across flats, sockets 4.30. End pilots 1.65 × 5.50. Verify grip and rotational play on printed parts. [Assembly](../print/hex-b/PRINT.md) · [CAD and checks](../cad/hex-b/README.md)
 

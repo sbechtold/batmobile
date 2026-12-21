@@ -4,9 +4,9 @@
 
 [V43 exterior study](cad/study43/README.md) · [Hood and side renders](evidence/Batmobile-V43-side.jpg).
 
-Use **V36 shell and V30 chassis with direct M2 strap pilots**, two 26 mm front tires, two 30.25 mm rear tires and four common 19.5 mm rims. [Print guide](cad/wing36/PRINT.md) · [Rebuild](cad/wing36/README.md).
+Use **V36 shell and split bearing chassis with direct M2 strap pilots**, two 26 mm front tires, two 30.25 mm rear tires and four common 19.5 mm rims. [Print guide](cad/wing36/PRINT.md) · [Rebuild](cad/wing36/README.md).
 
-[25 active specs and one retired](specs/README.md) · [Change history](CHANGELOG.md) · [Fit instructions](print/hex-b/PRINT.md) · [Update rules](AGENTS.md)
+[25 active specs and one retired](specs/README.md) · [Change history](CHANGELOG.md) · [Fit instructions](print/split/PRINT.md) · [Update rules](AGENTS.md)
 
 ![V36 side profile and assembly](evidence/Batmobile-V36-preview.jpg)
 
@@ -29,14 +29,12 @@ On Windows use `py -3.12` and activate with `.venv\Scripts\Activate.ps1`. The cu
 
 ## What to print
 
-Use the updated [chassis STL](print/direct-m2/Batmobile-Chassis-M2.stl) or [STEP](print/direct-m2/Batmobile-Chassis-M2.step) in place of the old insert plate. Only the four shell mounts use inserts. Rebuild the plate alone with `python cad/direct-m2/build.py` after generating the V30 STEP. The V36 packaging script uses the checked-in direct M2 models.
-
-Use the [V36 print list](cad/wing36/PRINT.md). Use the [Hex B kit](print/Batmobile-Hex-B.zip) for both axles, four rims, spacers and front bi-cone. Keep the compound gear and tires. [Rebuild the drive](cad/hex-b/README.md).
+Use the [split axle kit](print/Batmobile-Split-Axles.zip) and [assembly guide](print/split/PRINT.md). The [chassis](print/split/chassis.stl) takes four removable caps and two grooved shafts. Test one cap and shaft on the small sample first. Keep the Hex B rims and bi-cone, use an M2×3 set screw and omit loose spacers. The previous plate and Hex B kit are historical inputs. [Drive rebuild](cad/split/README.md) · [Full print list](cad/wing36/PRINT.md).
 
 ## Assembly checks
 
-1. Test the chosen shafts through the bearings and hubs. Snap tires over the aligned rim keys. Confirm assembled diameters of 26 mm front and 30.25 mm rear.
-2. Lower the compound gear into the open cradle and fit the flat cover with four M2×6 screws. Install the thrust spacer, hex drive and recessed fasteners per the [assembly guide](print/hex-b/PRINT.md). Point the short steep bevel toward the compound pinion. Keep power disconnected and turn the assembly by hand.
+1. With power disconnected, align the gear screw with the front axle hole and lower both axles into the split mounts. Seat the caps and check free rotation. Follow the [assembly guide](print/split/PRINT.md).
+2. Fit the compound gear and cover. Mount tires and rims. Check both front wheels turn together.
 3. Fit the motor with its original pinion, the two forward clips and the rear strap. Check flange clearance. Mount the 9 V battery with two bridges and fit the switch with direct-thread M2 screws. Check actual fastener lengths, insert fit, voltage compatibility and wire clearance.
 4. Center the axles, set tracks and check tire rotation. Lower the shell vertically and secure it from below with four recessed M2×6 screws. See [body fasteners](specs/10-body-screws-and-insert-seats.md). Check that the car rolls straight before applying power.
 
