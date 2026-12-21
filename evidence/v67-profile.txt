@@ -1,0 +1,24 @@
+CHECK deck V48 intake through rear arch max correction 0.5072093225621276
+CHECK deck Circle.004_Circle.012 max correction 0.6075720563951933
+CHECK deck Circle_Circle.002 max correction 0.5056014638522387
+CHECK valley max correction 1.7031159191060241
+CHECK V67 tire outer 47.0 stations missing 0.25 mm cover 0
+CHECK V67 tire.001 outer 47.0 stations missing 0.25 mm cover 0
+CHECK nonadjacent fin triangle intersections 0
+CHECK symmetry 34 objects 456399 456399 on plane 2445
+CHECK reflected world max delta 0.0
+CHECK max crown center error mm 0.0224
+CHECK width at 0.45 mm depth X45:85 step 5 [3.002 2.989 3.088 2.639 2.433 2.252 2.135 2.105 2.08 ]
+CHECK max crown center error mm 0.0224
+CHECK width at 0.45 mm depth X45:85 step 5 [3.002 2.989 3.088 2.639 2.433 2.252 2.135 2.105 2.08 ]
+CHECK tip and wheel protection verified 28653
+CHECK Batmobile-V66-study.blend max side offset from best straight line Z29-48.75 mm 0.9418
+CHECK center heights X40-94 step 2 [50.7359, 50.3398, 49.8651, 49.3232, 48.7238, 48.0754, 47.3851, 46.659, 45.9023, 45.1195, 44.3143, 43.4832, 42.5035, 41.5016, 40.5677, 39.6339, 38.7003, 37.7668, 36.8333, 35.8998, 34.9663, 34.0328, 33.0993, 32.0802, 31.0091, 29.231, 27.3746, 26.3156]
+CHECK Y 17 RMS second difference mm over 0.5 mm samples 0.02144
+CHECK Y 19 RMS second difference mm over 0.5 mm samples 0.00648
+CHECK Y 21 RMS second difference mm over 0.5 mm samples 0.00343
+CHECK Batmobile-V67-study.blend max side offset from best straight line Z29-48.75 mm 0.016
+CHECK center heights X40-94 step 2 [50.7359, 50.3398, 49.8651, 49.3232, 48.7238, 48.0754, 47.3851, 46.659, 45.9023, 45.1195, 44.3143, 43.4832, 42.5035, 41.5016, 40.5677, 39.6339, 38.7003, 37.7668, 36.8333, 35.8998, 34.9663, 34.0328, 33.0993, 32.0802, 31.0091, 29.231, 27.3746, 26.3156]
+CHECK Y 17 RMS second difference mm over 0.5 mm samples 0.01689
+CHECK Y 19 RMS second difference mm over 0.5 mm samples 0.00687
+CHECK Y 21 RMS second difference mm over 0.5 mm samples 0.00415

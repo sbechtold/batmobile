@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V67 · Aft rake and trunk surface
+
+Follow a straight side line between the fin point and fender, rounding only into the ends. Fair the rear deck and inside channels while retaining the intake-to-trunk center arc, vents, tip positions, outward flare, wheel coverage and XZ reflection. No ribs. See [study](../cad/study67/README.md).
+
 ## V66 · Shoulder and trailing base
 
 Blend the shoulder ridge gradually into the crown. Carry the trailing edge directly into the rounded fender above the lamps without a raised foot. Preserve V65 tips, straight overhead flare, XZ symmetry and wheel coverage. Keep ribs deferred. See [study](../cad/study66/README.md).

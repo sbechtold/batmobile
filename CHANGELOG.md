@@ -1,5 +1,9 @@
 # Change record
 
+## V67 · Trailing edges and rear deck
+
+Straightened the main rake, subdivided inner channels locally and smoothed around the fixed center arc. Compared V66 and V67 side sections and deck heights. Local second differences vary by station. Verified exact reflection, protected wheel and tip vertices, tire cover samples and upper side triangle checks. See [evidence](evidence/v67-profile.txt). No production changes. Physical print and fit unverified.
+
 ## V66 · Rear fin joins
 
 Revised both roots with local distance filters. Added matched close-ups and seven camera views. Verified exact reflection, protected tips and wheel region, sampled tire cover and zero nonadjacent intersections in the tested upper rear sides. See [checks](evidence/v66-profile.txt). No production changes. Physical fit and printability remain unverified.
