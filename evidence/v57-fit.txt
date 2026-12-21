@@ -1,0 +1,6 @@
+CHECK V57 tire outer 47.0 stations missing 0.25 mm cover 0
+CHECK V57 tire.001 outer 47.0 stations missing 0.25 mm cover 0
+CHECK peak movement 8.789626492300155
+CHECK nonadjacent fin triangle intersections 0
+CHECK moved 56844 protected 54695
+CHECK rib keys removed, crown and arch fixed

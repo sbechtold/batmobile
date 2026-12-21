@@ -1,5 +1,9 @@
 # Change record
 
+## V57 · bare fin fit
+
+Removed rib shape keys from the review copy, pulled the lower trailing edge into the shoulder and smoothed the joint. Checked the protected geometry against the V56 bare basis, rear intersections and projected tire coverage. See [checks](evidence/v57-fit.txt). No production changes. Physical fit and wall thickness remain unverified.
+
 ## V56 · arched fin ribs
 
 Changed only the rib shape key geometry. Checked the reopened base against V55, the fin triangles for intersections, and the rear tire cover in plan. See [checks](evidence/v56-arches.txt). No production changes. Physical print quality and tip strength remain unverified.

@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V57 fin fit before ribs
+
+Review each fin as an uninterrupted surface. Blend the lower trailing edge into the body above the lights. Keep the upper sweep, rear wheel opening and tire cover. Hold rib work until the fin fit is accepted. See [study](../cad/study57/README.md).
+
 ## V56 arched ribs
 
 Keep the V55 continuous fin geometry and its angle fixed. Each rib rises to a rounded high point inboard of the outside edge and narrows toward a single outward point. Retain four ribs per side. See [study](../cad/study56/README.md).
