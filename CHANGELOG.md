@@ -1,5 +1,9 @@
 # Change record
 
+## V88 · Three rear spines
+
+Removed the lowest point and blended the web into each rear fender. All three upper tip positions agree with V87 at the sampled precision. The reloaded body has one closed region and no detected local intersections. V87 pipework, underside and mechanical limitations carry forward. Support removal and physical fit remain untested. [Evidence](evidence/v88-fins.txt) · [Rebuild](cad/study88/README.md)
+
 ## V87 · Fin surfaces and shallow side pipes
 
 Rebuilt the proof with smoothed inner roots, directional rib smoothing and supported pipe detail. Ten sampled recess depths dropped from 4.24–9.65 mm to 3.10–3.27 mm. Median short-distance chord deviations decreased along both rib sets. Root p95 improved on one side and rose slightly on the other. The reloaded mesh has one closed region and no detected intersections in the edited areas. [Evidence](evidence/v87-shell.txt) · [Rebuild](cad/study87/README.md). No motor fit, wall or physical print approval. Production files unchanged.

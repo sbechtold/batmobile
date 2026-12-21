@@ -1,5 +1,7 @@
 # 1989 Batmobile · motorized print project
 
+[V88 three-spine fins](cad/study88/README.md) · Exterior proof only.
+
 [V87 fin cleanup and shallow side pipes](cad/study87/README.md) · Exterior proof only.
 
 [V86 complete views and exterior print proof](cad/review86/README.md) · Body only for visual inspection.

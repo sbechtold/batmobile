@@ -1,0 +1,15 @@
+fixed 399665 of 409182 max displacement 4.4685545
+bounds (-112.75983428955078, 113.77510070800781, -48.46928787231445, 48.464332580566406, 0.0, 52.42647933959961) faces 818368
+volume mm3 345101.7739186607 degenerate 0
+repeated directed edges 0 mismatch 0
+regions [818368]
+V87 nonadjacent triangle intersections in review zones 0
+V87 -1 profile peaks (z,x) [(25.6, 104.1), (33.6, 104.97), (41.0, 109.37), (48.2, 113.77)]
+V87 1 profile peaks (z,x) [(25.6, 104.1), (33.6, 104.97), (41.0, 109.38), (48.2, 113.77)]
+V88 nonadjacent triangle intersections in review zones 0
+V88 -1 profile peaks (z,x) [(33.6, 104.97), (41.0, 109.37), (48.2, 113.77)]
+V88 1 profile peaks (z,x) [(33.6, 104.97), (41.0, 109.38), (48.2, 113.77)]
+9474ec6a10f466b30e336a70f285ae1c1bc3292aa6700c53f080e874c6423379  build/m87/Batmobile-V87-exterior-proof.stl
+c88537c2c312d9cbe01738548679c1e896df391a2512f4b8038269792e9ad95f  build/m88/Batmobile-V88-car.jpg
+83d4b278b361287ac081e5d96d97ebed30e43da0a3dd424c2b26d1940e13443d  build/m88/Batmobile-V88-fins.jpg
+9dfc9cd66bbfb70fde6628a044f5f1ce4dc199260da9005a90deebb68da8f722  build/m88/Batmobile-V88-exterior-proof.stl

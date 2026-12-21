@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V88 · Three spines
+
+Retain the top bevel and the upper three V87 ridges. Remove the lowest rib and its tip on both sides. Blend the lower web into the fender without adding a fourth peak. Protect the wheel opening and shallow side pipes. [Profile checks](../evidence/v88-fins.txt)
+
 ## V87 exterior proof · Root and spine cleanup
 
 Regenerate from the symmetric V86 half grid without carrying Blender shading normals into the STL. Smooth along the four spines and blend the inner roots more broadly. Keep the original spine layout, crown bevel and trailing points. Restrict filtering around the wheel opening. Compare local variation on both sides with V86. [Measurements](../evidence/v87-shell.txt)
