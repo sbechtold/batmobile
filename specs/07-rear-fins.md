@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V62 continuous roots and XZ symmetry
+
+Shape the positive Y quarter. Soften the transition down into the rear fender and broaden the trailing return while protecting the V61 straight upper edges and tire openings. Mirror across Y = 0 with X along the car. Require equal reflected world vertex positions across the entire evaluated exterior. Keep ribs deferred. See [study](../cad/study62/README.md).
+
 ## V61 overhead alignment
 
 Use a single straight crest guide per side with 0.196 mm outward travel per mm rearward. Hold the sampled inner and outer edges within 0.10 mm of parallel lines before the tip taper and track the midpoint through the taper. Keep ribs off. See [study](../cad/study61/README.md).

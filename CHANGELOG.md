@@ -1,5 +1,9 @@
 # Change record
 
+## V62 · mirrored exterior
+
+Smoothed the master fin root and widened the lower transition. Mirrored the exterior and paired detail meshes in the original orientation. See [symmetry, coverage and fin checks](evidence/v62-profile.txt). Cosmetic study only. Physical fit, wall thickness and printing remain unverified.
+
 ## V61 · straight overhead fin edges
 
 Rebuilt the rolled crowns on straight guides from V60. Maximum sampled edge deviation before taper fell from 1.870 to 0.089 mm. Sampled side heights changed by at most 0.087 mm. Tire coverage and upper rear overlap checks passed. See [results](evidence/v61-profile.txt). Production files unchanged. Physical fit and printability remain unverified.

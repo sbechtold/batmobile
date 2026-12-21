@@ -1,0 +1,8 @@
+CHECK active vertices 32967 max shift mm 2.1973211981961422
+CHECK V62 tire outer 47.0 stations missing 0.25 mm cover 0
+CHECK V62 tire.001 outer 47.0 stations missing 0.25 mm cover 0
+CHECK nonadjacent fin triangle intersections 0
+CHECK symmetry 34 objects 453604 453604 on plane 2445
+CHECK reflected world max delta 0.0
+CHECK -1 edge and midpoint deviation mm 0.0883 0.0224
+CHECK 1 edge and midpoint deviation mm 0.0734 0.0224
