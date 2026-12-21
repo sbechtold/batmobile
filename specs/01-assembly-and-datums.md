@@ -1,6 +1,12 @@
 # 01 · Assembly and datums
 
-## V31 current design
+## V32 current design
+
+Use V32 over the unchanged flush V30 chassis. Keep 139 mm wheelbase and 26 / 30.25 mm tires.
+
+[Generation and checks](../cad/fair32/README.md)
+
+## V31 history
 
 V31 shell on the V30 front-drive hardware. Approximate extents 234.4 × 96.0 × 51.6. Retain wheelbase and track.
 

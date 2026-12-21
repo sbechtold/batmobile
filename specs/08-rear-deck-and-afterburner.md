@@ -1,6 +1,12 @@
 # 08 · Rear deck and afterburner
 
-## V31 current design
+## V32 current design
+
+Preserve the rear vents and afterburner while smoothing the deck.
+
+[Generation and checks](../cad/fair32/README.md)
+
+## V31 history
 
 Recess the deck outline around the paired vents. Taper the tail shoulders toward the nozzle.
 

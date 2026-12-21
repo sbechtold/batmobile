@@ -1,6 +1,12 @@
 # 06 · Side pipes and intakes
 
-## V31 current design
+## V32 current design
+
+Keep the pipework, louvers and recessed duct distinct while smoothing the surrounding panels.
+
+[Generation and checks](../cad/fair32/README.md)
+
+## V31 history
 
 Project the intake laterally ahead of the pinched waist. Retain the pipe bank and rear louvers.
 

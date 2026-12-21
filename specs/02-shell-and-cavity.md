@@ -1,6 +1,12 @@
 # 02 · Shell and cavity
 
-## V31 current design
+## V32 current design
+
+Retain the cavity and four seats. Require over 2 mm vertical material in the sampled motor clip region.
+
+[Generation and checks](../cad/fair32/README.md)
+
+## V31 history
 
 Preserve the V30 opening, insert seats and flat bed. Adjust the exterior outline around the same hardware.
 

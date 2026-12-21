@@ -1,6 +1,12 @@
 # 04 · Nose and turbine
 
-## V31 current design
+## V32 current design
+
+Keep the rotor and lip. Smooth the transition from the intake to the hood.
+
+[Generation and checks](../cad/fair32/README.md)
+
+## V31 history
 
 Carry the turbine housing forward between the two leading fenders. Round the outer headlamp shoulders.
 

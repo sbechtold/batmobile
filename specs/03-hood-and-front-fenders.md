@@ -1,6 +1,12 @@
 # 03 · Hood and front fenders
 
-## V31 current design
+## V32 current design
+
+Use longitudinal and crosswise curves for a continuous hood crown. Blend the front shoulders around the existing arches.
+
+[Generation and checks](../cad/fair32/README.md)
+
+## V31 history
 
 Flare front shoulders to overhang the tires by about 0.45 each at the axle. Long recessed service doors have rounded noses and six slots each. Add a shallow center groove and curved cowl.
 

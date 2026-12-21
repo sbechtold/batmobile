@@ -1,6 +1,6 @@
 # Component specifications
 
-All dimensions are in millimeters. The V31 baseline uses a V31 shell and flush V30 plate, V29 rims, V30 front and V29 rear tires and V23 cross interfaces. Earlier scripts document how features were built. Follow the current parts list in the [project guide](../README.md).
+All dimensions are in millimeters. The V32 baseline uses a V32 shell and flush V30 plate, V29 rims, V30 front and V29 rear tires and V23 cross interfaces. Earlier scripts document how features were built. Follow the current parts list in the [project guide](../README.md).
 
 - [01 · Assembly and datums](01-assembly-and-datums.md)
 - [02 · Shell and cavity](02-shell-and-cavity.md)

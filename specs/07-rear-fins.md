@@ -1,6 +1,12 @@
 # 07 · Rear fins
 
-## V31 current design
+## V32 current design
+
+Keep the fin sweep and scallops. Fair the rear wheel shoulders beneath the fins.
+
+[Generation and checks](../cad/fair32/README.md)
+
+## V31 history
 
 Bring fin tips inward by up to 5.9 per side and arch the crown. Retain trailing scallops.
 

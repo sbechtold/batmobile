@@ -1,6 +1,12 @@
 # 05 · Cockpit and roof intake
 
-## V31 current design
+## V32 current design
+
+Use a tapered windshield transition and retain the divided glazing and roof opening.
+
+[Generation and checks](../cad/fair32/README.md)
+
+## V31 history
 
 Round the windshield footprint, maintain a central divider, taper the raised roof and sweep the outer intake corners back.
 

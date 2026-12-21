@@ -1,5 +1,11 @@
 # Change record
 
+## V32 · continuous hood and wheel shoulders
+
+Specs 01–08. Shell only. Rebuilt the hood, windshield transition and wheel shoulders. Six hood traces show short-wave RMS dropping from 0.0194 to 0.0030 mm. The minimum sampled vertical section over the motor clip increased from 0.023 to 2.848 mm. Retire V31 for printing. Mesh, seat and sampled drop checks passed. Local irregularities remain near details. Global 2 mm thickness and physical fit remain unverified.
+
+[Checks](evidence/v32-fit.txt) · [Hashes](evidence/v32.sha256) · [Comparison](evidence/Batmobile-V32-preview.jpg)
+
 ## V31 · overhead profile and canopy
 
 Specs 01–08. Only the shell changes. Revised fender widths, hood doors, split windshield, side duct, fin sweep and tail. Mean absolute width difference at 14 manual photo stations fell from 4.25 to 2.04 mm. The wider front shoulders accommodate the existing tires. Mesh and sampled clearance checks passed. Physical fit and uniform wall thickness remain unverified.
