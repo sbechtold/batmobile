@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V72 · Rear wheel opening
+
+Round the upper rear wheel cutout independently of the fender shoulder. Preserve the V71 fin surfaces, roots, trailing edge and flare. Keep the existing rear wheels and axle locations. Defer ribs. See [study](../cad/study72/README.md).
+
 ## V71 · Rear edge
 
 Ease the trailing edge inward toward the nose in side profile with a shallow arc and a smooth lower return. Preserve the V70 upper ridge, point, central deck, lower body and mechanical interfaces. Keep both sides mirrored across XZ. Defer ribs. See [study](../cad/study71/README.md).

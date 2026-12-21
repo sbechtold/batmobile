@@ -1,5 +1,9 @@
 # Change record
 
+## V72 · Rear wheel opening
+
+Refined the rear arch locally and adjusted recessed wall shading. Sampled radial range at Y42 dropped from 0.183 to 0.0143 mm. Verified protected triangles, mirror symmetry, local overlaps and sampled tire coverage. See [measurements](evidence/v72-profile.txt). Exterior review only. Physical printing and fit remain untested.
+
 ## V71 · Trailing edge arc
 
 Moved the trailing edge forward by up to 1.09 mm between Z24 and Z52. Verified mirrored geometry, protected point, sampled tread cover and local triangle overlap checks. See [measurements](evidence/v71-profile.txt). Exterior review only. No physical fit or print testing.

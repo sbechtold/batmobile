@@ -1,5 +1,7 @@
 # 1989 Batmobile · motorized print project
 
+[V72 rear wheel arch](cad/study72/README.md) · Exterior review only.
+
 [V71 trailing edge arc](cad/study71/README.md) · Exterior review only.
 
 [V70 upper fin ridge](cad/study70/README.md) · Exterior review only.
