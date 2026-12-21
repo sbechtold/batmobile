@@ -1,6 +1,12 @@
 # 03 · Hood and front fenders
 
-## V30 current design
+## V31 current design
+
+Flare front shoulders to overhang the tires by about 0.45 each at the axle. Long recessed service doors have rounded noses and six slots each. Add a shallow center groove and curved cowl.
+
+[Geometry and checks](../cad/form31/README.md)
+
+## V30 history
 
 Lower the front shoulder and ease the hood down over the relocated drive. Keep the raised center over the motor. Front wheel access is a downward-open R14.25 arch at Z13.
 

@@ -1,0 +1,23 @@
+Shell extent mm [234.35785   96.00531   51.597355]
+Bed extent mm [217.66498  89.15585   0.     ]
+X -72.12 side -1 shoulder beyond tire 0.45
+X -72.12 side 1 shoulder beyond tire 0.47
+X 66.88 side -1 shoulder beyond tire 0.95
+X 66.88 side 1 shoulder beyond tire 0.9
+Chassis and wheel comparisons passed
+Reference row / X mm / photo width / V30 / V31
+1100 -99.8 75.7 77.2 76.6
+1000 -79.8 80.9 79.4 85.1
+920 -63.9 80.7 79.4 84.7
+800 -40.0 76.1 73.9 74.8
+700 -20.0 70.8 69.1 69.2
+635 -7.1 67.4 69.0 69.2
+540 11.9 82.9 73.5 82.1
+490 21.8 70.2 81.5 73.2
+420 35.8 90.3 93.0 91.0
+330 53.7 94.7 93.2 95.4
+260 67.7 95.1 93.2 95.9
+185 82.6 90.7 92.6 93.1
+95 100.6 77.9 88.4 82.6
+35 112.5 81.5 92.0 83.1
+Mean absolute width differences mm, V30 and V31 [4.2542987 2.0390587]

@@ -1,6 +1,12 @@
 # 01 · Assembly and datums
 
-## V30 current design
+## V31 current design
+
+V31 shell on the V30 front-drive hardware. Approximate extents 234.4 × 96.0 × 51.6. Retain wheelbase and track.
+
+[Geometry and checks](../cad/form31/README.md)
+
+## V30 history
 
 Keep 139 wheelbase, X −72.12 and +66.88, tracks 68 and 78. Axle centers Z13 and Z15.125. Match 26 front and 30.25 rear tire ODs. Both undersides remain at Z3.
 

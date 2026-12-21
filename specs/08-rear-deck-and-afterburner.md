@@ -1,5 +1,11 @@
 # 08 · Rear deck and afterburner
 
+## V31 current design
+
+Recess the deck outline around the paired vents. Taper the tail shoulders toward the nozzle.
+
+[Geometry and checks](../cad/form31/README.md)
+
 ## Design and interfaces
 
 Use one falling center contour from the intake to the afterburner. Loft targets at X30, 57, 83 and 104 are Z53, 43.5, 35 and 29.1 before blending. Preserve two banks of six curved vents, round center nozzle, paired lower pipes per side and stacked tail lamps.

@@ -1,6 +1,12 @@
 # 06 · Side pipes and intakes
 
-## V30 current design
+## V31 current design
+
+Project the intake laterally ahead of the pinched waist. Retain the pipe bank and rear louvers.
+
+[Geometry and checks](../cad/form31/README.md)
+
+## V30 history
 
 Slope the exposed pipe bank upward toward the round duct. Blend the lower rocker into the Z3 skirt and preserve the louver bank.
 

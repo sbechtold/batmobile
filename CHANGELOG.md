@@ -1,5 +1,11 @@
 # Change record
 
+## V31 · overhead profile and canopy
+
+Specs 01–08. Only the shell changes. Revised fender widths, hood doors, split windshield, side duct, fin sweep and tail. Mean absolute width difference at 14 manual photo stations fell from 4.25 to 2.04 mm. The wider front shoulders accommodate the existing tires. Mesh and sampled clearance checks passed. Physical fit and uniform wall thickness remain unverified.
+
+[Preview](evidence/Batmobile-V31-preview.jpg) · [Widths](evidence/v31-widths.txt) · [Checks](evidence/v31-fit.txt) · [Source](cad/form31/README.md)
+
 ## V30 · side profile, flush sill and unequal tires
 
 Specs 01–07, 09–18 and 20–24. Keep the shared V29 rim, use 26 front and 30.25 rear by 16 wide. Lower front drive by 2.125. Blend the lower band, revise shoulders, glazing, pipe slope and fins. Flat contact area 4071 mm². Approximate length 234.4 mm across the shell. Zero sampled drop collisions and zero open or nonmanifold edges. Some surface ripple remains. No physical fit or powered test yet.

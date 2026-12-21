@@ -1,6 +1,12 @@
 # 02 · Shell and cavity
 
-## V30 current design
+## V31 current design
+
+Preserve the V30 opening, insert seats and flat bed. Adjust the exterior outline around the same hardware.
+
+[Geometry and checks](../cad/form31/README.md)
+
+## V30 history
 
 Use the V30 shell and plate together. Blend lower side rails into the body. Preserve the arched cavity, Z3 plane and open wheel paths. Inspect the stepped seats and first layers after slicing.
 

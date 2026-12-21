@@ -1,6 +1,12 @@
 # 05 · Cockpit and roof intake
 
-## V30 current design
+## V31 current design
+
+Round the windshield footprint, maintain a central divider, taper the raised roof and sweep the outer intake corners back.
+
+[Geometry and checks](../cad/form31/README.md)
+
+## V30 history
 
 Move the high windshield surface rearward by up to 4.5 relative to the frame build. Recess the side glass up to 0.68 with a rising sill and tapered trailing edge.
 

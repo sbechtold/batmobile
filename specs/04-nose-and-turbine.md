@@ -1,6 +1,12 @@
 # 04 · Nose and turbine
 
-## V30 current design
+## V31 current design
+
+Carry the turbine housing forward between the two leading fenders. Round the outer headlamp shoulders.
+
+[Geometry and checks](../cad/form31/README.md)
+
+## V30 history
 
 Turn the lower front lip inward 2.4 at its leading edge, tapering to zero by X −104. Preserve turbine detailing.
 

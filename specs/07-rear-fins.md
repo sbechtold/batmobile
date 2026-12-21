@@ -1,6 +1,12 @@
 # 07 · Rear fins
 
-## V30 current design
+## V31 current design
+
+Bring fin tips inward by up to 5.9 per side and arch the crown. Retain trailing scallops.
+
+[Geometry and checks](../cad/form31/README.md)
+
+## V30 history
 
 Raise the crown toward X92 by up to 0.6, then trim the high tip vertically by up to 0.75. Preserve the fluted trailing edge.
 

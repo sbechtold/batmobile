@@ -1,0 +1,9 @@
+# V31 shell
+
+From a clean checkout run `sh cad/form31/rebuild.sh` with the [V30 prerequisites](../profile30/README.md). Use a fresh build directory and allow 6 GB working space. To reuse an existing V30 build run the steps after the parent job. The ZIP goes in build/m31. [Printing](PRINT.md).
+
+The source views are the closed-canopy overhead photograph and side elevation supplied to the project plus the [Mecum walkaround](https://vimeo.com/1082595565). Use the closed view for glazing placement because the canopy is forward in parts of the footage. The side and nose views guide the cowl, fender valleys, intake and fins. CAD renders include the actual wheel meshes and plate.
+
+dense subdivides the upper panels. form shapes the fenders, barrel, cowl, roof, deck and fins. outline adjusts the outer widths at longitudinal stations without changing the mounting footprint. local relaxes small patches where faces cross. Intermediate contact detections trigger repair. Each stage ends only after a clean probe. check tests vertical drop paths at 0.25 mm spacing, seat geometry, mesh connectivity and flat bed area. measure compares the plate and wheel files and calculates lateral differences. Use the checked-in hash for the released shell. Software and numerical differences can affect mesh ordering.
+
+The 14 manual photo widths use an approximate 234.4 mm span from bumper to fin tips. These samples guided the design and are not an independent accuracy test. No perspective correction was applied. The fixed front tire track needs extra width. The front motor still sets a minimum hood height. The shell can show small surface ripples and traces of earlier panels. Inspect support paths, local wall thickness and clearances in the slicer. Physical printing, loaded travel and gear engagement are untested.
