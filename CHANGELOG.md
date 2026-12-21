@@ -1,5 +1,9 @@
 # Change record
 
+## V69 · Inner wall and deck
+
+Extended the shared surface across three meshes. Protected the leading lip after finding local overlaps during development. Verified lower longitudinal second differences on both test strips, unchanged center samples, side rake, reflection, tire coverage and local triangle checks. See [evidence](evidence/v69-profile.txt). Exterior study only. No physical print or fit tests.
+
 ## V68 · Inner fin channels
 
 Rebuilt the valley surfaces with a diagonal loft and recessed the old roof flange. Maximum measured inward travel at 49 stations dropped from 0.9104 mm to zero. Side straightness and center heights match V67. Verified mirrored geometry, tire coverage and local triangle checks. See [evidence](evidence/v68-profile.txt). Study only. No physical fit or print tests.

@@ -1,5 +1,7 @@
 # 1989 Batmobile · motorized print project
 
+[V69 inner fin and deck continuity](cad/study69/README.md) · Exterior review only.
+
 [V68 inner fin channels](cad/study68/README.md) · Exterior review only.
 
 [V67 trailing edges and rear deck](cad/study67/README.md) · Exterior review only.

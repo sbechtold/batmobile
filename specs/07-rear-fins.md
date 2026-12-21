@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V69 · Inner wall continuity
+
+Use one smooth surface to guide the inside of each fin and the neighboring deck panels. Reduce longitudinal undulations and blend away the abrupt panel boundary. Keep the V68 center arc, fin silhouette, plan flare, vents and rear hardware. Defer ribs and trailing-edge changes. See [study](../cad/study69/README.md).
+
 ## V68 · Inside joins
 
 Carry the trunk into each inside fin face without inward folds. Preserve V67 side profile, flare and intake-to-exhaust arc. Defer any trailing curve and ribs. See [study](../cad/study68/README.md).
