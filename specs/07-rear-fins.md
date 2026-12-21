@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V59 simple shark fin
+
+Continue the rear shoulder into one rising arc with a swept point and concave trailing edge. Keep the V57 root through 27 mm, wheel openings and tire coverage. Omit ribs pending silhouette approval. See [study](../cad/study59/README.md).
+
 ## V58 bare fin profile
 
 Place the crest ahead of the tip and roll down into the short sloping end shown in the side photograph. Curve the upper section outward in the rear view. Keep the V57 lower join through 27 mm and the rear wheel opening fixed. Leave ribs off during profile review. See [study](../cad/study58/README.md).

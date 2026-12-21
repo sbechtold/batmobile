@@ -1,5 +1,9 @@
 # Change record
 
+## V59 · bare shark fins
+
+Rebuilt the tip and trailing curve from the integrated V57 base. V58 is the visual comparison. See [geometry checks](evidence/v59-profile.txt). No production changes. Physical fit and printability remain unverified.
+
 ## V58 · bare fin profile
 
 Raised and advanced the crest, shortened the upper overhang and curved both bare fins outward. Compared with the source photos. Checked protected coordinates, projected tire cover and rear surface intersections. See [checks](evidence/v58-profile.txt). No production changes. Physical fit and printability remain unverified.

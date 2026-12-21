@@ -1,0 +1,22 @@
+CHECK V57 station 66 height 46.76
+CHECK V57 station 75 height 48.49
+CHECK V57 station 87 height 50.33
+CHECK V57 station 96 height 51.27
+CHECK V57 station 102 height 51.7
+CHECK V57 station 108 height 51.96
+CHECK V57 station 110 height 52.03
+CHECK V57 station 112 height 52.07
+CHECK V57 station 113 height 52.08
+CHECK V57 station 115 height 52.09
+CHECK V59 station 66 height 47.2
+CHECK V59 station 75 height 50.6
+CHECK V59 station 87 height 54.12
+CHECK V59 station 96 height 55.23
+CHECK V59 station 102 height 55.33
+CHECK V59 station 108 height 54.94
+CHECK V59 station 110 height 54.54
+CHECK V59 station 112 height 54.03
+CHECK V59 tire outer 47.0 stations missing 0.25 mm cover 0
+CHECK V59 tire.001 outer 47.0 stations missing 0.25 mm cover 0
+CHECK nonadjacent fin triangle intersections 0
+CHECK protected vertices 55646
