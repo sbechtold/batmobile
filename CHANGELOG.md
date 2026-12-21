@@ -1,5 +1,9 @@
 # Change record
 
+## V71 · Trailing edge arc
+
+Moved the trailing edge forward by up to 1.09 mm between Z24 and Z52. Verified mirrored geometry, protected point, sampled tread cover and local triangle overlap checks. See [measurements](evidence/v71-profile.txt). Exterior review only. No physical fit or print testing.
+
 ## V70 · Upper fin ridge
 
 Changed only crown height and corresponding normals. Added matched comparison cameras and ten other views. Maximum departure from a straight fit on X45–78 fell from 0.4953 to 0.0081 mm or less. Verified reflection, protected tip, local overlap checks and sampled tire cover. See [evidence](evidence/v70-profile.txt). Exterior study only. No physical print or fit tests.

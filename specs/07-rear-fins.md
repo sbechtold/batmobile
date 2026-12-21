@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V71 · Rear edge
+
+Ease the trailing edge inward toward the nose in side profile with a shallow arc and a smooth lower return. Preserve the V70 upper ridge, point, central deck, lower body and mechanical interfaces. Keep both sides mirrored across XZ. Defer ribs. See [study](../cad/study71/README.md).
+
 ## V70 · Crown line
 
 Keep the upper edge straight in elevation from X45 through X78, then turn smoothly to the existing point. Retain plan flare, trailing edge, central deck, inner roots and wheel coverage. No ribs. See [study](../cad/study70/README.md).
