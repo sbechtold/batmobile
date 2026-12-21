@@ -1,0 +1,5 @@
+CHECK V55 tire outer 47.0 stations missing 0.25 mm cover 0
+CHECK V55 tire.001 outer 47.0 stations missing 0.25 mm cover 0
+CHECK nonadjacent fin triangle intersections 0
+CHECK unchanged original vertices forward of fin cut 45957
+CHECK shape key Triangular rib wrap 1.0

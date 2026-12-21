@@ -1,5 +1,9 @@
 # Change record
 
+## V55 · fin reconstruction
+
+Replaced the two V54 fin ends with swept lofts and integral triangular ribs. Recorded the [mesh and coverage checks](evidence/v55-fins.txt) on the review geometry. The sweep was reconstructed. Wall thickness and physical fit remain unverified. No production changes.
+
 ## V54 · rear fin study
 
 Broadened and recessed the arches below the V53 crowns. Checked protected coordinates, affected triangle normals and projected tire coverage. See [geometry checks](evidence/v54-arches.txt). No production changes. Wall thickness and physical fit unverified.

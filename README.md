@@ -1,5 +1,7 @@
 # 1989 Batmobile · motorized print project
 
+[V55 continuous fin study](cad/study55/README.md) · Exterior review only.
+
 [V54 fin arch study](cad/study54/README.md) · Exterior review only.
 
 [V53 covered tires and swept ribs](cad/study53/README.md) · Exterior review only.

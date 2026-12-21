@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V55 continuous fin and triangular ribs
+
+Build each wing as a single continuous curved block rising from the V54 root. Wrap four thickened triangular ribs across both faces and around the trailing edge. Preserve the outward plan sweep as a design reference. Keep the underlying fin separately viewable through the Blender shape key. See [study](../cad/study55/README.md).
+
 ## V54 fin arches
 
 Broaden the arches toward the deck with a deeper recess between successive ribs. Preserve the V53 crown sweep at and above 49 mm, fenders, rear hardware and tire coverage. The photo guides the curvature. See [study](../cad/study54/README.md).
