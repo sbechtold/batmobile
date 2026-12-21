@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V83 · Fin end conditions
+
+Start from V82. Carry the low fold along the fender into one tapered point. Keep the top ridge nearly level through X 109 mm before an abrupt bevel. Preserve the middle spines and the intervening shell at Z 35.9–48 mm exactly. Keep the XZ mirror. See [measurements](../evidence/v83-ribs.txt).
+
 ## V82 · Continuous folds
 
 Use the pre-rib V73 shell. Keep each root continuous with the original blade. Sweep the top lip along the crown and stagger the three shorter ribs. Each fold must taper into the fender and end at a single trailing peak, progressively farther forward down the fin. Mirror across XZ. Restrict the deformation to X above 63, positive Y above 26 and Z above 27.5 mm before reflection. Compare rear, overhead, outer face and oblique views. See [study](../cad/study82/README.md).

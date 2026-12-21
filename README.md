@@ -1,5 +1,7 @@
 # 1989 Batmobile · motorized print project
 
+[V83 crown bevel and lower spine](cad/study83/README.md) · Exterior review only.
+
 [V82 continuous fin folds](cad/study82/README.md) · Exterior review only.
 
 [V81 arched fin study and five-angle body review](cad/study81/README.md) · Exterior review only.

@@ -1,0 +1,11 @@
+CHECK unchanged outside rear mask 107974 of 117919
+CHECK mirrored vertices 124382
+CHECK raw boundary/nonmanifold edge counts 1450 1450
+CHECK local intersections 0
+CHECK upper rear region contacts with tire 0
+CHECK upper rear region contacts with tire.001 0
+CHECK trailing peaks XZ [[103.91, 29.35], [104.79, 37.3], [109.26, 44.5], [113.7, 52.15]]
+CHECK unchanged middle band vertices 10931
+CHECK lower point projected Y span over last 0.4 mm V82 V83 3.796497344970703 0.9840164184570312
+CHECK crown Z at X 103 through 113 V82 [55.75, 55.63, 55.44, 55.33, 55.05, 54.74, 54.36, 53.92, 53.47, 53.07, 52.9]
+CHECK crown Z at X 103 through 113 V83 [55.75, 55.75, 55.76, 55.76, 55.76, 55.74, 55.69, 55.45, 54.96, 54.04, 53.37]

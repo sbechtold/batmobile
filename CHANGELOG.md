@@ -1,5 +1,9 @@
 # Change record
 
+## V83 · Local fin corrections
+
+Tapered the lowest rib along the fender and changed the rounded crown end to a short bevel. The middle band matches V82 exactly. No mechanical changes. See [checks](evidence/v83-ribs.txt) and [study limitations](cad/study83/README.md).
+
 ## V82 · Rear fins only
 
 Return to the smooth V73 shell and form a crown and three diminishing folds directly in each fin. V81 supplies the comparison. No mechanical revisions. See the [generator notes](cad/study82/README.md) and [geometry checks](evidence/v82-ribs.txt).
