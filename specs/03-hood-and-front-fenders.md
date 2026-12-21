@@ -1,5 +1,9 @@
 # 03 · Hood and front fenders
 
+## V37 exterior study
+
+V35 shoulder stations, headlamp bevel and fender panels. Lower the hood crown by 4.3 mm to 32.65 above road.
+
 ## V36 current design
 
 Hold the level crown at 36.95 above road and bring the wheel shoulder just above it at X −72.12. Keep the shoulder within 0.5 of crown height at X −24. Measure X −84 through −27 at Y 2. The fender panels follow the new shoulders.

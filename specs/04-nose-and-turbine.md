@@ -1,5 +1,9 @@
 # 04 · Nose and turbine
 
+## V37 exterior study
+
+Restore the V35 lip slope of 0.38. Compress the upper turbine surround vertically by a factor of 1/1.14 to fit the lowered hood.
+
 ## V36 current design
 
 Set inlet lip X to −99.5 + 0.68 × (Z − 18.9), sweeping the top back into the ramp. Preserve the rotor and backing.

@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V37 exterior study
+
+Preserve the V36 web, rib tapers and fin stations.
+
 ## V36 current design
 
 Keep the V35 swept wing, scallops and cant. Taper the four ribs in both width and relief to points toward the root. Peak relief stays at 0.55 for the upper rib and 0.49 for the others.

@@ -1,5 +1,9 @@
 # 01 · Assembly and datums
 
+## V37 exterior study
+
+Retain V36 production parts. The study omits motor and bridge recesses. Do not use as a replacement shell.
+
 ## V36 current design
 
 Fit the V36 body over the unchanged V30 plate and staggered tires. Preserve the four mounting seats and 139 mm wheelbase.

@@ -1,5 +1,9 @@
 # Change record
 
+## V37 · exterior review only
+
+Restored V35 nose bevel and outer fenders. Lowered the hood and V36 canopy by 4.3 mm, adjusted the upper intake rim and preserved V36 fins. [Profile samples](evidence/v37-profile.txt) and [render](evidence/Batmobile-V37-side.jpg). The crown and shoulder differ by 0.025 mm above the front axle. The nose extends farther forward and the windshield starts earlier than the wheel-aligned reference. Motor packaging, printability and assembly checks deferred by request. V36 remains the print baseline.
+
 ## V36 · fender crest, windshield base and wing ribs
 
 Specs 01–05 and 07. Crown relative to the front fender changed from +4.33 to −0.36 mm. The windshield now meets the shoulder near its minimum. The lip sweeps back and the wing ribs taper into the web. The unchanged motor and mounts put the hood about 3 mm above the length-scaled photograph. The second registration uses wheel centers and gives a larger offset. Neither corrects lens distortion.
