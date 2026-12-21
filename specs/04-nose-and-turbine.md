@@ -1,6 +1,12 @@
 # 04 · Nose and turbine
 
-## V32 current design
+## V33 current design
+
+Use a slanted annular lip, deep throat, 36 radial vanes and a tapered center. Keep three slanted side slots per wing.
+
+[Generation and checks](../cad/reset33/README.md)
+
+## V32 history
 
 Keep the rotor and lip. Smooth the transition from the intake to the hood.
 

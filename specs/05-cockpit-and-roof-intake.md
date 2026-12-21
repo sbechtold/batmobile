@@ -1,6 +1,12 @@
 # 05 · Cockpit and roof intake
 
-## V32 current design
+## V33 current design
+
+Define two recessed panes wrapping around a narrow divider. Round the upper intake into the descending tail.
+
+[Generation and checks](../cad/reset33/README.md)
+
+## V32 history
 
 Use a tapered windshield transition and retain the divided glazing and roof opening.
 

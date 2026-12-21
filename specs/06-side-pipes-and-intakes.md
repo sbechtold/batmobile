@@ -1,6 +1,12 @@
 # 06 · Side pipes and intakes
 
-## V32 current design
+## V33 current design
+
+Build a blind duct per side with a rolled rim, stepped pipes, couplings and six louvers.
+
+[Generation and checks](../cad/reset33/README.md)
+
+## V32 history
 
 Keep the pipework, louvers and recessed duct distinct while smoothing the surrounding panels.
 

@@ -1,6 +1,12 @@
 # 09 · Chassis perimeter and floor
 
-## V30 current design
+## V33 current design
+
+Keep the V30 plate, with a 0.28 mm radial allowance in the V33 pocket. Both lower surfaces share the 3 mm datum.
+
+[Generation and checks](../cad/reset33/README.md)
+
+## V30 history
 
 The plate occupies Z3 through Z6.5. Keep nominal 0.25 lateral clearance, inset the joint beneath the shell, and lower only the front drive plinths by 2.125 from V28.
 

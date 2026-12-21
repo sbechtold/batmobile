@@ -1,6 +1,12 @@
 # 03 · Hood and front fenders
 
-## V32 current design
+## V33 current design
+
+Follow the overhead shoulder curve and low side sweep. Provide motor bridge clearance with a raised rounded crown. Pair the recessed doors and louvers.
+
+[Generation and checks](../cad/reset33/README.md)
+
+## V32 history
 
 Use longitudinal and crosswise curves for a continuous hood crown. Blend the front shoulders around the existing arches.
 

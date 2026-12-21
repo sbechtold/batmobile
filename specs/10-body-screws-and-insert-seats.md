@@ -1,6 +1,12 @@
 # 10 · Body screws and insert seats
 
-## V30 current design
+## V33 current design
+
+Keep M2×6 screw positions at X −95 and 91, Y ±23. The V30 plate retains 2.3 mm clearance and 4.3 × 2.1 counterbores. Mesh target for insert pilots is 3.26 mm diameter by 3.45 mm with a 2.39 mm relief beyond. Confirm actual insert fit.
+
+[Generation and checks](../cad/reset33/README.md)
+
+## V30 history
 
 Retain four M2×6 seats at X −95 and 91, Y ±23. Nominal 3.2 insert pilots, 2.3 clearance, 4.3 × 2.1 recess. Check the printed holes against actual inserts.
 

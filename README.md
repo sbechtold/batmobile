@@ -1,10 +1,10 @@
 # 1989 Batmobile · motorized print project
 
-Use **V32 shell and V30 chassis**, two 26 mm front tires, two 30.25 mm rear tires and four common 19.5 mm rims. [Print guide](cad/fair32/PRINT.md) · [Rebuild](cad/fair32/README.md).
+Use **V33 shell and V30 chassis**, two 26 mm front tires, two 30.25 mm rear tires and four common 19.5 mm rims. [Print guide](cad/reset33/PRINT.md) · [Rebuild](cad/reset33/README.md).
 
 [25 active specs and one retired](specs/README.md) · [Change history](CHANGELOG.md) · [Fit instructions](cad/matched23/README.txt) · [Update rules](AGENTS.md)
 
-![V32 side profile and assembly](evidence/Batmobile-V32-preview.jpg)
+![V33 side profile and assembly](evidence/Batmobile-V33-preview.jpg)
 
 ## Resume from a fresh clone
 
@@ -18,18 +18,18 @@ python3.12 tools/verify.py
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-sh cad/fair32/rebuild.sh
+sh cad/reset33/rebuild.sh
 ```
 
-On Windows use `py -3.12` and activate with `.venv\Scripts\Activate.ps1`. The current build also uses ImageMagick for the preview and sha256sum. Use a fresh build directory. The older tools/rebuild.py jobs rebuild parent parts. The complete package is build/m32/Batmobile-V32-complete.zip.
+On Windows use `py -3.12` and activate with `.venv\Scripts\Activate.ps1`. The current build also uses g++ with OpenMP, Inkscape and ImageMagick for the preview and sha256sum. Use a fresh build directory. The older tools/rebuild.py jobs rebuild parent parts. The complete package is build/m33/Batmobile-V33-complete.zip.
 
 ## What to print
 
-Use the [V32 print list](cad/fair32/PRINT.md). V30 or V31 owners need only the shell. V29 owners need the new body, chassis and two front tires. Keep the 82 and 92 mm shafts and drive parts.
+Use the [V33 print list](cad/reset33/PRINT.md). V30, V31 or V32 owners need only the shell. V29 owners need the new body, chassis and two front tires. Keep the 82 and 92 mm shafts and drive parts.
 
 ## Assembly checks
 
-1. Test the chosen shafts through the bearings and hubs. Snap tires over the aligned rim keys. Confirm assembled diameters of 30.25 on all four wheels.
+1. Test the chosen shafts through the bearings and hubs. Snap tires over the aligned rim keys. Confirm assembled diameters of 26 mm front and 30.25 mm rear.
 2. Lower the compound gear into the open cradle and fit the flat cover with four M2×6 screws. Slide the front shaft through the bearing, bi-cone and opposite bearing. Point the short steep bevel toward the compound pinion. Keep power disconnected and turn the assembly by hand.
 3. Fit the motor with its original pinion, the two forward clips and the rear strap. Check flange clearance. Mount the 9 V battery with two bridges and fit the switch with direct-thread M2 screws. Check actual fastener lengths, insert fit, voltage compatibility and wire clearance.
 4. Center the axles, set tracks and check tire rotation. Lower the shell vertically and secure it from below with four recessed M2×6 screws. See [body fasteners](specs/10-body-screws-and-insert-seats.md). Check that the car rolls straight before applying power.
@@ -45,4 +45,4 @@ Use the [V32 print list](cad/fair32/PRINT.md). V30 or V31 owners need only the s
 
 ## Keep the next handoff current
 
-Read [AGENTS.md](AGENTS.md) before changing a part. Update its spec and any affected interfaces, source, inputs, print files and change log in the same revision. Run the affected job without `--check` for intentional geometry changes. Review the output before promoting it to the baseline. Update evidence/v32.sha256 for V32, evidence/v31.sha256 for V31, evidence/v30.sha256 for V30, evidence/v29.sha256 for V29, evidence/v28.sha256 for V28, evidence/v26.sha256 for V26, evidence/v25.sha256 for V25, evidence/v24.sha256 for V24 or the parent hash in the rebuild script for V22 if the shell changed, then run the checks again. Use `python tools/verify.py --write` after reviewing source and print changes. Commit and push, then verify the remote branch and share the GitHub commit link.
+Read [AGENTS.md](AGENTS.md) before changing a part. Update its spec and any affected interfaces, source, inputs, print files and change log in the same revision. Run the affected job without `--check` for intentional geometry changes. Review the output before promoting it to the baseline. Update evidence/v33.sha256 for V33, evidence/v32.sha256 for V32, evidence/v31.sha256 for V31, evidence/v30.sha256 for V30, evidence/v29.sha256 for V29, evidence/v28.sha256 for V28, evidence/v26.sha256 for V26, evidence/v25.sha256 for V25, evidence/v24.sha256 for V24 or the parent hash in the rebuild script for V22 if the shell changed, then run the checks again. Use `python tools/verify.py --write` after reviewing source and print changes. Commit and push, then verify the remote branch and share the GitHub commit link.

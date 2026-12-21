@@ -1,6 +1,12 @@
 # 11 · Axle bearings and slots
 
-## V30 current design
+## V33 current design
+
+Keep chassis bearings. Provide 7.1 mm open shell slots, wheel radii plus 1.28 mm and vertical drop access.
+
+[Generation and checks](../cad/reset33/README.md)
+
+## V30 history
 
 Front Z13 with 5.50 bearing and rear Z15.125 with 5.20 bearing. Use R3.65 open axle slots and R14.25 front and R16.35 rear drop paths.
 

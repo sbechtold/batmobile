@@ -1,6 +1,12 @@
 # 01 · Assembly and datums
 
-## V32 current design
+## V33 current design
+
+Build the independent V33 body. Retain V30 running gear, 139 mm wheelbase and 3 mm road clearance.
+
+[Generation and checks](../cad/reset33/README.md)
+
+## V32 history
 
 Use V32 over the unchanged flush V30 chassis. Keep 139 mm wheelbase and 26 / 30.25 mm tires.
 

@@ -1,6 +1,12 @@
 # 07 · Rear fins
 
-## V32 current design
+## V33 current design
+
+Rise from the rear shoulders into canted fins with a scalloped trailing edge. Set crest elevation near 57 mm.
+
+[Generation and checks](../cad/reset33/README.md)
+
+## V32 history
 
 Keep the fin sweep and scallops. Fair the rear wheel shoulders beneath the fins.
 

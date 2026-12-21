@@ -1,6 +1,12 @@
 # 08 · Rear deck and afterburner
 
-## V32 current design
+## V33 current design
+
+Carry the intake into a descending spine. Include paired vents, central exhaust, four outlets and stacked lamps.
+
+[Generation and checks](../cad/reset33/README.md)
+
+## V32 history
 
 Preserve the rear vents and afterburner while smoothing the deck.
 

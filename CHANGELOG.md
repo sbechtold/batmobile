@@ -1,5 +1,13 @@
 # Change record
 
+## V33 · independent shell reconstruction
+
+Specs 01–11. New shell generated from station curves, with a separate relief pass and no previous shell input. Used the supplied profile and overhead photographs for the measured outlines and the walkaround for visual reference. Same V30 plate, 139 mm wheelbase and staggered tires. The model measures 234.41 × 97.22 × 53.95 mm. The equipment bridge keeps the hood around 4–5 mm above the scaled side photo in places. The front shoulders are wider to accommodate the running gear. The side duct and fin tips are stylized.
+
+One connected print mesh. No open or nonmanifold edges. Sampled drop and pilot checks passed. Check real supports, wall thickness, insert sizing and physical assembly before use. The body has solid shoulders and a clearance cavity. Uniform 2 mm walls are unverified.
+
+[Generator](cad/reset33/README.md) · [Orthographic](evidence/Batmobile-V33-preview.jpg) · [Angles](evidence/Batmobile-V33-angles.jpg) · [Outline samples](evidence/v33-outlines.txt) · [Fit](evidence/v33-fit.txt) · [Hashes](evidence/v33.sha256)
+
 ## V32 · continuous hood and wheel shoulders
 
 Specs 01–08. Shell only. Rebuilt the hood, windshield transition and wheel shoulders. Six hood traces show short-wave RMS dropping from 0.0194 to 0.0030 mm. The minimum sampled vertical section over the motor clip increased from 0.023 to 2.848 mm. Retire V31 for printing. Mesh, seat and sampled drop checks passed. Local irregularities remain near details. Global 2 mm thickness and physical fit remain unverified.

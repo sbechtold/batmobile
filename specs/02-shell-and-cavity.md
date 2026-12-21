@@ -1,6 +1,12 @@
 # 02 · Shell and cavity
 
-## V32 current design
+## V33 current design
+
+Construct a new symmetric shell from section curves. Use an open arched tunnel around the equipment and a flat print datum. Solid flanks and local relief mean thickness varies.
+
+[Generation and checks](../cad/reset33/README.md)
+
+## V32 history
 
 Retain the cavity and four seats. Require over 2 mm vertical material in the sampled motor clip region.
 
