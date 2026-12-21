@@ -1,5 +1,7 @@
 # 1989 Batmobile · motorized print project
 
+[V93 Option C profile comparison](cad/study93/README.md) · Preview only. V91 remains the exterior baseline.
+
 [V92 assembly interference study](cad/fit92/README.md) · V91 and current drivetrain collide. Review only.
 
 [V91 fender and cockpit cleanup](cad/study91/README.md) · Body-only appearance proof.

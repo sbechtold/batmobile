@@ -1,0 +1,23 @@
+front fixed triangle corners 115208
+rear fixed triangle corners 167658
+base fixed triangle corners 4946
+cockpit height from road 50.94236755371094 60.05142
+overall height from road 55.42011260986328 65.37993
+bounds (-112.76087951660156, 113.76753997802734, -48.464332580566406, 48.464332580566406, 0.0, 62.37993240356445) faces 755538
+volume mm3 430688.12018601084 degenerate 0
+repeated directed edges 0 mismatch 0
+regions [755538]
+XZ mirror exact for vertices and triangles
+motor-can min vertical budget before / after -0.3558613372113655 5.443013337315897
+strap-motor1 min vertical budget before / after -3.103806669842619 2.7120577093372376
+strap-motor0 min vertical budget before / after -1.11092746007796 4.47283174068928
+strap-clip min vertical budget before / after 0.014291772475573339 5.812005801195653
+V93 nonadjacent triangle intersections on complete mesh 0
+Turbine face rays intercepted 23040
+All 56 hardware transforms fixed
+2fb04159c03acbb9e1b52229bc13a56329418c88017d8a20287fc1a8c17eed44  build/m91/Batmobile-V91-exterior-proof.stl
+bf87d03e9f585bbd6cef63e965347c5b09cdc2caff03cd603824cef4f47c13f0  build/m92/Batmobile-V92-fit-study.blend
+f5984c7724ce1b2b1e2e25c55650cd4199ffb1e71529e36c6e99061c4bd1e1c1  build/m93/Batmobile-V93-angles.jpg
+12490ec4edaa519e310ba50416e5b42c3c2077506136a1b61f40d943e65ecd83  build/m93/Batmobile-V93-height-study.stl
+2b0175ea1c15fbdb2c487bf41ed95b0cf8d418870b2a398e94f126886affde89  build/m93/Batmobile-V93-profiles.jpg
+52fb1c2666c658b6dfb6d1c9f43cbb755334d0efefe52fe140ec0e0d92cc404a  build/m93/Batmobile-V93-stacked.jpg

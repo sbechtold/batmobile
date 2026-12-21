@@ -1,5 +1,9 @@
 # 02 · Shell and cavity
 
+## V93 · Option C preview only
+
+Compare V91 with a proportional upper-body rise while retaining the base, wheel wells, chassis and drivetrain. Use the same camera and scale. Budget 2 mm for the wall and 0.5 mm for vertical clearance. Keep the existing V91 baseline pending review. [Procedure](../cad/study93/README.md)
+
 ## V92 · Hold V91 exterior for assembly review
 
 Keep the V91 surface and all mechanical interfaces fixed during diagnosis. Position at Z3 over the snap chassis. Require positive wall and fit allowance over both front clips, the motor and the upper bridge before integration. A cavity cut alone would expose hardware. Preserve the existing four insert locations when designing the future pocket. [Fit study](../cad/fit92/README.md)

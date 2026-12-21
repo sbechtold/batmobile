@@ -1,5 +1,9 @@
 # Change record
 
+## V93 · Height comparison
+
+Compared V91 with a 19% upper-body height increase blended around fixed wheel openings. V92 hardware positions, XY coordinates and ground plane retained. The smallest sampled vertical budget over the bridge is 2.71 mm. Export passed topology, symmetry and overlap checks. No production change. Wall thickness and assembly fit remain unverified. [Results](evidence/v93-height.txt) · [Rebuild](cad/study93/README.md)
+
 ## V92 · Assembly check
 
 Aligned V91 with the snap plate, grooved shafts, one-piece cover, wide10 gears and H2D wheels. Reopened the 57-mesh study and verified every shell triangle. The rear bridge, positive Y clip and can breach the hood. The other clip leaves effectively zero wall. The generic underside also blocks installation. No production parts changed. [Results](evidence/v92-fit.txt) · [Rebuild](cad/fit92/README.md)
