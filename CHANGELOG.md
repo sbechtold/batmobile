@@ -1,5 +1,9 @@
 # Change record
 
+## V89 · Local detail pass
+
+Added definition to the flush hood doors and vents, cockpit seams, fan, pipe bands, louvers, rear lamps and exhaust. Local relief was reduced where facets collided. One closed region with no detected nonadjacent intersections on reload. Bounds and checked original fin, wheel lip and floor vertices were retained. Production interfaces are unchanged. Slicer resolution, wall thickness and print quality still need physical verification. [Checks](evidence/v89-detail.txt) · [Generator](cad/study89/README.md)
+
 ## V88 · Three rear spines
 
 Removed the lowest point and blended the web into each rear fender. All three upper tip positions agree with V87 at the sampled precision. The reloaded body has one closed region and no detected local intersections. V87 pipework, underside and mechanical limitations carry forward. Support removal and physical fit remain untested. [Evidence](evidence/v88-fins.txt) · [Rebuild](cad/study88/README.md)

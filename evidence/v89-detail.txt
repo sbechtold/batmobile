@@ -1,0 +1,18 @@
+local overlaps 137
+local overlaps 1
+local overlaps 0
+detail vertices adjusted 6873 330798
+bounds (-112.75983428955078, 113.77510070800781, -48.46928787231445, 48.464332580566406, 0.0, 52.42647933959961) faces 1297314
+volume mm3 344944.3341722015 degenerate 0
+repeated directed edges 0 mismatch 0
+regions [1297314]
+V89 nonadjacent triangle intersections on complete mesh 0
+fins 67595 max original vertex distance mm 0.0
+floor 10263 max original vertex distance mm 0.0
+wheel lips 38007 max original vertex distance mm 0.0
+max displacement XYZ in mm [1.978836  0.3600006 0.6949997]
+bounds change mm [0. 0. 0. 0. 0. 0.]
+9dfc9cd66bbfb70fde6628a044f5f1ce4dc199260da9005a90deebb68da8f722  build/m88/Batmobile-V88-exterior-proof.stl
+5a2536e670d47cfeda6ab7bf48488e3fe93ffd71be30ab2115d84ee9fce62a44  build/m89/Batmobile-V89-details.jpg
+2fb03d8dcd3bf6a67d004a2d43ce70273527d9fb968324e511ba18ddf9469da5  build/m89/Batmobile-V89-car.jpg
+6eb5d29940b3c54d90e166f9793bdda5a53738cb08757adff36b2e5348ffca69  build/m89/Batmobile-V89-exterior-proof.stl

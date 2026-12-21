@@ -1,5 +1,9 @@
 # 02 · Shell and cavity
 
+## V89 exterior proof · Surface definition
+
+Use local relief on the V88 body. Recess the two hood doors and their six vent slots per side. Preserve the broad hood arc and shallow side pipe pockets. Add fine seams around the glass, define the front fan and reinforce the vent edges, pipe collars, exhaust and lamp bezels. Preserve the three-spine fins, wheel openings, footprint and proof underside. [Procedure](../cad/study89/README.md)
+
 ## V87 exterior proof · Side pipe backing
 
 Bring the side pocket floor to approximately 3 mm inside the adjacent upper panel. Use two rounded runs in relief with collars, a ribbed coupling and circular fitting. Back the pipes with solid material to eliminate deep spaces behind them. Verify sample depths under 4 mm on both sides. Retain the V86 proof underside and wheel cuts. [Build notes](../cad/study87/README.md)
