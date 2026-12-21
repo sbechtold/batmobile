@@ -1,5 +1,11 @@
 # Change record
 
+## V35 · level hood and wing membranes
+
+Specs 01–05 and 07. The level crown meets a forward-shifted windshield over the motor bridge. Continuous fins carry shallow ribs from the root to a scalloped edge. Shell dimensions are 234.86 × 97.22 × 53.70 mm. Same V30 running gear and angled side ducts. Sampled clearance and seat checks passed. The shell has one connected region with no open or nonmanifold edges. Actual print, uniform wall thickness and support removal remain unverified.
+
+[Views](evidence/Batmobile-V35-preview.jpg) · [Angles](evidence/Batmobile-V35-angles.jpg) · [Hood](evidence/v35-profiles.txt) · [Samples](evidence/v35-outlines.txt) · [Clearances](evidence/v35-fit.txt) · [Hashes](evidence/v35.sha256)
+
 ## V34 · hood, inlet angle and swept fins
 
 Specs 01–07. The crown uses a single slope with a rounded cross section. Moved the windshield transition forward 3 mm. Maximum deviation from the sampled hood chord fell from 0.708 to 0.118 mm. The hood remains higher than the side photograph at the motor bridge. The ducts lean forward about 30 degrees based on the supplied plan view. Four curved ribs flare toward each fin tip. The assembled wheels and chassis are unchanged. Allow support under the ribs.

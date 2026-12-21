@@ -1,6 +1,12 @@
 # 03 · Hood and front fenders
 
-## V34 current design
+## V35 current design
+
+Hold a level 36.95 mm longitudinal crown datum above road. Keep transverse rounding and a recessed center seam. Check height range on a line at Y = 2, X −90 to −27 mm.
+
+[Generation and checks](../cad/wing35/README.md)
+
+## V34 history
 
 Replace the variable hood rise with a 0.064 longitudinal slope, retaining a transverse crown and clearance for the motor bridge.
 

@@ -1,6 +1,12 @@
 # 07 · Rear fins
 
-## V34 current design
+## V35 current design
+
+Use one canted, continuous web per wing. Model raised ribs along the surface spreading from a common root toward the four points. Relief per rib is 0.49 to 0.55 mm per face at full strength. Do not use transverse plates.
+
+[Generation and checks](../cad/wing35/README.md)
+
+## V34 history
 
 Use four arched ribs per fin with individually swept ends and a continuous scalloped supporting web. Blend the roots into the fenders.
 

@@ -1,6 +1,12 @@
 # 01 · Assembly and datums
 
-## V34 current design
+## V35 current design
+
+Use the V35 shell on the original V30 chassis and existing staggered wheels.
+
+[Generation and checks](../cad/wing35/README.md)
+
+## V34 history
 
 Use the V34 shell with unchanged V30 chassis, running gear and attachment datums.
 

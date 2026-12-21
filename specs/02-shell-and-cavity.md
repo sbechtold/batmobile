@@ -1,6 +1,12 @@
 # 02 · Shell and cavity
 
-## V34 current design
+## V35 current design
+
+Keep the original plate, arched interior and seats. Contour the motor ceiling below the level hood. The high bridge sits beneath the windshield.
+
+[Generation and checks](../cad/wing35/README.md)
+
+## V34 history
 
 Preserve the equipment cavity and seats. Verify the blind angled side ducts stay outside the tunnel.
 

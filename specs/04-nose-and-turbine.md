@@ -1,6 +1,12 @@
 # 04 · Nose and turbine
 
-## V34 current design
+## V35 current design
+
+Round the top of the inlet housing into the level hood. Keep the V34 rotor, lip angle and tapered center.
+
+[Generation and checks](../cad/wing35/README.md)
+
+## V34 history
 
 Ease the upper barrel into the hood and recess the annular bead slightly. Retain the rotor and center cone.
 

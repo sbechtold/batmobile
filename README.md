@@ -1,10 +1,10 @@
 # 1989 Batmobile · motorized print project
 
-Use **V34 shell and V30 chassis**, two 26 mm front tires, two 30.25 mm rear tires and four common 19.5 mm rims. [Print guide](cad/shape34/PRINT.md) · [Rebuild](cad/shape34/README.md).
+Use **V35 shell and V30 chassis**, two 26 mm front tires, two 30.25 mm rear tires and four common 19.5 mm rims. [Print guide](cad/wing35/PRINT.md) · [Rebuild](cad/wing35/README.md).
 
 [25 active specs and one retired](specs/README.md) · [Change history](CHANGELOG.md) · [Fit instructions](cad/matched23/README.txt) · [Update rules](AGENTS.md)
 
-![V34 side profile and assembly](evidence/Batmobile-V34-preview.jpg)
+![V35 side profile and assembly](evidence/Batmobile-V35-preview.jpg)
 
 ## Resume from a fresh clone
 
@@ -18,14 +18,14 @@ python3.12 tools/verify.py
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-sh cad/shape34/rebuild.sh
+sh cad/wing35/rebuild.sh
 ```
 
-On Windows use `py -3.12` and activate with `.venv\Scripts\Activate.ps1`. The current build also uses g++ with OpenMP, Inkscape and ImageMagick for the preview and sha256sum. Use a fresh build directory. The older tools/rebuild.py jobs rebuild parent parts. The complete package is build/m34/Batmobile-V34-complete.zip.
+On Windows use `py -3.12` and activate with `.venv\Scripts\Activate.ps1`. The current build also uses g++ with OpenMP, Inkscape and ImageMagick for the preview and sha256sum. Use a fresh build directory. The older tools/rebuild.py jobs rebuild parent parts. The complete package is build/m35/Batmobile-V35-complete.zip.
 
 ## What to print
 
-Use the [V34 print list](cad/shape34/PRINT.md). V30 through V33 owners need only the shell. V29 owners need the new body, chassis and two front tires. Keep the 82 and 92 mm shafts and drive parts.
+Use the [V35 print list](cad/wing35/PRINT.md). V30 through V34 owners need only the shell. V29 owners need the new body, chassis and two front tires. Keep the 82 and 92 mm shafts and drive parts.
 
 ## Assembly checks
 
@@ -45,4 +45,4 @@ Use the [V34 print list](cad/shape34/PRINT.md). V30 through V33 owners need only
 
 ## Keep the next handoff current
 
-Read [AGENTS.md](AGENTS.md) before changing a part. Update its spec and any affected interfaces, source, inputs, print files and change log in the same revision. Run the affected job without `--check` for intentional geometry changes. Review the output before promoting it to the baseline. Update evidence/v34.sha256 for V34, evidence/v33.sha256 for V33, evidence/v32.sha256 for V32, evidence/v31.sha256 for V31, evidence/v30.sha256 for V30, evidence/v29.sha256 for V29, evidence/v28.sha256 for V28, evidence/v26.sha256 for V26, evidence/v25.sha256 for V25, evidence/v24.sha256 for V24 or the parent hash in the rebuild script for V22 if the shell changed, then run the checks again. Use `python tools/verify.py --write` after reviewing source and print changes. Commit and push, then verify the remote branch and share the GitHub commit link.
+Read [AGENTS.md](AGENTS.md) before changing a part. Update its spec and any affected interfaces, source, inputs, print files and change log in the same revision. Run the affected job without `--check` for intentional geometry changes. Review the output before promoting it to the baseline. Update evidence/v35.sha256 for V35, evidence/v34.sha256 for V34, evidence/v33.sha256 for V33, evidence/v32.sha256 for V32, evidence/v31.sha256 for V31, evidence/v30.sha256 for V30, evidence/v29.sha256 for V29, evidence/v28.sha256 for V28, evidence/v26.sha256 for V26, evidence/v25.sha256 for V25, evidence/v24.sha256 for V24 or the parent hash in the rebuild script for V22 if the shell changed, then run the checks again. Use `python tools/verify.py --write` after reviewing source and print changes. Commit and push, then verify the remote branch and share the GitHub commit link.
