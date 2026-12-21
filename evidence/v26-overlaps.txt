@@ -1,0 +1,8 @@
+hood and nose 0 nonadjacent overlaps []
+roof and trunk 0 nonadjacent overlaps []
+web 0 nonadjacent overlaps []
+pipes 0 nonadjacent overlaps []
+deck 0 nonadjacent overlaps []
+Blender 4.3.2
+
+Blender quit

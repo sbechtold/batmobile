@@ -50,6 +50,7 @@ h+=(.85*np.exp(-((u-2)/2.4)**2)-.25*band(u,.56,.84))*gate(x,-75,-26,10)
 h+=.67*band(y-2.14,.45,.52)*gate(x,-82,-63,5)
 h+=.45*band(x+76,.69,.59)*band(y,2.2)
 h+=.48*band(x+91.2-.033*y*y,.43,.61)*gate(y,1.35,13,1.45)
+if "--bare-hood" in sys.argv: h.fill(0)
 # Paired access panels on the fenders, five backed louvers each.
 d=rect(x+64,y-27,10.6,5.45,1.7)
 h+=.49*band(d,.39,.59)+.19*s(-d/.7)
@@ -77,6 +78,9 @@ for _ in range(44):
 mesh.GetPoints().Modified();mesh.Modified()
 def write(m,path):
  wr=vtk.vtkSTLWriter();wr.SetFileTypeToBinary();wr.SetInputData(m);wr.SetFileName(str(path));assert wr.Write()
+if '--bare-hood' in sys.argv:
+ write(mesh,D/'bare26.stl')
+ sys.exit(0)
 write(mesh,D/'v25-assembly.stl')
 t=vtk.vtkTransform();t.Translate(0,0,-mesh.GetBounds()[4]);f=vtk.vtkTransformPolyDataFilter();f.SetInputData(mesh);f.SetTransform(t);f.Update()
 write(f.GetOutput(),D/'Batmobile-V25-shell.stl')

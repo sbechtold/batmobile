@@ -10,6 +10,12 @@ Broaden the scoop at its base. Arch the crown, sweep the ends rearward and blend
 
 [Generator and validation](../cad/detail25/README.md)
 
+## V26 revision
+
+Tuck the upper intake lip back and fair its jambs into the canopy. The crown is the start of the single deck arc in spec 08. Keep the two windshield panes.
+
+[Profile generation and checks](../cad/detail26/README.md)
+
 ## Acceptance checks
 
 Review front and overhead renders. Reject extra window divisions, visible gaps in the roof scoop or interior ribs intruding into the arched cavity.

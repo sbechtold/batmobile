@@ -1,5 +1,11 @@
 # Change record
 
+## V26 · round hood and continuous rear arc
+
+Specs 02, 03, 05 and 08. Removed the small hood scoop and raised ribs. Rounded the cross-section and swept the intake lip into a 193 mm radius deck profile. The chosen radius is an interpretation. Printed fit and support cleanup are untested.
+
+[Rebuild](cad/detail26/README.md) · [Sections](evidence/v26-sections.txt) · [Mesh checks](evidence/v26-checks.txt) · [Overlap checks](evidence/v26-overlaps.txt) · [Preview](evidence/Batmobile-V26-preview.jpg). Maximum sampled arc deviation 0.089 mm. One connected mesh, zero open or nonmanifold edges and zero sampled hardware collisions. V25 sides and lower mounting geometry unchanged.
+
 ## V25 · intake and hood corrections
 
 Specs 02–06. Plain side ducts replace the fans. The roof scoop flares at the base. Add paired fender vents, a central hood contour and a fixed 24-blade nose rotor. Chassis and wheel files unchanged. Proportions interpreted from photos.

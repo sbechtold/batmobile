@@ -10,6 +10,12 @@ Keep the paired outlined fender panels with five raised louvers per side. The na
 
 [Generator and validation](../cad/detail25/README.md)
 
+## V26 revision
+
+Remove the center scoop, spine and raised ribs. Use a smooth circular crown across the hood with increasing radius toward the windshield. Keep both fender vent panels and the V25 rotor.
+
+[Profile generation and checks](../cad/detail26/README.md)
+
 ## Acceptance checks
 
 Compare front, top and three-quarter views with the saved preview. Check for steps by the cowl, fender ripples and a clipped turbine lip. Unchanged vertices outside the work region are asserted by the script.

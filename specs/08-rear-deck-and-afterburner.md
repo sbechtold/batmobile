@@ -10,6 +10,12 @@ V24 uses two mirrored banks of six raised curved louvers on 3 mm pitch with up t
 
 [Current geometry and checks](../cad/detail24/README.md)
 
+## V26 revision
+
+Replace the original loft targets with a single 193 mm radius arc from X29 Z54.46 to X107 Z28.32 along Y0. Carry both vent banks with the deck. Check a strictly falling profile at 0.25 mm spacing with under 0.10 mm vertical deviation from the chosen arc.
+
+[Profile generation and checks](../cad/detail26/README.md)
+
 ## Acceptance checks
 
 Inspect the center section for a second hump and verify the underside clears the rear axle. Keep the nozzle and lights integral to the shell.

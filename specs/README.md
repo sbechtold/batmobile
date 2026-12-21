@@ -1,6 +1,6 @@
 # Component specifications
 
-All dimensions are in millimeters. The current baseline combines V25 bodywork, V14 chassis and V23 axle interfaces. Earlier scripts document how features were built. Follow the current parts list in the [project guide](../README.md).
+All dimensions are in millimeters. The current baseline combines V26 bodywork, V14 chassis and V23 axle interfaces. Earlier scripts document how features were built. Follow the current parts list in the [project guide](../README.md).
 
 - [01 · Assembly and datums](01-assembly-and-datums.md)
 - [02 · Shell and cavity](02-shell-and-cavity.md)

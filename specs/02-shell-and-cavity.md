@@ -16,6 +16,12 @@ Retain V24 mounting surfaces, fin webs and axle slots. Keep the side and roof re
 
 [Generator and validation](../cad/detail25/README.md)
 
+## V26 revision
+
+V26 retains the mounting seats, axle slots and side surfaces. Compare coordinates against V25 below Z25 and at absolute Y23 or greater.
+
+[Profile generation and checks](../cad/detail26/README.md)
+
 ## Acceptance checks
 
 Check the entire downward path over wheels, motor, cover, straps, switch and battery. Inspect thin spots with sections. A closed mesh alone does not prove a 2 mm minimum. Review support access in the slicer.

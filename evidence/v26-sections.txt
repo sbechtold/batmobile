@@ -1,0 +1,10 @@
+V 25 max vertical deviation from arc 6.416 mm at X 69.0 rising steps 3
+X29 through X107 at 6 mm intervals [54.44 53.15 49.95 47.32 44.96 42.75 40.65 38.67 36.86 34.98 32.78 30.73
+ 29.48 28.26]
+Hood X-65 center to +/-12 mm at 3 mm intervals [35.01 35.96 37.22 37.04 39.63 37.03 37.22 35.96 35.  ]
+V 26 max vertical deviation from arc 0.089 mm at X 81.5 rising steps 0
+X29 through X107 at 6 mm intervals [54.44 53.69 52.79 51.64 50.34 48.76 47.06 45.07 42.9  40.52 37.87 34.94
+ 31.77 28.26]
+Hood X-65 center to +/-12 mm at 3 mm intervals [36.42 38.09 39.2  39.83 40.04 39.83 39.2  38.09 36.42]
+Changed vertices bounded by [-95.169014 -22.587233  25.000591] [107.89737   22.705107  54.456333]
+Identical coordinates outside absolute Y23 and below Z25.

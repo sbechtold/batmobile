@@ -1,10 +1,10 @@
 # 1989 Batmobile · motorized print project
 
-A 235 mm class front-wheel-drive school model. The current assembly combines the **V25 removable shell**, **V14 chassis**, existing compound drive and tires, and **V23 matched axles, rims and bi-cone**. Revision numbers are per part. The matched kit still needs a physical fit test.
+A 235 mm class front-wheel-drive school model. The current assembly combines the **V26 removable shell**, **V14 chassis**, existing compound drive and tires, and **V23 matched axles, rims and bi-cone**. Revision numbers are per part. The matched kit still needs a physical fit test.
 
 [25 active specs and one retired](specs/README.md) · [Change history](CHANGELOG.md) · [Fit instructions](cad/matched23/README.txt) · [Update rules](AGENTS.md)
 
-![V25 shell, side duct, roof scoop, hood and turbine](evidence/Batmobile-V25-preview.jpg)
+![V26 mesh renders and section comparison](evidence/Batmobile-V26-preview.jpg)
 
 ## Resume from a fresh clone
 
@@ -33,7 +33,7 @@ Use 100% scale in mm. Keep assembly-coordinate meshes out of the slicer. The pri
 | [Common V23 parts](print/matched23/1-common) | Two front rims, two rear rims and one bi-cone. |
 | [Recessed ends](print/matched23/2-recessed-ends) | One 74 front and one 92 rear in the selected fits. [Original 60 and 100 lengths](print/matched23/3-original-lengths) remain alternatives. |
 | [Fixed parts](print/base) | One chassis, one compound gear (filename includes “test”), one flat cover, one full motor strap, two opposed motor side retainers, two battery straps and two of each TPU tire. |
-| `build/Batmobile-V25-shell.stl` | One shell, open side down. Inspect supports around the turbine, fins and cavity. |
+| `build/Batmobile-V26-shell.stl` | One shell, open side down. Inspect supports around the turbine, fins and cavity. |
 
 Use PETG for the matched rigid parts. Start with 0.12 mm layers, solid infill and the supplied orientations for the calibration set and drive parts. Keep the same compensation and material for final mating parts. Existing V22 TPU tires and the working compound gear can be reused.
 
@@ -48,11 +48,11 @@ Use PETG for the matched rigid parts. Start with 0.12 mm layers, solid infill an
 
 - [V23 generator](cad/matched23/generate.py) takes three STEP inputs, preserves the external geometry and cuts a common cross. The previous rim and gear scripts explain how to change the exteriors. If changing a parent part, explicitly refresh its STEP input here. The gear input uses assembly coordinates.
 - [V14 chassis](cad/rev7/front-bore-v14/fix_front_bores.py) applies the front bearing cut to the saved [nose revision](cad/rev7/nose-v12). [V7 construction](cad/rev7/build.py), [drop-in clearance](cad/rev7/drop-in-v9), [column and cover cleanup](cad/rev7/cleanup-v10) and [sliver removal](cad/rev7/sliver-v11) document earlier operations. Changes to an upstream operation require refreshing downstream STEP inputs.
-- [V24 fin roots](cad/detail24/bridge.py) join both slots in Blender. [Relief](cad/detail24/sculpt.py) applies the details to the V22 assembly. The shell job keeps the V22 parent in build for comparison. V25 adds the front rotor, hood, roof and side intake changes. Print only the V25 shell. [Validation and preview instructions](cad/detail25/README.md).
+- [V24 fin roots](cad/detail24/bridge.py) join both slots in Blender. [Relief](cad/detail24/sculpt.py) applies the details to the V22 assembly. The shell job keeps the V22 parent in build for comparison. V25 adds the front rotor, hood, roof and side intake changes. V26 rounds the hood and arcs the rear deck. Print only the V26 shell. [Validation and preview instructions](cad/detail26/README.md).
 - [V22 hood](cad/rev7/hood-v22/reshape.py) uses the V21 export mask and a split, compressed V21 geometry checkpoint. [Checkpoint utility](tools/checkpoint.py) restores ordered triangles and vertices. VTK regenerates normals. The [original Blender control model](cad/rev4-input/batmobile-v3-exterior.blend) is V3. Later shell edits are scripted. Blender 4.3.2 was used for the preview. The final shell is a mesh.
 - The remaining CAD folders preserve the historical generators, checks, packaging and render scripts. Some expect superseded release ZIPs, reference images or intermediate files. Use the three supported rebuild jobs above for recovery. The other fixed parts have saved STLs, STEP models and source. The jobs do not replay every historical operation.
 - [Shell validation](cad/rev7/hood-v22/validation.txt), [chassis checks](cad/rev7/front-bore-v14/validation.txt) and [matched interface checks](cad/matched23/verify.txt) record separate digital tests. The shell check used the prior gear exterior and nominal hardware envelopes. The complete V23 build has not been physically tested.
 
 ## Keep the next handoff current
 
-Read [AGENTS.md](AGENTS.md) before changing a part. Update its spec and any affected interfaces, source, inputs, print files and change log in the same revision. Run the affected job without `--check` for intentional geometry changes. Review the output before promoting it to the baseline. Update evidence/v25.sha256 for V25, evidence/v24.sha256 for V24 or the parent hash in the rebuild script for V22 if the shell changed, then run the checks again. Use `python tools/verify.py --write` after reviewing source and print changes. Commit and push, then verify the remote branch and share the GitHub commit link.
+Read [AGENTS.md](AGENTS.md) before changing a part. Update its spec and any affected interfaces, source, inputs, print files and change log in the same revision. Run the affected job without `--check` for intentional geometry changes. Review the output before promoting it to the baseline. Update evidence/v26.sha256 for V26, evidence/v25.sha256 for V25, evidence/v24.sha256 for V24 or the parent hash in the rebuild script for V22 if the shell changed, then run the checks again. Use `python tools/verify.py --write` after reviewing source and print changes. Commit and push, then verify the remote branch and share the GitHub commit link.

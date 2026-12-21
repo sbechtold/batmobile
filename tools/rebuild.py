@@ -70,3 +70,11 @@ with tempfile.TemporaryDirectory(dir=out) as work:
   if args.check and digest!=(root/'evidence/v25.sha256').read_text().split()[0]:
    raise ValueError('V25 hash differs. Inspect shell before promoting the build.')
   for path in [v25,dst/'v25-assembly.stl']:shutil.copy2(path,out)
+  subprocess.run([sys.executable,str(cad/'detail25/refine.py'),str(dst),'--bare-hood'],check=True)
+  subprocess.run([sys.executable,str(cad/'detail26/profile.py'),str(dst)],check=True)
+  v26=dst/'Batmobile-V26-shell.stl'
+  digest=hashlib.sha256(v26.read_bytes()).hexdigest()
+  print(digest,v26.name,flush=True)
+  if args.check and digest!=(root/'evidence/v26.sha256').read_text().split()[0]:
+   raise ValueError('V26 hash differs. Inspect shell before promoting the build.')
+  for path in [v26,dst/'v26-assembly.stl']:shutil.copy2(path,out)
