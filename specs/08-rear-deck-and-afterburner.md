@@ -1,5 +1,9 @@
 # 08 · Rear deck and afterburner
 
+## V48 exterior study
+
+Round the shoulders above the lights and blend the canopy toward the rear arch. Keep the existing afterburner, lamps, outlets and lower trim in place.
+
 ## V44 exterior study
 
 Use the donor rear deck, paired vents, lamp housings and exhaust. Blend the V43 canopy out by X 65.

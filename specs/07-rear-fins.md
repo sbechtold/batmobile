@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V48 exterior study
+
+Flare the upper fin outward, round the crest and taper the four rib ends. Smooth the shoulder above each rear tire while protecting the wheel opening. Compare rear and three-quarter cameras alongside the V44 angle.
+
 ## V44 exterior study
 
 Carry the donor wheel arch directly into its fin root. Keep the continuous raised ridge, tapered tips and sculpted grooves on both sides.

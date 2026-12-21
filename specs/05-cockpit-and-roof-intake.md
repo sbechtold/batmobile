@@ -1,5 +1,9 @@
 # 05 · Cockpit and roof intake
 
+## V48 exterior study
+
+Continue the intake crown into a smooth falling arc ending ahead of the rear louvers. Preserve the intake mouth and front glass.
+
 ## V46 exterior study
 
 Preserve both rows of slots independently of the continuous surface. Terminate the new panel below the upper glass trim. Leave the roof and scoop in place.

@@ -1,5 +1,9 @@
 # Change record
 
+## V48 · rear shape study
+
+[Rebuild](cad/study48/README.md) · [Centerline and edited regions](evidence/v48-rear.txt). Specs 05, 07 and 08. Flared fins, rounded shoulders and blended roof. Peak centerline slope change fell from 1.26245 to 0.01801. Confirmed the protected outer wheel lip, front and separate lower rear details were unchanged. Some local shading remains near the fin roots and wheel lip. Private surface study only. No production part or clearance changes validated.
+
 ## V47 · rear review baseline
 
 Front shape accepted for this pass. Specs 03 and 04 track remaining surface and detail work. Added private rear render workflow. No geometry or production changes.
