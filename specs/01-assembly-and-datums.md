@@ -1,5 +1,9 @@
 # 01 · Assembly and datums
 
+## V96 switch retrofit for V95
+
+Print one [2.4 mm riser](../cad/switch96/build.py) flat in PETG at 100%. Place between the V95 deck and switch, centered X −61 Y0, holes along Y. Use two M2 screws with under-head length equal to flange thickness plus 2.4 plus about 2.5 mm deck engagement. Verify no protrusion, both detents and access from below. Nominal actuator clearance 3.4 mm, flush floor still 3 mm. [Static fit checks](../evidence/v96-switch.txt) passed. Confirm actual switch and screw dimensions before use. This standalone addition supersedes the V95 switch height and screw-length instructions only.
+
 ## V95 rear drive
 
 Rear drive. Front −72.12 at Z13, rear 66.88 at Z15.125, underside Z3. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)

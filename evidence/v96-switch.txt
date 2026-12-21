@@ -1,0 +1,3 @@
+f598e12f1e2119ba177db181321e7cb04b51a4853e12982b3d79d5c77d2b0f2a  build/m96/Batmobile-V96-switch-riser.step
+9fea5c7458363cd9298a83819dc7c7260515db7410de57eebeca920186230f51  build/m96/Batmobile-V96-switch-riser.stl
+Closed STL, valid single STEP solid, M2 clearance and V95 pilot alignment passed. No static interference with plate or modeled switch. Physical switch dimensions and access untested.
