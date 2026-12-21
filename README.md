@@ -1,5 +1,7 @@
 # 1989 Batmobile · motorized print project
 
+[V78 crown-led spines](cad/study78/README.md) · Exterior review only.
+
 [V77 swept fin spines](cad/study77/README.md) · Exterior review only.
 
 [V76 pointed trailing edges](cad/study76/README.md) · Exterior review only.

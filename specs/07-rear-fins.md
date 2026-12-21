@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V78 · Upper spine integrated into the crown
+
+Use one continuous upper arc ending in the first spine. Space three shorter spines approximately evenly along the trailing edge. Each tip steps down, forward and inward. Avoid a separate cap above the upper spine. Preserve the original shell basis and mirror across XZ. Allow local X and Z clearance behind the new profile. See [study](../cad/study78/README.md).
+
 ## V77 · Stepped outer tips
 
 Trace three slim arches below the original top ridge. Shorten each successive spine, place its tip lower, farther forward and inboard, and sweep the lowest toward the lamp. Mirror across XZ. Preserve the V73 basis, crown, wheel arch and lower trim. Allow local trailing web clearance via shape key. See [study](../cad/study77/README.md).

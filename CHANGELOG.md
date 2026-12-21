@@ -1,5 +1,9 @@
 # Change record
 
+## V78 · Crown and three lower spines
+
+Rebuilt the relief from the sampled crown. Recessed the original trailing web locally in X and Z with a reversible shape key. Checked mirrored geometry and measured consecutive point spacings. See [validation](evidence/v78-ribs.txt). No hardware changes. Fusion and physical testing remain open.
+
 ## V77 · Three arched spines
 
 Changed the rib paths using the bare shell reference. Added a reversible trailing web recess to clear the scallops and a rear side camera. See [checks](evidence/v77-ribs.txt). No mechanical revision or print validation.

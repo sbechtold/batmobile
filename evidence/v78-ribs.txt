@@ -1,0 +1,16 @@
+CHECK self hits 0 shell contacts 8380
+CHECK V73 identical vertices
+CHECK V73 identical loops
+CHECK apex X and backing shell X 113.5999984741211 None
+CHECK apex X and backing shell X 108.66999816894531 None
+CHECK apex X and backing shell X 104.58000183105469 72.40956115722656
+CHECK apex X and backing shell X 101.33000183105469 90.07075500488281
+CHECK rearward maxima XYZ [[113.6, 47.434, 50.856], [108.67, 46.587, 43.636], [104.58, 45.24, 35.891], [101.33, 44.023, 28.228]]
+CHECK lateral span in final 0.5 mm 0.8843650817871094
+CHECK lateral span in final 0.5 mm 1.0551986694335938
+CHECK lateral span in final 0.5 mm 1.4401931762695312
+CHECK lateral span in final 0.5 mm 2.275127410888672
+CHECK Trailing web, max vertical recess mm 2.36
+CHECK longitudinal, max pullback mm 6.9
+CHECK four successively lower, inboard and forward points per side
+CHECK distances between successive points in mm [8.78, 8.86, 8.41]
