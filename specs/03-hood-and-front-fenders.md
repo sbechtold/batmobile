@@ -1,5 +1,9 @@
 # 03 · Hood and front fenders
 
+## V42 exterior study
+
+Flare the hood diagonally from the intake end toward parallel shoulders 38.7 mm apart. Maintain transverse curvature into the rectangular section, increasing the arc radius by up to 21 mm over the V41 local radius. Blend across 7.4 mm per shoulder. Retain the wing slope and turbine geometry.
+
 ## V41 exterior study
 
 Use circular upper sections whose radii grow by 0.096 mm per mm of travel toward the windshield. Hold the crown at Z32.65. Keep the two broad, radiused rectangular wings independent. Compare the side envelope with V40 in 0.25 mm bins.

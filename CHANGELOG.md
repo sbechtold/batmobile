@@ -1,5 +1,13 @@
 # Change record
 
+## V42 · earlier hood and wing junction
+
+Specs 03 and 05. Spread the central arc into parallel shoulders ahead of the glass. Retained the turbine and the aft surfaces. Across the hood 20 mm forward of the model origin, measured heights at Y 0, 8 and 12 are 32.65, 31.98 and 31.12 mm. Upper elevation differs from V41 by less than 0.020 mm at quarter-millimeter stations.
+
+One connected mesh, no open or nonmanifold edges, 20,768 successful channel probes. The nine stock plate vertices in the intake envelope remain a fit conflict. Exterior review only. Printability and physical fit remain unverified.
+
+[Views](evidence/Batmobile-V42-side.jpg) · [Profile](evidence/v42-profile.txt) · [Checks](evidence/v42-checks.txt) · [Build](cad/study42/README.md)
+
 ## V41 · tapered center and planar fan
 
 Specs 02–05. Rebuilt the upper hood as a widening circular section all the way to a wrapped cowl. Separated the wing shoulders and cut the inlet diagonally with a rolled lip. The fan faces are planar and the spinner projects forward. The V40 side silhouette changes by at most 0.226 mm at 0.25 mm sampling. The 139 mm wheelbase and 36.46 mm overhang remain. Six front landmarks average 0.248 mm absolute error against the scaled photograph.

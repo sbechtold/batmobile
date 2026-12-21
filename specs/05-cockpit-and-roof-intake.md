@@ -1,5 +1,9 @@
 # 05 · Cockpit and roof intake
 
+## V42 exterior study
+
+Join the wings to the hood ahead of the glass. Both boundaries run parallel from X −31.5, about 16 mm before the center windshield datum. Preserve the existing glass, roof, side hardware and rear body. Compare the high view with V41 and measure the transverse arc.
+
 ## V41 exterior study
 
 Retain the V40 glass and roof profile. Sweep the cowl along the lower windshield arc, rising over the last 13 mm to meet the cone and both shoulders. Review the overhead and high three-quarter views.
