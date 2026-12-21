@@ -1,0 +1,8 @@
+CHECK identical V78 tip positions [[113.6, 47.4336, 50.8556], [108.67, 46.5875, 43.6356], [104.58, 45.2401, 35.8906], [101.33, 44.0231, 28.2279]]
+CHECK pitches mm [8.783 8.862 8.412]
+CHECK mirrored vertices 202531
+CHECK raw boundary/nonmanifold edge counts 1450 1450
+CHECK local intersections 0
+CHECK peak Z delta in sampled side view 0.0 65.0
+CHECK upper rear region contacts with tire 0
+CHECK upper rear region contacts with tire.001 0

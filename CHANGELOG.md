@@ -1,5 +1,9 @@
 # Change record
 
+## V79 · Fin surface cleanup
+
+Joined the V78 overlay to the shell and blended the upper seam and forward ends of the spines. Relieved the buried rib end over the inner wheel return. Compared the mirrored geometry, tip coordinates, sampled profile and local mesh with V78. See [checks](evidence/v79-ribs.txt). No changes to mechanical parts. Open shell edges and inner tire clearance still require a production pass.
+
 ## V78 · Crown and three lower spines
 
 Rebuilt the relief from the sampled crown. Recessed the original trailing web locally in X and Z with a reversible shape key. Checked mirrored geometry and measured consecutive point spacings. See [validation](evidence/v78-ribs.txt). No hardware changes. Fusion and physical testing remain open.

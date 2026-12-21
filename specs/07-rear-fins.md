@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V79 · Blended roots
+
+Keep the four V78 tip coordinates, spacing and side silhouette. Join the crown and soften the forward start of each spine into the fender while retaining the distinct edges toward the rear. Mirror across XZ. See [study](../cad/study79/README.md).
+
 ## V78 · Upper spine integrated into the crown
 
 Use one continuous upper arc ending in the first spine. Space three shorter spines approximately evenly along the trailing edge. Each tip steps down, forward and inward. Avoid a separate cap above the upper spine. Preserve the original shell basis and mirror across XZ. Allow local X and Z clearance behind the new profile. See [study](../cad/study78/README.md).
