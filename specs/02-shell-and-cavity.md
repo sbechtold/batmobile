@@ -1,5 +1,9 @@
 # 02 · Shell and cavity
 
+## V91 exterior proof · Surface continuity
+
+Fair the surfaces surrounding the front insets, rear arch and side glass. Retain the three diagonal recesses per side and both cockpit seal lines. Hold the overall V90 bounds, rear wheel throat and XZ symmetry. Leave the V90 fan, vents, upper fins and underside in place. [Procedure](../cad/study91/README.md)
+
 ## V90 exterior proof · Symmetric detail
 
 Use XZ at Y = 0 as the mirror plane. Tie the front turbine to the intake with a continuous backing disk and collar. Use two curved 1.23 mm wide hood cuts per side and six 1.36 mm wide trunk recesses per side. Slope each trunk floor down toward the tail from nominal 0.32 to 1.58 mm below the fitted deck. All vents are cosmetic blind cuts. Use stepped rear lamp bezels, a fluted nozzle with a recessed throat, and four distinct recessed pipes. Fair the shoulder ahead of the rear wheel without changing the three-spine design. Keep the V89 generic proof underside. [Procedure](../cad/study90/README.md)

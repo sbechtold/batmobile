@@ -1,5 +1,9 @@
 # Change record
 
+## V91 · Local surface cleanup
+
+Smoothed the front flanks, rear quarters and cockpit surround on V90. The reopened STL retained the original bounds, topology and protected detail strips. One closed region, exact XZ mirror, no detected nonadjacent intersections. No mechanical edits. Sliced finish, minimum walls and physical fit remain unchecked. [Checks](evidence/v91-detail.txt) · [Generator](cad/study91/README.md)
+
 ## One-piece compound cover
 
 Joined the two arms with a 3.10 mm outer crossbar, increased thickness to 2.60 mm and rounded the hook roots and screw ears. Reuse the snap plate, test mount and both M2×6 screws. The closed single-region STL and STEP passed journal and rotation checks. Minimum cover gaps were 0.50 mm at full spur travel, 0.55 mm at the pinion and 0.60 mm at the flange. Verified the three drivetrain archives. Hook fatigue, layer adhesion and strength under load still need testing. [Fit guide](print/snap/SNAP.md) · [Checks](evidence/snap.txt)
