@@ -1,0 +1,4 @@
+CHECK self hits 0 shell contacts 5142
+CHECK V73 identical vertices
+CHECK V73 identical loops
+CHECK V73 identical corner_normals

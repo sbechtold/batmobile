@@ -1,5 +1,9 @@
 # Change record
 
+## V75 · Continuous rib surface
+
+Replaced V74 separate ribs and fillet with one mirrored sweep guided by the sampled V73 crown. Checked identical shell coordinates, loops and shading normals, manifold relief, self-intersections, tire separation for the new geometry and XZ symmetry. See [checks](evidence/v75-ribs.txt). Exterior study only. Shell fusion, inherited inner tire interference and print testing remain open.
+
 ## V74 · Arched ribs
 
 Added three mirrored rib pairs and shared fillets as separate solids. Verified unchanged V73 shell positions, loop indices and shading normals. Checked symmetry, local intersections and new geometry against rear tires. See [measurements](evidence/v74-ribs.txt). No fusion, physical print or fit test. V73 inner tire interference and tip printability remain open.

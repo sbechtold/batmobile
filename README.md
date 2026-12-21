@@ -1,5 +1,7 @@
 # 1989 Batmobile · motorized print project
 
+[V75 crown-following ribs](cad/study75/README.md) · Exterior review only.
+
 [V74 arched fin ribs](cad/study74/README.md) · Exterior review only.
 
 [V73 outer rear fender](cad/study73/README.md) · Exterior review only. Inner tire clearance unresolved.

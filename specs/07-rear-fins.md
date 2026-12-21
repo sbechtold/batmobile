@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V75 · Crown-following ribs
+
+Derive the three swept triangular crests from the main fin ridge. Carry them continuously around the trailing edge to the inner face. Mirror a single sculpted surface per fin. Preserve the V73 shell, wheel openings, deck and hardware. See [study](../cad/study75/README.md).
+
 ## V74 · Ribs
 
 Keep the V73 shell intact. Add three swept ribs below each crown, arcing upward across the back and tapering toward the outside. Use a shared tapered fillet between ribs and mirror across XZ. Preserve the wheel openings and rear details. See [study](../cad/study74/README.md).
