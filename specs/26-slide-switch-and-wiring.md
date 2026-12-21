@@ -1,0 +1,13 @@
+# 26 · Slide switch and wiring
+
+## Design and interfaces
+
+Bottom access at X80 Y0. Switch plate about 20 × 6 with holes about 15 apart. Slider opening 11.2 × 6.4. Platform top Z6.5, pilots diameter 1.65 at X72.5 and 87.5. Direct-thread M2 into plastic, no inserts. Hardware tabs and actuator travel are provisional.
+
+## Acceptance checks
+
+Check both detents from below, road clearance and screw tip clearance. Keep the existing series switch circuit. Disconnect the battery while assembling. Route leads clear of rotating shafts, gear teeth and shell seam.
+
+## CAD source
+
+[rev7/build.py](../cad/rev7/build.py) · [Component index](README.md)

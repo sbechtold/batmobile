@@ -1,0 +1,13 @@
+# 21 · Motor saddle and retainers
+
+## Design and interfaces
+
+Use a pair of opposed side retainers at X −39 and one full strap at X −15. Mount centers Y −14 and 20, seat Z17.5. Saddle radius 12.3, strap width 8. V7 and cleanup passes extend 8 diameter columns down to the chassis. Insert pilots 3.2 by 3.25 with tip relief.
+
+## Acceptance checks
+
+Rotate the second side clip 180 degrees in plan. Check that both feet seat, can stays aligned and front clips clear the shell. Confirm insert size and M2 screw depth before tightening.
+
+## CAD source
+
+[rev6/revise.py](../cad/rev6/revise.py) · [Component index](README.md)

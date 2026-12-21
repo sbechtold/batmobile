@@ -1,0 +1,13 @@
+# 20 · Motor and factory pinion
+
+## Design and interfaces
+
+Keep the installed 12-tooth spur pinion. Motor can diameter 24, length 33.5. Front face X −45, axis Y3 Z19. Pinion OD 14.5, width 6, near tooth face 9.5 from motor face, center X −57.5. Flange OD 14.25, first plastic at 2.5. Model assumes hub diameter 7 and flange thickness up to 2.
+
+## Acceptance checks
+
+Measure actual flange thickness, motor voltage rating and terminal clearance before powering. Rotate by hand to verify the flange clears the cover. A 9 V battery alone does not establish motor rating.
+
+## CAD source
+
+[rev5/build_drive.py](../cad/rev5/build_drive.py) · [Component index](README.md)

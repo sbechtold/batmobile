@@ -1,0 +1,13 @@
+# 16 · Rear rim
+
+## Design and interfaces
+
+Print two PETG rims. V23 uses matched23/generate.py to apply the common keyed socket. Flange OD 24.30, barrel OD 22.60, width 16. Preserve six keys and seven face vents. Flat inboard face on the bed.
+
+## Acceptance checks
+
+Verify the existing rear tire snaps over both lips and runs concentrically. Compare geometry beyond radius 3.05 to the saved rear STEP.
+
+## CAD source
+
+[custom-wheels/build_wheels.py](../cad/custom-wheels/build_wheels.py) · [Component index](README.md)
