@@ -1,5 +1,9 @@
 # Change record
 
+## V94 · Rear-drive layout
+
+Tested a rotated drive under V91 with the battery and switch forward. Smallest sampled budget over the moved motor hardware is 3.79 mm. Plate, shaft seat, wiring and actual shell fit are unresolved. Production remains unchanged. [Measurements](evidence/v94-layout.txt) · [Study](cad/layout94/README.md)
+
 ## V93 · Height comparison
 
 Compared V91 with a 19% upper-body height increase blended around fixed wheel openings. V92 hardware positions, XY coordinates and ground plane retained. The smallest sampled vertical budget over the bridge is 2.71 mm. Export passed topology, symmetry and overlap checks. No production change. Wall thickness and assembly fit remain unverified. [Results](evidence/v93-height.txt) · [Rebuild](cad/study93/README.md)

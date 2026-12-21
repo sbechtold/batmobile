@@ -1,5 +1,9 @@
 # 02 · Shell and cavity
 
+## V94 · Rear-drive feasibility only
+
+Keep V91 fixed. Use the existing axle stations and a transverse switch just behind the front axle. Check the new motor bridge below the cockpit and battery straps below the hood. Measure to the exterior separately from final cavity and wall checks. [Study](../cad/layout94/README.md)
+
 ## V93 · Option C preview only
 
 Compare V91 with a proportional upper-body rise while retaining the base, wheel wells, chassis and drivetrain. Use the same camera and scale. Budget 2 mm for the wall and 0.5 mm for vertical clearance. Keep the existing V91 baseline pending review. [Procedure](../cad/study93/README.md)
