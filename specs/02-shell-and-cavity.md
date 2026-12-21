@@ -1,5 +1,9 @@
 # 02 · Shell and cavity
 
+## V86 exterior study · Rear wheel arch
+
+Keep the V85 fin, tire placement and deep pocket. Limit the contour change to a radius below 23.8 mm about the rear axle in XZ and absolute Y greater than 38 mm. Mirror across XZ. Retain a narrow rolled lip, a continuous shoulder and gently rounded ends at the sill. Check at least 0.25 mm of overhead cover outboard of each rear tire and preserve the sampled minimum upper clearance. This study does not change the production shell or cavity. See [procedure](../cad/study86/README.md).
+
 ## V44 exterior study
 
 The study combines the private OBJ and the V43 upper canopy with overlapping surfaces. The production cavity and fastener design remain separate.

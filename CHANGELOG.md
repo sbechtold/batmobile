@@ -1,5 +1,9 @@
 # Change record
 
+## V86 · Outer rear wheel opening
+
+Revised the rear lip and shoulder only. The minimum sampled upper gap in the outer band rose from 1.27 to 1.64 mm with the same 30.25 mm tires. Both tires retained coverage. Reflection and protected vertex checks passed. No new local intersection pairs appeared. The 14 inherited underside pairs, open edges and inner wheel clearance still require work before print testing. See [checks](evidence/v86-arch.txt) and [generator](cad/study86/README.md).
+
 ## V85 · Lateral spine correction
 
 Reduced the inward hook on all four sampled ridges. The lowest changed from 3.277 to 1.480 mm. X and Z remain identical to V84. Symmetry and local intersection checks passed. See [results](evidence/v85-ribs.txt) and [limitations](cad/study85/README.md). No mechanical changes.

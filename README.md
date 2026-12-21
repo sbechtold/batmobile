@@ -1,5 +1,7 @@
 # 1989 Batmobile · motorized print project
 
+[V86 outer rear wheel arch](cad/study86/README.md) · Exterior review only.
+
 [V85 lateral spine correction](cad/study85/README.md) · Exterior review only.
 
 [V84 continuous spine arcs](cad/study84/README.md) · Exterior review only.

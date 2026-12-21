@@ -1,0 +1,13 @@
+CHECK minimum sampled Jacobian determinant 0.47897576427842636
+CHECK V86 tire outer 47.0 stations missing 0.25 mm cover 0
+CHECK V86 tire.001 outer 47.0 stations missing 0.25 mm cover 0
+CHECK unchanged outside rear mask 115013 of 117919
+CHECK mirrored vertices 124382
+CHECK raw boundary/nonmanifold edge counts 1450 1450
+CHECK local intersections 14
+CHECK prior intersections and new pairs 14 0
+CHECK outer tire intersections tire 0
+CHECK outer tire intersections tire.001 0
+CHECK min upper radial gap at y=38..46 1.2747230529785156 1.6421966552734375
+CHECK crown gap y=46 1.4475421905517578 1.895132064819336
+CHECK worst gap change 0.00022125244140625
