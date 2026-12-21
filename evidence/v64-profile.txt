@@ -1,0 +1,22 @@
+CHECK edited master vertices 278 max shift mm 1.107
+CHECK V64 tire outer 47.0 stations missing 0.25 mm cover 0
+CHECK V64 tire.001 outer 47.0 stations missing 0.25 mm cover 0
+CHECK nonadjacent fin triangle intersections 0
+CHECK symmetry 34 objects 453604 453604 on plane 2445
+CHECK reflected world max delta 0.0
+CHECK -1 edge and midpoint deviation mm 0.0883 0.0224
+CHECK 1 edge and midpoint deviation mm 0.0734 0.0224
+CHECK Batmobile-V63-study.blend section -6 max inward reversal mm 0.4004
+CHECK Batmobile-V63-study.blend section -5 max inward reversal mm 0.5423
+CHECK Batmobile-V63-study.blend section -4 max inward reversal mm 0.6809
+CHECK Batmobile-V63-study.blend section -3 max inward reversal mm 0.6861
+CHECK Batmobile-V63-study.blend section -2 max inward reversal mm 0.5425
+CHECK Batmobile-V63-study.blend section 0 max inward reversal mm 0.2538
+CHECK Batmobile-V63-study.blend section 2 max inward reversal mm 0.0579
+CHECK Batmobile-V64-study.blend section -6 max inward reversal mm 0.0
+CHECK Batmobile-V64-study.blend section -5 max inward reversal mm 0.0006
+CHECK Batmobile-V64-study.blend section -4 max inward reversal mm 0.0
+CHECK Batmobile-V64-study.blend section -3 max inward reversal mm 0.0
+CHECK Batmobile-V64-study.blend section -2 max inward reversal mm 0.0
+CHECK Batmobile-V64-study.blend section 0 max inward reversal mm 0.0
+CHECK Batmobile-V64-study.blend section 2 max inward reversal mm 0.0

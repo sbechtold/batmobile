@@ -1,5 +1,9 @@
 # Change record
 
+## V64 · leading fin transition
+
+Filled the leading shoulder dip on the master side. Maximum sampled inward travel dropped from 0.6861 to 0.0006 mm over seven diagonal sections. Symmetry, local overlap, sampled crest and tire coverage checks passed. See [results](evidence/v64-profile.txt). Exterior only. Physical fit and printability remain unverified.
+
 ## V63 · rear shoulder
 
 Lofted the fender into the blade and filtered the trailing join in physical space. Compared seven cross sections to V62 and checked symmetry, local overlap, crest alignment and sampled tire cover. See [results](evidence/v63-profile.txt). Exterior study only. Physical fit and printability remain unverified.

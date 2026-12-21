@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V64 leading edge
+
+Remove the inward turn above the side vents as the shoulder enters the fin. Retain the V63 wheel opening, straight crest and mirrored layout. See [study](../cad/study64/README.md).
+
 ## V63 fender to fin transition
 
 From the front quarter, the body above the vents should sweep across the wheel into the fin. Keep the V62 straight crest, XZ symmetry and wheel opening. Use a continuous section with no secondary rise outboard of the fin above the wheel. See [study and sampling method](../cad/study63/README.md).
