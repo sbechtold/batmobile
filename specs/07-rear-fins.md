@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V52 rear shoulders
+
+Round the outer quarters into the lower fin roots. Keep the V51 crown sweep, center afterburner, lights and lower hardware. Preserve the XZ opening over the rear tire. Allow the outer shoulder to narrow laterally, with the strongest taper behind the tire. Hold the center strip within 34 mm of the centerline, the bottom through 16 mm and the upper fins from 44 mm up fixed. See the [study](../cad/study52/README.md).
+
 ## V51 overhead sweep
 
 Keep the wings close to the cockpit, then progressively increase their spacing through the tips. The approximate crest half-span in mm is 30.55 + 0.00157 × max(0, x − 32)² in study coordinates. Blend from the existing root between x = 34 and 52 mm. Keep the original OBJ-derived wheel lip and smooth shoulder over the tire. Preserve the V50 front, cockpit and afterburner hardware. See the [study](../cad/study51/README.md).

@@ -1,5 +1,9 @@
 # Change record
 
+## V52 · rear corner study
+
+Rounded both outer shoulders toward the fin roots, with reduced taper above the wheels. Checked protected coordinates, wheel opening projection and affected triangles against V51. See [measurements](evidence/v52-corners.txt). Physical clearances and wall thickness remain unverified. No production parts changed.
+
 ## V51 · rear study
 
 Restored the OBJ-derived rear shoulder, adjusted the outward wing sweep against the overhead reference and recorded wheel lip and ridge measurements. No mechanical release.

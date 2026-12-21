@@ -1,0 +1,4 @@
+V52 vs V51 in millimeters. XZ projection preserved within 18.8 mm of rear hub. Lateral outer lip position can change.
+CHECK moved 4469 max mm 3.523716
+CHECK affected triangles 9407 normal reversals 0 collapsed 0
+CHECK mesh objects 34 other objects unchanged, protected coordinates unchanged
