@@ -1,6 +1,12 @@
 # 14 · Cross fit and calibration
 
-## Design and interfaces
+## V28 current design
+
+Use the 16 mm socket for all wheels and the short gear gauge for the front. Select one variant per shaft. The 12 mm socket is historical.
+
+[Current CAD and tests](../cad/flush28/README.md)
+
+## Earlier design and retained details
 
 All V23 sockets share a 4.86 span, 1.85 arm slot and 0.30 deep relief at both entries. Shaft envelope 4.66 with 4.14 diagonal flats and 0.23 end chamfers. A, B, C, D arms measure 1.65, 1.75, 1.85, 1.95 respectively. The four test shafts are 18, 22, 26, 30 long in that order.
 

@@ -1,6 +1,12 @@
 # 11 · Axle bearings and slots
 
-## Design and interfaces
+## V28 current design
+
+Retain 5.50 front and 5.20 rear bores at common Z15.125. Both slots are open to the bottom. Wheel envelopes are 30.25 OD by 16 on both axles.
+
+[Current CAD and tests](../cad/flush28/README.md)
+
+## Earlier design and retained details
 
 Round rotating bearings. Front bore 5.50 after V14 at Y ±11. Rear remains 5.20. Shared shaft envelope 4.66 leaves nominal radial clearances 0.42 front and 0.27 rear. The shell uses separate bottom-open slots.
 

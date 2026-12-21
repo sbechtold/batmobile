@@ -1,0 +1,19 @@
+Bearing X-72.12 nominal 0 mm3
+Tire X-72.12 side -1 0 mm3
+Tire X-72.12 side 1 0 mm3
+Bearing X66.88 nominal 0 mm3
+Tire X66.88 side -1 0 mm3
+Tire X66.88 side 1 0 mm3
+Head and shaft -95 -23 0 mm3
+Head and shaft -95 23 0 mm3
+Head and shaft 91 -23 0 mm3
+Head and shaft 91 23 0 mm3
+Floor 3.5, counterbore 2.1, head inset .1, projection 4.6, tip reserve .75 mm
+Battery 0 mm3
+Switch actuator 0 mm3
+Can 0 mm3
+Compound STEP coordinates Vector: (-58.02594543526108, -4.801609756703539, 10.000000000000888)
+Compound lift 0 0 mm3
+Compound lift 2 0 mm3
+Compound lift 5 0 mm3
+Compound lift 12 0 mm3

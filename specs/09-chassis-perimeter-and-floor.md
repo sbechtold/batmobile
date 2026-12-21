@@ -1,12 +1,14 @@
 # 09 · Chassis perimeter and floor
 
-## Design and interfaces
+## V28 current design
 
-V14 retains the contoured nose, lower turbine tongue and recessed side channels. Nominal 3.5 floor, approximately 35 degree perimeter draft. Base construction in rev7/build.py uses the shell contour at Z6.65, with tire relief and an inset edge.
+Separate 3.5 floor Z3 to 6.5. Recess around the plate with 0.25 lateral gap per edge. The shell carries a stepped seating ledge, locally relieved for equipment. The V14 upper features remain, with the front drive raised on plinths. The old external beveled floor is superseded.
+
+[Current CAD and tests](../cad/flush28/README.md)
 
 ## Acceptance checks
 
-Check the nose with the shell mounted. Preserve the rear and side outlines, drive openings, switch opening, body mounts and the drop-in path for the compound gear.
+Verify the assembled fit using the current [instructions](../cad/flush28/PRINT.md).
 
 ## CAD source
 

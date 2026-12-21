@@ -1,6 +1,12 @@
 # 02 · Shell and cavity
 
-## Design and interfaces
+## V28 current design
+
+Use the V28 perimeter frame and matching recessed plate. Open 7.3 wide slots from below. Preserve all four insert locations. The V26 skin is locally lifted to clear the front drive.
+
+[Current CAD and tests](../cad/flush28/README.md)
+
+## Earlier design and retained details
 
 V22 inherits the V21 open underside and barrel-roof cavity. Nominal skin 2, with local relief and thicker features. Keep only the four body fastener seats and necessary webs. Close unused fender pockets while preserving wheel space. Both pairs of axle slots open downward for vertical shell removal.
 

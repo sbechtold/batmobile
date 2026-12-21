@@ -1,6 +1,12 @@
 # 03 · Hood and front fenders
 
-## Design and interfaces
+## V28 current design
+
+Retain the round hood sections with a smooth lift over the axle and motor. Front wheel well radius 16.35, starting at absolute Y25.3. Keep the nose tip at the V26 elevation.
+
+[Current CAD and tests](../cad/flush28/README.md)
+
+## Earlier design and retained details
 
 V22 uses interpolated transverse and longitudinal sections to crown the central shroud, round both fenders and blend into the windshield. Work in the upper front region from X −112 to −20, above Z16. Preserve wheel openings and the cockpit. The V21 indexed mesh and export mask are the inputs.
 

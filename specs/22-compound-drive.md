@@ -1,6 +1,12 @@
 # 22 · Compound drive
 
-## Design and interfaces
+## V28 current design
+
+Lift the original compound gear to Z15.125 with the axle. Keep the existing ratio. At equal axle speed the front rolling distance increases by a factor of 1.5125. Test available torque.
+
+[Current CAD and tests](../cad/flush28/README.md)
+
+## Earlier design and retained details
 
 Retain the successful one-piece compound gear. The factory 12T pinion drives an 11T spur, 5.6 face width, on a 3.6 journal. The coaxial 10T bevel drives the 18T front axle gear at right angles. Spur module estimate 14.5/14. Bevel module 0.6. Nominal motor to axle speed reduction 1.65 to 1.
 

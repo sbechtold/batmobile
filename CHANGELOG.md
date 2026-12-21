@@ -1,5 +1,11 @@
 # Change record
 
+## V27 and V28 · equal wheels and inset floor
+
+Combined release. Specs 01–03, 09–18 and 20–24. Reuse four identical rear wheel assemblies. Front and rear tracks 68 and 78 are packaging choices. Raise front gear group and motor 5.125. Change front shaft to 82. Both body and chassis land on Z3. Maintain the same insert locations.
+
+[Mesh checks](evidence/v28-fit.txt) · [Solid checks](evidence/v28-mechanics.txt) · [Preview](evidence/Batmobile-V28-preview.jpg) · [Sources and instructions](cad/flush28/README.md). Digital checks passed with a 0.25 mm sampled shell path. Physical fit, inserts, material shrinkage, wiring and powered running remain untested. Recheck starting torque with larger tires.
+
 ## V26 · round hood and continuous rear arc
 
 Specs 02, 03, 05 and 08. Removed the small hood scoop and raised ribs. Rounded the cross-section and swept the intake lip into a 193 mm radius deck profile. The chosen radius is an interpretation. Printed fit and support cleanup are untested.

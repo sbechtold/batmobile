@@ -1,12 +1,14 @@
 # 17 · Front tire
 
-## Design and interfaces
+## V28 current design
 
-Two TPU tires, OD 20, width 12. Six internal pockets mate with the rigid barrel keys. The bore uses 0.10 radial interference at the barrel and flexible beads over the flanges. Preserve the circumferential tread grooves.
+Use the rear TPU tire in spec 18 on both front wheels at Y ±34. Retire the 20 mm tire. Check full rotation and vertical removal.
+
+[Current CAD and tests](../cad/flush28/README.md)
 
 ## Acceptance checks
 
-Align key pockets before seating. Check both beads, rotation under drive torque and clearance to the shell at Y ±32. Verify actual material stretch.
+Verify the assembled fit using the current [instructions](../cad/flush28/PRINT.md).
 
 ## CAD source
 

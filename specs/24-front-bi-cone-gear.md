@@ -1,6 +1,12 @@
 # 24 · Front bi-cone gear
 
-## Design and interfaces
+## V28 current design
+
+Keep the V23 socket and V8 tooth form. Raise the front bi-cone to Z15.125 with its mating journal. Retain the original axial setting.
+
+[Current CAD and tests](../cad/flush28/README.md)
+
+## Earlier design and retained details
 
 V8 tooth form with V23 socket applied by matched23/generate.py. 18 continuous teeth, module 0.6, about 12 maximum OD, 3.72 axial thickness. The long taper extends 2.7 to the peak. Short steep face points toward the compound bevel. Both faces are toothed but asymmetrical.
 

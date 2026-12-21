@@ -1,6 +1,12 @@
 # 20 · Motor and factory pinion
 
-## Design and interfaces
+## V28 current design
+
+Lift the entire motor and original pinion by 5.125 to Y3 Z24.125. Keep X positions and the original flange.
+
+[Current CAD and tests](../cad/flush28/README.md)
+
+## Earlier design and retained details
 
 Keep the installed 12-tooth spur pinion. Motor can diameter 24, length 33.5. Front face X −45, axis Y3 Z19. Pinion OD 14.5, width 6, near tooth face 9.5 from motor face, center X −57.5. Flange OD 14.25, first plastic at 2.5. Model assumes hub diameter 7 and flange thickness up to 2.
 

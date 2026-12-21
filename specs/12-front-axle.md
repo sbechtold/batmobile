@@ -1,12 +1,14 @@
 # 12 · Front axle
 
-## Design and interfaces
+## V28 current design
 
-V23 front shaft runs through both bearings and the keyed bi-cone. Preferred 74 length at 64 track and 12 rim width gives 11 insertion each side with a 1 inset. Original 60 length gives 4 insertion each side. Keep the same letter for the two front wheels and gear test.
+Use an 82 shaft at 68 track with two 16 wide rear rims. Engagement 15 per side with 1 end recess. Select the V23 cross fit using the 16 mm socket and gear.
+
+[Current CAD and tests](../cad/flush28/README.md)
 
 ## Acceptance checks
 
-Use the short and 12 tall socket gauges in spec 14. Center the axle. Check grip in both front rims and gear while keeping free rotation in the chassis.
+Verify the assembled fit using the current [instructions](../cad/flush28/PRINT.md).
 
 ## CAD source
 

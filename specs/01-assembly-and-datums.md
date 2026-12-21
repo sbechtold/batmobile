@@ -1,12 +1,14 @@
 # 01 · Assembly and datums
 
-## Design and interfaces
+## V28 current design
 
-Road plane Z0. Positive X points rearward, Y spans the car, Z points up. Front axle X −72.12 Z10, rear X 66.88 Z15.125. Wheelbase 139, height difference 5.125. Front and rear track 64 and 78 measured at wheel center planes. Nominal body length 235. Floor bottom Z3, shell seam Z6.5.
+Road Z0. Both axle centers Z15.125 at X −72.12 and 66.88. Wheelbase 139, front track 68 and rear track 78. Both underside faces Z3, ledge Z6.5. X points rearward.
+
+[Current CAD and tests](../cad/flush28/README.md)
 
 ## Acceptance checks
 
-Use assembly coordinates for fit checks. Print STLs are translated or rotated for the bed. Seat the chassis without loading either axle, check all four tires contact a plane and roll through full rotations.
+Verify the assembled fit using the current [instructions](../cad/flush28/PRINT.md).
 
 ## CAD source
 

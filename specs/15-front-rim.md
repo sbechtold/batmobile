@@ -1,12 +1,14 @@
 # 15 · Front rim
 
-## Design and interfaces
+## V28 current design
 
-Print two PETG rims. V23 rebores the V13-compatible STEP using matched23/generate.py. Flange OD 16.10, barrel OD 14.50, width 12. Keep six torque keys and the recessed five-vent face. Flat inboard face on the bed.
+Use the rear PETG rim in spec 16 on both front wheels. The former 12 mm front rim is retired from this build. Test two 16 mm rims at 68 track.
+
+[Current CAD and tests](../cad/flush28/README.md)
 
 ## Acceptance checks
 
-Measure the snap lips and check the existing 20 OD tire seats completely. Preserve all geometry outside the 3.05 hub radius when changing the socket.
+Verify the assembled fit using the current [instructions](../cad/flush28/PRINT.md).
 
 ## CAD source
 

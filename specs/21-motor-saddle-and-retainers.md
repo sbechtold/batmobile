@@ -1,6 +1,12 @@
 # 21 · Motor saddle and retainers
 
-## Design and interfaces
+## V28 current design
+
+Raise motor saddle and retainers 5.125 on solid feet. Seat Z22.625. Preserve X/Y mounting centers.
+
+[Current CAD and tests](../cad/flush28/README.md)
+
+## Earlier design and retained details
 
 Use a pair of opposed side retainers at X −39 and one full strap at X −15. Mount centers Y −14 and 20, seat Z17.5. Saddle radius 12.3, strap width 8. V7 and cleanup passes extend 8 diameter columns down to the chassis. Insert pilots 3.2 by 3.25 with tip relief.
 
