@@ -26,6 +26,9 @@ with tempfile.TemporaryDirectory(dir=out) as work:
  if args.task in ['matched','all']:
   m=cad/'matched23'
   run(m/'generate.py')
+  # Remove stale generated collar files from earlier builds.
+  for path in [out/'matched23/1-common/optional-collar.stl',out/'STEP/1-common/optional-collar.step']:
+   path.unlink(missing_ok=True)
   for src in (m/'STL').rglob('*.stl'):
    key=src.relative_to(m/'STL')
    export(src,out/'matched23'/key,root/'print/matched23'/key)

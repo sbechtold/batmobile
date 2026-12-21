@@ -24,7 +24,7 @@ def save(a,n,count=1):
    print(n,'closed',count,'solids',tuple(round(v,4) for v in r.GetOutput().GetBounds()))
 H=2.7+2.1*math.cos(math.atan(1.8))
 parts={}
-for k,h in [('front',12),('rear',16),('gear',H),('collar',2.7)]:
+for k,h in [('front',12),('rear',16),('gear',H)]:
  a=c.importers.importStep(str(P/'input'/(k+'.step')))
  if k=='gear':a=a.translate((72.12,-.898390243295,-10)).rotate((0,0,0),(1,0,0),-90)
  assert abs(a.val().BoundingBox().zmax-h)<.0001
@@ -34,7 +34,7 @@ for k,h in [('front',12),('rear',16),('gear',H),('collar',2.7)]:
  diff=sum(s.Volume() for q in [aa.cut(bb),bb.cut(aa)] for s in q.solids().vals())
  print(k,'outside hub symmetric difference mm3',diff);assert diff<.001
  parts[k]=p
- save(p.val(),'1-common/'+dict(front='front-rim-x2',rear='rear-rim-x2',gear='front-bicone-x1',collar='optional-collar')[k])
+ save(p.val(),'1-common/'+dict(front='front-rim-x2',rear='rear-rim-x2',gear='front-bicone-x1')[k])
 samples=[]
 for i,w in enumerate([W-.10,W,W+.10,W+.20]):
  lab='ABCD'[i]

@@ -1,5 +1,11 @@
 # Change record
 
+## Matched kit · retaining collars retired
+
+Specs 13, 16 and 19. Both rear rims now use the cross profile. Removed the obsolete collar STEP input and printable STL. No dimensions changed. The original recovery record below covers the earlier kit.
+
+Run `python tools/rebuild.py matched --check`. All 20 remaining STLs matched their previous hashes, including the fit ladder. The shaft friction setting and axial retention still need a physical test. No reprints required.
+
 ## V24 · closed fin roots and sharper mechanical details
 
 Shell only. Specs 02, 06, 07 and 08. V22 had two real slots despite zero open mesh edges. Joined tapered webs and locally blended them into the deck. Rebuilt the side pipes, couplings, panel, intake and both rear louver banks after the smooth body pass. Intake vanes and panel details are cosmetic interpretations. Existing chassis, tire, axle and gear files are unchanged.

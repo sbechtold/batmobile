@@ -2,7 +2,7 @@
 
 ## Design and interfaces
 
-Print two PETG rims. V23 uses matched23/generate.py to apply the common keyed socket. Flange OD 24.30, barrel OD 22.60, width 16. Preserve six keys and seven face vents. Flat inboard face on the bed.
+Print two PETG rims. V23 uses matched23/generate.py to apply the common keyed socket. Flange OD 24.30, barrel OD 22.60, width 16. Preserve six keys and seven face vents. Slide each rim directly onto the shaft without separate stops. Flat inboard face on the bed.
 
 ## Acceptance checks
 

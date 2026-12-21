@@ -11,7 +11,7 @@ The three sockets from shortest to tallest reproduce the engagement lengths of t
   D   30 mm   1.95 mm arm   0.10 mm total interference, only if C prints loose
 Try B in the shortest and front sockets. Look for firm thumb pressure and no easy sliding. Try A if tight, C if loose. Repeat with the tall socket for the rear. Never hammer or force D. Skip D if C is snug. Printed tolerances depend on the printer. The coupons copy the bore and depth, but actual hub stiffness can differ. If no sample works, adjust the shaft width list in generate.py and the associated overlap assertions and rerun with CadQuery 2.7 and VTK 9.3. The input folder contains reference solids only.
 
-2   Print STL/1-common front rim twice, rear rim twice and front bi-cone once. Optional matching collars are spares for builds with room beside the bearings. Reuse the existing tires. Front flange OD 16.10, barrel OD 14.50, width 12. Rear flange OD 24.30, barrel OD 22.60, width 16. Original keys and tire grooves unchanged.
+2   Print STL/1-common front rim twice, rear rim twice and front bi-cone once. The keyed rims rely on friction for axial retention. Check for migration after rolling. Reuse the existing tires. Front flange OD 16.10, barrel OD 14.50, width 12. Rear flange OD 24.30, barrel OD 22.60, width 16. Original keys and tire grooves unchanged.
 
 3   Print ONE shaft per end with the chosen letter. The two length folders are alternatives.
 STL/2-recessed-ends is recommended for the V22 wheel center spacings of 64 front and 78 rear. Center the 74 front and 92 rear to leave each axle tip 1 mm inside the rim face. This gives 11 and 15 mm nominal insertion respectively. Keep the original wheel positions.

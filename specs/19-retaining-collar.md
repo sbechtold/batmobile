@@ -1,13 +1,5 @@
-# 19 · Retaining collar
+# 19 · Retaining collar (retired)
 
-## Design and interfaces
+The earlier free-spinning rear rims needed separate axial stops. Both rims now have cross sockets. Omit collars from the parts list, generator and assembly. The cross transmits torque and friction holds each wheel in position along the shaft.
 
-Optional rear stop, OD 7.6, thickness 2.7, with the same V23 cross socket. The previous free-spinning rear wheel arrangement has been superseded by keyed rims.
-
-## Acceptance checks
-
-Use only if there is enough exposed shaft and axial space. Confirm no preload or binding. Test for migration after rolling.
-
-## CAD source
-
-[matched23/generate.py](../cad/matched23/generate.py) · [Component index](README.md)
+See [rear axle](13-rear-axle.md), [fit calibration](14-cross-fit-and-calibration.md) and [rear rim](16-rear-rim.md). This ID remains reserved for design history.

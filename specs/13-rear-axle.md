@@ -6,7 +6,7 @@ V23 rear rims are keyed to a rotating axle. Preferred length 92 at 78 track with
 
 ## Acceptance checks
 
-Test the 16 tall socket and both rear bearings. Check wheel retention, arch clearance and lateral play. Avoid squeezing a collar against a bearing.
+Test the 16 tall socket and both rear bearings. Check wheel retention, arch clearance and lateral play. The keyed rims provide axial retention by friction. Check that the wheel spacing stays constant after rolling.
 
 ## CAD source
 

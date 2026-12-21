@@ -20,7 +20,7 @@ All dimensions are in millimeters. The current baseline combines V24 bodywork, V
 - [16 · Rear rim](16-rear-rim.md)
 - [17 · Front tire](17-front-tire.md)
 - [18 · Rear tire](18-rear-tire.md)
-- [19 · Retaining collar](19-retaining-collar.md)
+- [19 · Retaining collar (retired)](19-retaining-collar.md)
 - [20 · Motor and factory pinion](20-motor-and-factory-pinion.md)
 - [21 · Motor saddle and retainers](21-motor-saddle-and-retainers.md)
 - [22 · Compound drive](22-compound-drive.md)
