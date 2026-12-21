@@ -1,0 +1,12 @@
+CHECK self hits 0 shell contacts 5124
+CHECK V73 identical vertices
+CHECK V73 identical loops
+CHECK V73 identical corner_normals
+CHECK apex X and backing shell X 105.47984313964844 110.95391845703125
+CHECK apex X and backing shell X 112.57257843017578 109.08998107910156
+CHECK apex X and backing shell X 110.71943664550781 105.50370788574219
+CHECK apex X and backing shell X 108.11156463623047 102.6617202758789
+CHECK rearward maxima XYZ [[112.573, 42.455, 47.863], [110.719, 41.462, 41.18], [108.112, 40.34, 34.986]]
+CHECK lateral span in final 0.5 mm 0.7529525756835938
+CHECK lateral span in final 0.5 mm 0.9998893737792969
+CHECK lateral span in final 0.5 mm 1.2369918823242188

@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V76 · Trailing points
+
+Converge both flanks of each swept rib onto a single rear point beneath the original fin crown. Keep three visible tips per side. Preserve the V73 base and mirror across XZ. See [study](../cad/study76/README.md).
+
 ## V75 · Crown-following ribs
 
 Derive the three swept triangular crests from the main fin ridge. Carry them continuously around the trailing edge to the inner face. Mirror a single sculpted surface per fin. Preserve the V73 shell, wheel openings, deck and hardware. See [study](../cad/study75/README.md).

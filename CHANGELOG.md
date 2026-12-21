@@ -1,5 +1,9 @@
 # Change record
 
+## V76 · Pointed rib ends
+
+Narrowed the lateral flare and pulled the shoulders forward. Verified three visible rear peaks per fin, exact reflection, unchanged V73 shell positions and normals, closed relief and no local self-intersections. See [checks](evidence/v76-ribs.txt). No print test. Fusion, point durability and inner rear tire clearance remain open.
+
 ## V75 · Continuous rib surface
 
 Replaced V74 separate ribs and fillet with one mirrored sweep guided by the sampled V73 crown. Checked identical shell coordinates, loops and shading normals, manifold relief, self-intersections, tire separation for the new geometry and XZ symmetry. See [checks](evidence/v75-ribs.txt). Exterior study only. Shell fusion, inherited inner tire interference and print testing remain open.
