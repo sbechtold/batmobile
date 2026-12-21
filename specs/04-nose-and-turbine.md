@@ -1,5 +1,9 @@
 # 04 · Nose and turbine
 
+## V39 exterior study
+
+Set the intake center at Z18.15. Sweep the lip back at 0.56 mm per mm of rise plus a quadratic setback above Z22. Blend the barrel into each shoulder. Aim for 1 mm of crown above the fender at the front axle. Curve the backing forward below Z23 to clear the axle opening.
+
 ## V37 exterior study
 
 Restore the V35 lip slope of 0.38. Compress the upper turbine surround vertically by a factor of 1/1.14 to fit the lowered hood.

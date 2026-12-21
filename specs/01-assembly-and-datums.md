@@ -1,5 +1,9 @@
 # 01 · Assembly and datums
 
+## V39 exterior study
+
+Review envelope only. Overall length about 226 mm including the fin tips. Wheelbase 139 mm. Stock drive supports interfere with the new throat. Defer chassis and drivetrain until approval.
+
 ## V37 exterior study
 
 Retain V36 production parts. The study omits motor and bridge recesses. Do not use as a replacement shell.

@@ -1,5 +1,9 @@
 # 03 · Hood and front fenders
 
+## V39 exterior study
+
+Use a 36.46 mm front overhang from the axle to the tip. Match six wheelbase-scaled landmarks. Blend back into the unchanged shoulder at X −61. Preserve the V38 cockpit and fins.
+
 ## V37 exterior study
 
 V35 shoulder stations, headlamp bevel and fender panels. Lower the hood crown by 4.3 mm to 32.65 above road.

@@ -1,5 +1,11 @@
 # Change record
 
+## V39 · front profile review
+
+Specs 01, 03 and 04. Shortened the front overhang by 8.88 mm while retaining the 139 mm wheelbase. Blended the intake crown into the wings with about 1 mm of rise at the axle. Kept the cockpit and fins from V38. The mean difference at six side photo targets fell from 4.60 to 0.24 mm. These are fitted image points, not manufacturing tolerances.
+
+[Side view](evidence/Batmobile-V39-side.jpg) · [Landmarks](evidence/v39-profile.txt) · [Mesh and interference](evidence/v39-checks.txt). One connected region with no open or nonmanifold edges. The drive supports intrude into the intake. Review renders exclude the chassis. Do not print for assembly. Preserve production hardware pending approval and later packaging work.
+
 ## V38 · cockpit profile review
 
 Updated spec 05. Moved the windshield aft, reshaped the glazing, lifted the rear roof and reshaped the intake. [Side render](evidence/Batmobile-V38-side.jpg) · [Photo measurements](evidence/v38-profile.txt). Mean absolute height difference at eight traced cockpit points dropped from 1.63 to 0.21 mm. These are approximate photo comparisons. The existing nose and fins remain outside this adjustment. No change to production hardware. Mechanical clearances and printing deferred until profile approval.

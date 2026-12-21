@@ -1,0 +1,4 @@
+Open or nonmanifold edges 0
+Regions 1
+Stock plate vertices inside intake envelope 16
+Example X Y Z [-78.82  -4.4    9.5 ]
