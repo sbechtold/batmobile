@@ -1,5 +1,9 @@
 # Change record
 
+## V56 · arched fin ribs
+
+Changed only the rib shape key geometry. Checked the reopened base against V55, the fin triangles for intersections, and the rear tire cover in plan. See [checks](evidence/v56-arches.txt). No production changes. Physical print quality and tip strength remain unverified.
+
 ## V55 · fin reconstruction
 
 Replaced the two V54 fin ends with swept lofts and integral triangular ribs. Recorded the [mesh and coverage checks](evidence/v55-fins.txt) on the review geometry. The sweep was reconstructed. Wall thickness and physical fit remain unverified. No production changes.

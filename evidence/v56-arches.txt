@@ -1,0 +1,6 @@
+CHECK changed rib vertices 37926
+CHECK V56 tire outer 47.0 stations missing 0.25 mm cover 0
+CHECK V56 tire.001 outer 47.0 stations missing 0.25 mm cover 0
+CHECK nonadjacent fin triangle intersections 0
+CHECK identical bare mesh vertices 111539
+CHECK minimum x + 1.5z of edited vertices 138.42401

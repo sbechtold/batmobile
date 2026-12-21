@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V56 arched ribs
+
+Keep the V55 continuous fin geometry and its angle fixed. Each rib rises to a rounded high point inboard of the outside edge and narrows toward a single outward point. Retain four ribs per side. See [study](../cad/study56/README.md).
+
 ## V55 continuous fin and triangular ribs
 
 Build each wing as a single continuous curved block rising from the V54 root. Wrap four thickened triangular ribs across both faces and around the trailing edge. Preserve the outward plan sweep as a design reference. Keep the underlying fin separately viewable through the Blender shape key. See [study](../cad/study55/README.md).
