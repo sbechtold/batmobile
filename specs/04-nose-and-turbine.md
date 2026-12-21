@@ -1,6 +1,12 @@
 # 04 · Nose and turbine
 
-## V33 current design
+## V34 current design
+
+Ease the upper barrel into the hood and recess the annular bead slightly. Retain the rotor and center cone.
+
+[Generation and checks](../cad/shape34/README.md)
+
+## V33 history
 
 Use a slanted annular lip, deep throat, 36 radial vanes and a tapered center. Keep three slanted side slots per wing.
 

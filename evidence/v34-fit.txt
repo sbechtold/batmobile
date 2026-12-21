@@ -1,0 +1,53 @@
+shell.stl faces 3446216 open/nonmanifold edges 0 regions 1
+(-117.46308898925781, 117.32881164550781, -48.60955047607422, 48.60971450805664, 3.0, 56.91359329223633)
+Lower turbine backing checked
+axle 0
+wheel 0
+axle 0
+wheel 0
+chassis.stl faces 40536 open/nonmanifold edges 0 regions 1
+chassis drop 0
+motor-strap-1-assembly.stl 0
+against chassis 0
+motor-strap-0-assembly.stl 0
+against chassis 0
+opposite clip 0
+clip against chassis 0
+battery-strap-1-assembly.stl 0
+against chassis 0
+battery-strap-0-assembly.stl 0
+against chassis 0
+motor-pinion-visual.stl 0
+against chassis 0
+motor-hub-visual.stl 0
+against chassis 0
+motor-flange-visual.stl 0
+against chassis 0
+motor-can-visual.stl 0
+against chassis 0
+front-drive-one-piece-cover-v8-flange-relief-assembly.stl 0
+against chassis 0
+front-drive-compound-gear-test-assembly.stl 0
+against chassis 0
+front-axle-bicone-gear-v8-tight-assembly.stl 0
+against chassis 0
+battery envelope 0
+switch envelope 0
+Seat and pilot verified -95 -23
+Seat and pilot verified -95 23
+Seat and pilot verified 91 -23
+Seat and pilot verified 91 23
+rim.stl faces 18392 open/nonmanifold edges 0 regions 1
+tire.stl faces 17780 open/nonmanifold edges 0 regions 1
+front-tire.stl faces 17780 open/nonmanifold edges 0 regions 1
+Batmobile-V34-shell.stl faces 3446216 open/nonmanifold edges 0 regions 1
+Batmobile-V34-chassis.stl faces 40536 open/nonmanifold edges 0 regions 1
+axles/A-front-82mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+axles/A-rear-92mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+axles/B-front-82mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+axles/B-rear-92mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+axles/C-front-82mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+axles/C-rear-92mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+axles/D-front-82mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+axles/D-rear-92mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+Batmobile-V34-shell.stl bed area mm2 4542.1 bed extent mm [221.05552673  88.80799484   0.        ]

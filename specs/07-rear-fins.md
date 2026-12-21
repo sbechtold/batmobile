@@ -1,6 +1,12 @@
 # 07 · Rear fins
 
-## V33 current design
+## V34 current design
+
+Use four arched ribs per fin with individually swept ends and a continuous scalloped supporting web. Blend the roots into the fenders.
+
+[Generation and checks](../cad/shape34/README.md)
+
+## V33 history
 
 Rise from the rear shoulders into canted fins with a scalloped trailing edge. Set crest elevation near 57 mm.
 

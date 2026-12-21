@@ -1,6 +1,12 @@
 # 02 · Shell and cavity
 
-## V33 current design
+## V34 current design
+
+Preserve the equipment cavity and seats. Verify the blind angled side ducts stay outside the tunnel.
+
+[Generation and checks](../cad/shape34/README.md)
+
+## V33 history
 
 Construct a new symmetric shell from section curves. Use an open arched tunnel around the equipment and a flat print datum. Solid flanks and local relief mean thickness varies.
 

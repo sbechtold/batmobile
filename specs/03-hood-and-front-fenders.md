@@ -1,6 +1,12 @@
 # 03 · Hood and front fenders
 
-## V33 current design
+## V34 current design
+
+Replace the variable hood rise with a 0.064 longitudinal slope, retaining a transverse crown and clearance for the motor bridge.
+
+[Generation and checks](../cad/shape34/README.md)
+
+## V33 history
 
 Follow the overhead shoulder curve and low side sweep. Provide motor bridge clearance with a raised rounded crown. Pair the recessed doors and louvers.
 

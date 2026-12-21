@@ -1,5 +1,13 @@
 # Change record
 
+## V34 · hood, inlet angle and swept fins
+
+Specs 01–07. The crown uses a single slope with a rounded cross section. Moved the windshield transition forward 3 mm. Maximum deviation from the sampled hood chord fell from 0.708 to 0.118 mm. The hood remains higher than the side photograph at the motor bridge. The ducts lean forward about 30 degrees based on the supplied plan view. Four curved ribs flare toward each fin tip. The assembled wheels and chassis are unchanged. Allow support under the ribs.
+
+Mesh connectivity, open edge, pilot and nominal 0.25 mm sampled drop tests passed. Physical fit, local thickness and support removal remain unverified.
+
+[Views](evidence/Batmobile-V34-preview.jpg) · [Angles](evidence/Batmobile-V34-angles.jpg) · [Hood](evidence/v34-profiles.txt) · [Samples](evidence/v34-outlines.txt) · [Clearances](evidence/v34-fit.txt) · [Hashes](evidence/v34.sha256)
+
 ## V33 · independent shell reconstruction
 
 Specs 01–11. New shell generated from station curves, with a separate relief pass and no previous shell input. Used the supplied profile and overhead photographs for the measured outlines and the walkaround for visual reference. Same V30 plate, 139 mm wheelbase and staggered tires. The model measures 234.41 × 97.22 × 53.95 mm. The equipment bridge keeps the hood around 4–5 mm above the scaled side photo in places. The front shoulders are wider to accommodate the running gear. The side duct and fin tips are stylized.

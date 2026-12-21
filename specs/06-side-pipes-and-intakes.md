@@ -1,6 +1,12 @@
 # 06 · Side pipes and intakes
 
-## V33 current design
+## V34 current design
+
+Angle both mouths toward the nose by 0.53 radians from transverse. Use a common tilted axis for each rolled rim and blind recess. Preserve the pump and louvers.
+
+[Generation and checks](../cad/shape34/README.md)
+
+## V33 history
 
 Build a blind duct per side with a rolled rim, stepped pipes, couplings and six louvers.
 

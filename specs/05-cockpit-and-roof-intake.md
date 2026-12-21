@@ -1,6 +1,12 @@
 # 05 · Cockpit and roof intake
 
-## V33 current design
+## V34 current design
+
+Bring the windshield base forward 3 mm to clear the high end of the bridge pocket. Retain the divided glass and roof intake.
+
+[Generation and checks](../cad/shape34/README.md)
+
+## V33 history
 
 Define two recessed panes wrapping around a narrow divider. Round the upper intake into the descending tail.
 

@@ -1,6 +1,12 @@
 # 01 · Assembly and datums
 
-## V33 current design
+## V34 current design
+
+Use the V34 shell with unchanged V30 chassis, running gear and attachment datums.
+
+[Generation and checks](../cad/shape34/README.md)
+
+## V33 history
 
 Build the independent V33 body. Retain V30 running gear, 139 mm wheelbase and 3 mm road clearance.
 
