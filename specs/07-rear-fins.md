@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V63 fender to fin transition
+
+From the front quarter, the body above the vents should sweep across the wheel into the fin. Keep the V62 straight crest, XZ symmetry and wheel opening. Use a continuous section with no secondary rise outboard of the fin above the wheel. See [study and sampling method](../cad/study63/README.md).
+
 ## V62 continuous roots and XZ symmetry
 
 Shape the positive Y quarter. Soften the transition down into the rear fender and broaden the trailing return while protecting the V61 straight upper edges and tire openings. Mirror across Y = 0 with X along the car. Require equal reflected world vertex positions across the entire evaluated exterior. Keep ribs deferred. See [study](../cad/study62/README.md).

@@ -1,5 +1,7 @@
 # 1989 Batmobile · motorized print project
 
+[V63 rear shoulder study](cad/study63/README.md) · Exterior review only.
+
 [V62 mirrored fin study](cad/study62/README.md) · Exterior review only.
 
 [V61 overhead alignment](cad/study61/README.md) · Exterior review only.

@@ -1,5 +1,9 @@
 # Change record
 
+## V63 · rear shoulder
+
+Lofted the fender into the blade and filtered the trailing join in physical space. Compared seven cross sections to V62 and checked symmetry, local overlap, crest alignment and sampled tire cover. See [results](evidence/v63-profile.txt). Exterior study only. Physical fit and printability remain unverified.
+
 ## V62 · mirrored exterior
 
 Smoothed the master fin root and widened the lower transition. Mirrored the exterior and paired detail meshes in the original orientation. See [symmetry, coverage and fin checks](evidence/v62-profile.txt). Cosmetic study only. Physical fit, wall thickness and printing remain unverified.

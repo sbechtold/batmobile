@@ -1,0 +1,22 @@
+CHECK maximum diagonal displacement mm 4.817
+CHECK V63 tire outer 47.0 stations missing 0.25 mm cover 0
+CHECK V63 tire.001 outer 47.0 stations missing 0.25 mm cover 0
+CHECK nonadjacent fin triangle intersections 0
+CHECK symmetry 34 objects 453604 453604 on plane 2445
+CHECK reflected world max delta 0.0
+CHECK -1 edge and midpoint deviation mm 0.0883 0.0224
+CHECK 1 edge and midpoint deviation mm 0.0734 0.0224
+CHECK Batmobile-V62-study.blend X 56 outward rise after local low mm 0.0
+CHECK Batmobile-V62-study.blend X 60 outward rise after local low mm 0.119
+CHECK Batmobile-V62-study.blend X 64 outward rise after local low mm 0.354
+CHECK Batmobile-V62-study.blend X 68 outward rise after local low mm 0.598
+CHECK Batmobile-V62-study.blend X 72 outward rise after local low mm 0.797
+CHECK Batmobile-V62-study.blend X 76 outward rise after local low mm 0.953
+CHECK Batmobile-V62-study.blend X 80 outward rise after local low mm 0.672
+CHECK Batmobile-V63-study.blend X 56 outward rise after local low mm 0.0
+CHECK Batmobile-V63-study.blend X 60 outward rise after local low mm 0.0
+CHECK Batmobile-V63-study.blend X 64 outward rise after local low mm 0.0
+CHECK Batmobile-V63-study.blend X 68 outward rise after local low mm 0.0
+CHECK Batmobile-V63-study.blend X 72 outward rise after local low mm 0.0
+CHECK Batmobile-V63-study.blend X 76 outward rise after local low mm 0.0
+CHECK Batmobile-V63-study.blend X 80 outward rise after local low mm 0.0
