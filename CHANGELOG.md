@@ -1,5 +1,9 @@
 # Change record
 
+## V73 · Outer rear fender
+
+Reprofiled both rear outer cheeks and reduced the upper gap. Verified protected triangles, reflection, outer tire cover and local self-intersections. The sampled minimum upper clearance at absolute Y34–47 is 1.27 mm. The lower insertion margin in this band is only 0.125 mm. The inner backing intersects both rear tires in V72 and V73. Exterior only, blocked for printing until the inner wall and fit are addressed. See [measurements](evidence/v73-profile.txt).
+
 ## V72 · Rear wheel opening
 
 Refined the rear arch locally and adjusted recessed wall shading. Sampled radial range at Y42 dropped from 0.183 to 0.0143 mm. Verified protected triangles, mirror symmetry, local overlaps and sampled tire coverage. See [measurements](evidence/v72-profile.txt). Exterior review only. Physical printing and fit remain untested.

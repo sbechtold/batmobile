@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V73 · Outer fender
+
+Follow the forward three-quarter reference. Bring the opening closer to the tread and remove the narrow raised lip and indentation around the outer face. Preserve V71 fins, XZ symmetry and the fixed wheel positions. No ribs yet. Before printing, clear the inner tire faces and verify vertical installation. See [study](../cad/study73/README.md).
+
 ## V72 · Rear wheel opening
 
 Round the upper rear wheel cutout independently of the fender shoulder. Preserve the V71 fin surfaces, roots, trailing edge and flare. Keep the existing rear wheels and axle locations. Defer ribs. See [study](../cad/study72/README.md).

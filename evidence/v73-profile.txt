@@ -1,0 +1,63 @@
+CHECK V73 tire outer 47.0 stations missing 0.25 mm cover 0
+CHECK V73 tire.001 outer 47.0 stations missing 0.25 mm cover 0
+CHECK nonadjacent fin triangle intersections 0
+CHECK symmetry 34 objects 459984 459984 on plane 2445
+CHECK reflected world max delta 0.0
+CHECK max crown center error mm 0.053
+CHECK width at 0.45 mm depth X45:85 step 5 [3.002 3.006 3.021 2.658 2.432 2.251 2.135 2.106 2.08 ]
+CHECK max crown center error mm 0.053
+CHECK width at 0.45 mm depth X45:85 step 5 [3.002 3.006 3.021 2.658 2.432 2.251 2.135 2.106 2.08 ]
+CHECK fin and shoulder protection verified 114768
+CHECK protected triangles 228277 symmetric difference 0
+CHECK Batmobile-V72-study.blend max side offset from best straight line Z29-48.75 mm 0.4516
+CHECK rear X by Z 29:48 step 1 [102.743, 102.986, 103.243, 103.519, 103.804, 104.095, 104.405, 104.721, 105.058, 105.404, 105.754, 106.132, 106.508, 106.901, 107.317, 107.737, 108.168, 108.615, 109.076, 109.59]
+CHECK center heights X40-94 step 2 [50.7359, 50.3398, 49.8651, 49.3232, 48.7238, 48.0754, 47.3851, 46.659, 45.9023, 45.1195, 44.3143, 43.4832, 42.5035, 41.5016, 40.5677, 39.6339, 38.7003, 37.7668, 36.8333, 35.8998, 34.9663, 34.0328, 33.0993, 32.0802, 31.0091, 29.231, 27.3746, 26.3156]
+CHECK Y 17 RMS second difference mm over 0.5 mm samples 0.01682
+CHECK Y 19 RMS second difference mm over 0.5 mm samples 0.00469
+CHECK Y 21 RMS second difference mm over 0.5 mm samples 0.00237
+CHECK maximum Y reversal X70-94 mm 0.0
+CHECK V48 intake through rear arch positive side nonadjacent triangle overlaps 0
+CHECK Circle.004_Circle.012 positive side nonadjacent triangle overlaps 0
+CHECK Circle_Circle.002 positive side nonadjacent triangle overlaps 0
+CHECK S 26 36 longitudinal RMS second difference mm 0.004012
+CHECK S 36 49 longitudinal RMS second difference mm 0.001786
+CHECK rise slope and maximum height residual mm 0.3100144397077974 0.008041846616080761
+CHECK bend heights 78-106 step 2 [51.571, 52.19, 52.776, 53.318, 53.799, 54.214, 54.562, 54.842, 55.058, 55.211, 55.304, 55.343, 55.329, 55.256, 55.147]
+CHECK arch Y 36 radius min/max and max second difference at 0.0021 rad 18.675739288330078 18.68999671936035 0.0011272430419921875
+CHECK arch Y 42 radius min/max and max second difference at 0.0021 rad 18.675737380981445 18.68999671936035 0.001125335693359375
+CHECK arch Y 46.3 radius min/max and max second difference at 0.0021 rad 18.6085262298584 18.74744415283203 0.0027408599853515625
+CHECK side -1 upper and drop-on minimum sampled gaps mm 2.656473159790039 0.12541866302490234
+CHECK side 1 upper and drop-on minimum sampled gaps mm 2.656473159790039 0.12541866302490234
+CHECK outside Y at angle 0 and R19,20,21,22 [47.529, 47.46, 45.76, 43.603]
+CHECK outside Y at angle 0.35 and R19,20,21,22 [47.503, 45.807, 45.487, 44.593]
+CHECK outside Y at angle 0.65 and R19,20,21,22 [47.192, 45.626, 45.732, 45.711]
+CHECK tire tire/body intersecting polygon pairs 1294
+CHECK involved tire faces span absolute Y 31.0 32.10000228881836
+CHECK tire.001 tire/body intersecting polygon pairs 1294
+CHECK involved tire faces span absolute Y 31.0 32.10000228881836
+CHECK Batmobile-V73-study.blend max side offset from best straight line Z29-48.75 mm 0.4516
+CHECK rear X by Z 29:48 step 1 [102.743, 102.986, 103.243, 103.519, 103.804, 104.095, 104.405, 104.721, 105.058, 105.404, 105.754, 106.132, 106.508, 106.901, 107.317, 107.737, 108.168, 108.615, 109.076, 109.59]
+CHECK center heights X40-94 step 2 [50.7359, 50.3398, 49.8651, 49.3232, 48.7238, 48.0754, 47.3851, 46.659, 45.9023, 45.1195, 44.3143, 43.4832, 42.5035, 41.5016, 40.5677, 39.6339, 38.7003, 37.7668, 36.8333, 35.8998, 34.9663, 34.0328, 33.0993, 32.0802, 31.0091, 29.231, 27.3746, 26.3156]
+CHECK Y 17 RMS second difference mm over 0.5 mm samples 0.01682
+CHECK Y 19 RMS second difference mm over 0.5 mm samples 0.00469
+CHECK Y 21 RMS second difference mm over 0.5 mm samples 0.00237
+CHECK maximum Y reversal X70-94 mm 0.0
+CHECK V48 intake through rear arch positive side nonadjacent triangle overlaps 0
+CHECK Circle.004_Circle.012 positive side nonadjacent triangle overlaps 0
+CHECK Circle_Circle.002 positive side nonadjacent triangle overlaps 0
+CHECK S 26 36 longitudinal RMS second difference mm 0.004012
+CHECK S 36 49 longitudinal RMS second difference mm 0.001786
+CHECK rise slope and maximum height residual mm 0.3100144397077974 0.008041846616080761
+CHECK bend heights 78-106 step 2 [51.571, 52.19, 52.776, 53.318, 53.799, 54.214, 54.562, 54.842, 55.058, 55.211, 55.304, 55.343, 55.329, 55.256, 55.147]
+CHECK arch Y 36 radius min/max and max second difference at 0.0021 rad 18.674331665039062 18.688640594482422 0.0022983551025390625
+CHECK arch Y 42 radius min/max and max second difference at 0.0021 rad 16.756439208984375 16.783061981201172 0.0068492889404296875
+CHECK arch Y 46.3 radius min/max and max second difference at 0.0021 rad 16.462778091430664 16.576990127563477 0.00208282470703125
+CHECK side -1 upper and drop-on minimum sampled gaps mm 1.2725906372070312 0.12541866302490234
+CHECK side 1 upper and drop-on minimum sampled gaps mm 1.2725887298583984 0.12541866302490234
+CHECK outside Y at angle 0 and R19,20,21,22 [47.499, 46.821, 45.673, 43.66]
+CHECK outside Y at angle 0.35 and R19,20,21,22 [47.532, 46.967, 46.091, 44.769]
+CHECK outside Y at angle 0.65 and R19,20,21,22 [47.588, 47.325, 46.757, 46.036]
+CHECK tire tire/body intersecting polygon pairs 1294
+CHECK involved tire faces span absolute Y 31.0 32.10000228881836
+CHECK tire.001 tire/body intersecting polygon pairs 1294
+CHECK involved tire faces span absolute Y 31.0 32.10000228881836

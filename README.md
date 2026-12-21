@@ -1,5 +1,7 @@
 # 1989 Batmobile · motorized print project
 
+[V73 outer rear fender](cad/study73/README.md) · Exterior review only. Inner tire clearance unresolved.
+
 [V72 rear wheel arch](cad/study72/README.md) · Exterior review only.
 
 [V71 trailing edge arc](cad/study71/README.md) · Exterior review only.
