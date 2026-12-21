@@ -1,5 +1,9 @@
 # Change record
 
+## V58 · bare fin profile
+
+Raised and advanced the crest, shortened the upper overhang and curved both bare fins outward. Compared with the source photos. Checked protected coordinates, projected tire cover and rear surface intersections. See [checks](evidence/v58-profile.txt). No production changes. Physical fit and printability remain unverified.
+
 ## V57 · bare fin fit
 
 Removed rib shape keys from the review copy, pulled the lower trailing edge into the shoulder and smoothed the joint. Checked the protected geometry against the V56 bare basis, rear intersections and projected tire coverage. See [checks](evidence/v57-fit.txt). No production changes. Physical fit and wall thickness remain unverified.

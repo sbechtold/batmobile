@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V58 bare fin profile
+
+Place the crest ahead of the tip and roll down into the short sloping end shown in the side photograph. Curve the upper section outward in the rear view. Keep the V57 lower join through 27 mm and the rear wheel opening fixed. Leave ribs off during profile review. See [study](../cad/study58/README.md).
+
 ## V57 fin fit before ribs
 
 Review each fin as an uninterrupted surface. Blend the lower trailing edge into the body above the lights. Keep the upper sweep, rear wheel opening and tire cover. Hold rib work until the fin fit is accepted. See [study](../cad/study57/README.md).
