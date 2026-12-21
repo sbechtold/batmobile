@@ -1,5 +1,9 @@
 # 04 · Nose and turbine
 
+## V47 review
+
+Preserve the accepted nose shape. Check blade separation and intake lip definition during the finishing pass.
+
 ## V44 exterior study
 
 Retain the donor fan, projecting spinner and lower inlet contour with the same longitudinal adjustment as the front wings.

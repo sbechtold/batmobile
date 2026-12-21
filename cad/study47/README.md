@@ -19,3 +19,7 @@ python cad/study47/verify_front.py build/m47/Batmobile-V47-nose.stl
 ```
 
 Use millimeters and 100% scale. This is a section through the front of the cockpit, excluding project wheels. A 0.18 mm sampling grid with a two-cell closing joins the study surfaces. Vertical filling behind the turbine and the flat rear slice make a solid visual sample. Check the resulting STL for zero boundary and non-manifold edges and inspect the reimported render. Small details can soften. The underside and wheel pockets are filled for review. No mounting or fit checks apply. Keep derived files private.
+
+## Rear review
+
+Run `sh cad/study47/rear.sh` after the V47 build to render the existing study from behind, at three quarters and in profile. No geometry changes.

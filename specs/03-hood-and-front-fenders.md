@@ -2,6 +2,8 @@
 
 ## V47 exterior study
 
+Front shape accepted for this pass. Preserve the V47 silhouette and cowl while removing choppy surface texture. Keep panel edges, slots and latches distinct. Inspect the exported mesh in a slicer before final approval.
+
 Both gun covers follow the surrounding fender curvature. Recess the perimeter, six transverse vents and forward latch on each side. Keep the V46 central cowl and the rear unchanged. See [geometry and review checks](../cad/study47/README.md).
 
 ## V46 exterior study

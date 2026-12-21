@@ -1,5 +1,9 @@
 # Change record
 
+## V47 · rear review baseline
+
+Front shape accepted for this pass. Specs 03 and 04 track remaining surface and detail work. Added private rear render workflow. No geometry or production changes.
+
 ## V47 · front inspection STL
 
 [Generator and reimport](cad/study47/README.md). Private solid sample only, 113.04 × 85.15 × 38.50 mm. Reopened in Blender and checked 2,502,372 triangles with zero boundary or non-manifold edges in VTK. Grid texture and filled wheel recesses remain. No physical or mechanical check. Production geometry unchanged.
