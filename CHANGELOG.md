@@ -1,5 +1,9 @@
 # Change record
 
+## V92 · Assembly check
+
+Aligned V91 with the snap plate, grooved shafts, one-piece cover, wide10 gears and H2D wheels. Reopened the 57-mesh study and verified every shell triangle. The rear bridge, positive Y clip and can breach the hood. The other clip leaves effectively zero wall. The generic underside also blocks installation. No production parts changed. [Results](evidence/v92-fit.txt) · [Rebuild](cad/fit92/README.md)
+
 ## H2D dual-material wheels
 
 Added front, rear and four-wheel models, each with two material parts. The PETG Hex B mesh and V30/V29 tread surfaces are retained. The TPU follows the keys and lips without the snap preload. Reopened the three models in lib3mf and checked both aligned STL groups per layout. The full packager now includes this optional workflow. Bambu Studio slicing, material settings and physical retention remain untested. [Build](cad/h2d/README.md) · [Checks](evidence/h2d.txt)

@@ -1,5 +1,7 @@
 # 1989 Batmobile · motorized print project
 
+[V92 assembly interference study](cad/fit92/README.md) · V91 and current drivetrain collide. Review only.
+
 [V91 fender and cockpit cleanup](cad/study91/README.md) · Body-only appearance proof.
 
 [V90 mirrored exterior and vent cuts](cad/study90/README.md) · Body-only appearance proof.

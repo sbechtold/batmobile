@@ -1,0 +1,61 @@
+motor-can peak projection, X, Y, part Z, hood Z, protruding area mm2 [  0.356 -19.65    4.55   33.899  33.543 114.26 ]
+strap-motor1 peak projection, X, Y, part Z, hood Z, protruding area mm2 [  3.104 -18.95    4.35   36.734  33.63  146.51 ]
+strap-motor0 peak projection, X, Y, part Z, hood Z, protruding area mm2 [  1.111 -37.25   12.25   33.5    32.389  35.74 ]
+strap-clip peak projection, X, Y, part Z, hood Z, protruding area mm2 [-1.4000e-02 -3.5850e+01 -6.2500e+00  3.3500e+01  3.3514e+01  0.0000e+00]
+M2-bat38--1 minimum vertical drop gap mm -1.0
+M2-bat38-1 minimum vertical drop gap mm -1.0
+M2-bat6--1 minimum vertical drop gap mm -1.0
+M2-bat6-1 minimum vertical drop gap mm -1.0
+M2-capfront-1-4.1 minimum vertical drop gap mm 1.4
+M2-capfront-14.1 minimum vertical drop gap mm 1.4
+M2-capfront1-4.1 minimum vertical drop gap mm 1.4
+M2-capfront14.1 minimum vertical drop gap mm 1.4
+M2-caprear-1-4.1 minimum vertical drop gap mm -1.4
+M2-caprear-14.1 minimum vertical drop gap mm -1.4
+M2-caprear1-4.1 minimum vertical drop gap mm -1.4
+M2-caprear14.1 minimum vertical drop gap mm -1.4
+M2-cover-52.15 minimum vertical drop gap mm 1.8
+M2-cover-62.85 minimum vertical drop gap mm 1.8
+M2-hubfront-1 minimum vertical drop gap mm 13.8
+M2-hubfront1 minimum vertical drop gap mm 13.8
+M2-hubrear-1 minimum vertical drop gap mm 13.8
+M2-hubrear1 minimum vertical drop gap mm 13.8
+M2-locator minimum vertical drop gap mm 13.8
+M2-motor-15--1 minimum vertical drop gap mm -5.2
+M2-motor-15-1 minimum vertical drop gap mm -22.4
+M2-motor-39--1 minimum vertical drop gap mm -5.2
+M2-motor-39-1 minimum vertical drop gap mm -22.4
+Rim-PETGfront-1 minimum vertical drop gap mm 3.4
+Rim-PETGfront1 minimum vertical drop gap mm 3.4
+Rim-PETGrear-1 minimum vertical drop gap mm 5.8
+Rim-PETGrear1 minimum vertical drop gap mm 5.8
+Tire-TPUfront-1 minimum vertical drop gap mm 0.2
+Tire-TPUfront1 minimum vertical drop gap mm 0.2
+Tire-TPUrear-1 minimum vertical drop gap mm 0.4
+Tire-TPUrear1 minimum vertical drop gap mm 0.4
+battery minimum vertical drop gap mm -2.4
+cap-front-1 minimum vertical drop gap mm 3.4
+cap-front1 minimum vertical drop gap mm 3.4
+cap-rear-1 minimum vertical drop gap mm 0.4
+cap-rear1 minimum vertical drop gap mm 0.4
+cover minimum vertical drop gap mm 3.0
+gear10 minimum vertical drop gap mm 2.4
+gear18 minimum vertical drop gap mm 12.4
+motor-can minimum vertical drop gap mm -11.8
+motor-flange minimum vertical drop gap mm -7.0
+motor-hub minimum vertical drop gap mm -3.2
+motor-pinion minimum vertical drop gap mm -7.0
+plate minimum vertical drop gap mm -17.4
+shaft-front minimum vertical drop gap mm 0.6
+shaft-rear minimum vertical drop gap mm 0.6
+strap-battery0 minimum vertical drop gap mm -6.2
+strap-battery1 minimum vertical drop gap mm -6.2
+strap-clip minimum vertical drop gap mm -11.4
+strap-motor0 minimum vertical drop gap mm -20.4
+strap-motor1 minimum vertical drop gap mm -20.4
+switch-envelope minimum vertical drop gap mm -10.0
+Reopened study, 57 meshes. All V91 local triangle coordinates unchanged.
+2fb04159c03acbb9e1b52229bc13a56329418c88017d8a20287fc1a8c17eed44  build/m91/Batmobile-V91-exterior-proof.stl
+bf87d03e9f585bbd6cef63e965347c5b09cdc2caff03cd603824cef4f47c13f0  build/m92/Batmobile-V92-fit-study.blend
+d25165c62a748f76d16c9f77bd5db5645fed6612bae535e6bab364e1bc18b50d  build/m92/Batmobile-V92-clearance.png
+69a46eeee280f51e413ff2386630ef6651fbc1ee3d6c6b1647dc66038ac0902e  build/m92/Batmobile-V92-fit-views.jpg

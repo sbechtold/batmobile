@@ -1,5 +1,9 @@
 # 02 · Shell and cavity
 
+## V92 · Hold V91 exterior for assembly review
+
+Keep the V91 surface and all mechanical interfaces fixed during diagnosis. Position at Z3 over the snap chassis. Require positive wall and fit allowance over both front clips, the motor and the upper bridge before integration. A cavity cut alone would expose hardware. Preserve the existing four insert locations when designing the future pocket. [Fit study](../cad/fit92/README.md)
+
 ## V91 exterior proof · Surface continuity
 
 Fair the surfaces surrounding the front insets, rear arch and side glass. Retain the three diagonal recesses per side and both cockpit seal lines. Hold the overall V90 bounds, rear wheel throat and XZ symmetry. Leave the V90 fan, vents, upper fins and underside in place. [Procedure](../cad/study91/README.md)
