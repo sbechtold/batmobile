@@ -2,7 +2,7 @@
 
 [V37 exterior study](cad/study37/README.md) · [Side render](evidence/Batmobile-V37-side.jpg) · Awaiting profile review.
 
-Use **V36 shell and V30 chassis**, two 26 mm front tires, two 30.25 mm rear tires and four common 19.5 mm rims. [Print guide](cad/wing36/PRINT.md) · [Rebuild](cad/wing36/README.md).
+Use **V36 shell and V30 chassis with direct M2 strap pilots**, two 26 mm front tires, two 30.25 mm rear tires and four common 19.5 mm rims. [Print guide](cad/wing36/PRINT.md) · [Rebuild](cad/wing36/README.md).
 
 [25 active specs and one retired](specs/README.md) · [Change history](CHANGELOG.md) · [Fit instructions](cad/matched23/README.txt) · [Update rules](AGENTS.md)
 
@@ -26,6 +26,8 @@ sh cad/wing36/rebuild.sh
 On Windows use `py -3.12` and activate with `.venv\Scripts\Activate.ps1`. The current build also uses g++ with OpenMP, Inkscape and ImageMagick for the preview and sha256sum. Use a fresh build directory. The older tools/rebuild.py jobs rebuild parent parts. The complete package is build/m36/Batmobile-V36-complete.zip.
 
 ## What to print
+
+Use the updated [chassis STL](print/direct-m2/Batmobile-Chassis-M2.stl) or [STEP](print/direct-m2/Batmobile-Chassis-M2.step) in place of the old insert plate. Only the four shell mounts use inserts. Rebuild the plate alone with `python cad/direct-m2/build.py` after generating the V30 STEP. The V36 packaging script uses the checked-in direct M2 models.
 
 Use the [V36 print list](cad/wing36/PRINT.md). V30 through V35 owners need only the shell. V29 owners need the new body, chassis and two front tires. Keep the 82 and 92 mm shafts and drive parts.
 

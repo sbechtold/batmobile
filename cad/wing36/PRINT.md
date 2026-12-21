@@ -1,6 +1,6 @@
 # V36 • Staggered tires and a flush chassis
 
-Use the V36 shell with the included chassis, identical to V30. Both seat on the Z3 underside plane, 3 mm above the road. The plate is 3.5 mm thick and nests inside a shell ledge with 0.28 mm nominal clearance per side. The mounting direction is unchanged. Dimensions in mm.
+Use the V36 shell with the included chassis, based on V30 with direct M2 strap pilots. Both seat on the Z3 underside plane, 3 mm above the road. The plate is 3.5 mm thick and nests inside a shell ledge with 0.28 mm nominal clearance per side. The mounting direction is unchanged. Dimensions in mm.
 
 ## Print list
 
@@ -19,7 +19,7 @@ Use 100% scale. From V30 through V35 replace only the shell. From V29 replace sh
 ## Assembly
 
 1. Use the 22 mm sample B against the 16 mm socket, drive socket and actual rims. A is thinner, C and D are thicker. D has intentional interference. Never force a fit. Confirm both shafts rotate freely in the chassis.
-2. Fit the four shell inserts from the underside. The model assumes 3 mm long M2 inserts with nominal 3.26 mm pilots. Verify your insert data. Use the existing strap insert sizes in the chassis. The switch and compound cover use direct-thread pilots.
+2. Fit the four shell inserts from the underside. The model assumes 3 mm long M2 inserts with nominal 3.26 mm pilots. Verify your insert data. Drive eight M2×6 screws through the 3 mm motor and battery feet into 1.65 mm diameter, 4.6 mm deep pilots. Start by hand and stop when snug. Only the shell takes inserts. The switch and compound cover use direct-thread pilots.
 3. Drop in the unchanged compound gear and install the flat cover. Fit the short steep face of the bi-cone toward the compound bevel. Feed the 82 mm front shaft through the bearings and gear. Center both axles. Fit rims with 1 mm axle recess at each outer face. Target inside-face gaps between opposite rims are 52 front and 62 rear. Tracks are 68 and 78. No collars.
 4. Seat the motor with its original pinion. Fit the two opposing clips and bridge. Install the battery bridges and bottom switch. Inspect wire routing, screw lengths and terminal clearance. With power disconnected, check several turns by hand. Check voltage compatibility before running.
 5. Lower the shell straight over the assembled wheels. The plate should sit level with the surrounding shell. Drive four M2×6 screws upward through the counterbores. Check the switch and free roll before power. Never use the screws to pull a binding plate into place.

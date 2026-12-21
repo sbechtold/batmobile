@@ -8,6 +8,11 @@ for p in sorted((D/'axles').glob('*.stl')):files['03-axles/'+p.name]=p
 for p in sorted(B.glob('*.stl')):
  if 'tire' not in p.name and 'chassis' not in p.name:files[('05-drive/' if 'front-drive' in p.name else '06-straps/')+p.name]=p
 for p in sorted(D.rglob('*.step')):files['CAD/'+p.name]=p
+for folder, ext in [('01-new', 'stl'), ('CAD', 'step')]:
+ name = f'Batmobile-V36-chassis.{ext}'
+ files.pop(f'{folder}/{name}')
+ plate = P/'direct-m2'/f'Batmobile-Chassis-M2.{ext}'
+ files[f'{folder}/{plate.name}'] = plate
 files["angles.jpg"]=D/"Batmobile-V36-angles.jpg"
 files["outlines.png"]=D/"Batmobile-V36-outlines.png"
 assert len(files)==36,len(files)

@@ -1,5 +1,9 @@
 # 09 · Chassis perimeter and floor
 
+## Direct M2 chassis update
+
+The [revised plate](../cad/direct-m2/build.py) uses eight blind 1.65 mm diameter pilots, 4.6 mm deep, at the existing motor and battery centers. Use M2×6 through 3 mm feet for 3 mm engagement. Check printed grip by hand. The body screw counterbores and shell inserts remain unchanged.
+
 ## V33 current design
 
 Keep the V30 plate, with a 0.28 mm radial allowance in the V33 pocket. Both lower surfaces share the 3 mm datum.

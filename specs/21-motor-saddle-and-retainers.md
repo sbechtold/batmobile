@@ -1,5 +1,9 @@
 # 21 · Motor saddle and retainers
 
+## Direct M2 chassis update
+
+The [revised plate](../cad/direct-m2/build.py) uses eight blind 1.65 mm diameter pilots, 4.6 mm deep, at the existing motor and battery centers. Use M2×6 through 3 mm feet for 3 mm engagement. Check printed grip by hand. The body screw counterbores and shell inserts remain unchanged.
+
 ## V30 current design
 
 Raise the legacy saddle and clips 3 above V14. Reuse both side clips and bridge. Verify strap screw engagement.
@@ -18,7 +22,7 @@ Use a pair of opposed side retainers at X −39 and one full strap at X −15. M
 
 ## Acceptance checks
 
-Rotate the second side clip 180 degrees in plan. Check that both feet seat, can stays aligned and front clips clear the shell. Confirm insert size and M2 screw depth before tightening.
+Rotate the second side clip 180 degrees in plan. Check that both feet seat, can stays aligned and front clips clear the shell. Confirm direct M2 engagement before tightening.
 
 ## CAD source
 

@@ -1,5 +1,9 @@
 # Change record
 
+## Direct M2 chassis mounts
+
+Converted four motor and four battery insert seats to 1.65 × 4.6 mm blind pilots. The updated V36 package substitutes the revised plate only. Original V30 files remain the generator inputs. Verified eight local additions, zero material removed, four unchanged body counterbores, 14 direct pilots, STEP validity and a connected STL with no boundary or nonmanifold edges. M2×6 assumes 3 mm feet. Printed thread grip remains untested.
+
 ## V37 · exterior review only
 
 Restored V35 nose bevel and outer fenders. Lowered the hood and V36 canopy by 4.3 mm, adjusted the upper intake rim and preserved V36 fins. [Profile samples](evidence/v37-profile.txt) and [render](evidence/Batmobile-V37-side.jpg). The crown and shoulder differ by 0.025 mm above the front axle. The nose extends farther forward and the windshield starts earlier than the wheel-aligned reference. Motor packaging, printability and assembly checks deferred by request. V36 remains the print baseline.
