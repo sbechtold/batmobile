@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V49 exterior study
+
+V36 is the intended fin reference. Use a single swept membrane per side with four tapering ribs and curved scallops. Keep the top close to the roof height. Match the flared upper corners and continuous rising shoulder of the supplied rear photograph.
+
 ## V48 exterior study
 
 Flare the upper fin outward, round the crest and taper the four rib ends. Smooth the shoulder above each rear tire while protecting the wheel opening. Compare rear and three-quarter cameras alongside the V44 angle.

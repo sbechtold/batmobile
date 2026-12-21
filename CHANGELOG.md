@@ -1,5 +1,9 @@
 # Change record
 
+## V49 · V36-inspired rear quarters
+
+[Build and comparison](cad/study49/README.md) · [Checks](evidence/v49-rear.txt). Specs 07 and 08. Replaced the visible rear wings and shoulders using the V36 membrane construction and supplied photo. Reviewed the rear, profile and oblique views. Retained the center deck and separate lower hardware. Exterior study with overlapping surfaces, some local seams, no production release or mechanical fit validation.
+
 ## Extended 10T compound bevel
 
 Increased maximum tip diameter 0.20 mm and extended the face 0.308 mm toward the axle. Relieved the narrow end to avoid bottoming. Unchanged motor spur, cover, chassis, split shafts and 18T bi-cone. [Checks](evidence/pinion.txt) include closed mesh, STEP, chassis, cover and paired tooth sweep. Both print packages use the revised gear. Load capacity, radial bearing play and printed mesh remain untested.

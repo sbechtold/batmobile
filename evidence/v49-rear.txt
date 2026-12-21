@@ -1,0 +1,4 @@
+Quarter triangles per side 433648 unpaired or non-manifold edges 0
+Fin / shoulder bounds mm [38.176662 15.214976  3.64    ] [117.36514  47.89093  51.65822]
+quarter bounds [38.17666245 15.21497631  3.6400001 ] [117.36514282  47.89093018  51.65821838]
+Circle_Circle.002 9930

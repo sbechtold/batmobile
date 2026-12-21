@@ -1,5 +1,9 @@
 # 08 · Rear deck and afterburner
 
+## V49 exterior study
+
+Use a domed quarter that rolls around the lamp housings and flows into the wing. Retain the V48 center deck, louvers, afterburner, lamps and exhaust components. Recheck the rebuilt quarter against the tires before production.
+
 ## V48 exterior study
 
 Round the shoulders above the lights and blend the canopy toward the rear arch. Keep the existing afterburner, lamps, outlets and lower trim in place.
