@@ -1,5 +1,7 @@
 # 1989 Batmobile · motorized print project
 
+[V82 continuous fin folds](cad/study82/README.md) · Exterior review only.
+
 [V81 arched fin study and five-angle body review](cad/study81/README.md) · Exterior review only.
 
 [V80 tapered rear fins](cad/study80/README.md) · Exterior review only.

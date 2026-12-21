@@ -1,5 +1,9 @@
 # Change record
 
+## V82 · Rear fins only
+
+Return to the smooth V73 shell and form a crown and three diminishing folds directly in each fin. V81 supplies the comparison. No mechanical revisions. See the [generator notes](cad/study82/README.md) and [geometry checks](evidence/v82-ribs.txt).
+
 ## V81 · Bare-shell comparison
 
 Reformed the joined V79 webs to recover the arches lost in V80. The upper apex positions and projected spacing change slightly. Retained the lowest anchor and existing mechanical parts. See [checks](evidence/v81-ribs.txt) and [visual findings](cad/study81/README.md).

@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V82 · Continuous folds
+
+Use the pre-rib V73 shell. Keep each root continuous with the original blade. Sweep the top lip along the crown and stagger the three shorter ribs. Each fold must taper into the fender and end at a single trailing peak, progressively farther forward down the fin. Mirror across XZ. Restrict the deformation to X above 63, positive Y above 26 and Z above 27.5 mm before reflection. Compare rear, overhead, outer face and oblique views. See [study](../cad/study82/README.md).
+
 ## V81 · Arched inner surfaces
 
 Use the bare-shell rear and oblique photos together. Shape a crown and three lower spines, with the long crease above and shorter ones below. Arch across the inside and drop into one pointed outer edge per spine. Allow local X, Y and Z changes above 29 mm, aft of X 72 mm and beyond Y 30 mm on the positive half. Retain the XZ mirror. See [study](../cad/study81/README.md).

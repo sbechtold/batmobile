@@ -1,0 +1,7 @@
+CHECK unchanged outside rear mask 88807 of 117919
+CHECK mirrored vertices 124382
+CHECK raw boundary/nonmanifold edge counts 1450 1450
+CHECK local intersections 0
+CHECK upper rear region contacts with tire 0
+CHECK upper rear region contacts with tire.001 0
+CHECK trailing peaks XZ [[103.2, 30.7], [104.79, 37.3], [109.26, 44.5], [113.7, 51.7]]
