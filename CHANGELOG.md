@@ -1,5 +1,9 @@
 # Change record
 
+## V77 · Three arched spines
+
+Changed the rib paths using the bare shell reference. Added a reversible trailing web recess to clear the scallops and a rear side camera. See [checks](evidence/v77-ribs.txt). No mechanical revision or print validation.
+
 ## V76 · Pointed rib ends
 
 Narrowed the lateral flare and pulled the shoulders forward. Verified three visible rear peaks per fin, exact reflection, unchanged V73 shell positions and normals, closed relief and no local self-intersections. See [checks](evidence/v76-ribs.txt). No print test. Fusion, point durability and inner rear tire clearance remain open.

@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V77 · Stepped outer tips
+
+Trace three slim arches below the original top ridge. Shorten each successive spine, place its tip lower, farther forward and inboard, and sweep the lowest toward the lamp. Mirror across XZ. Preserve the V73 basis, crown, wheel arch and lower trim. Allow local trailing web clearance via shape key. See [study](../cad/study77/README.md).
+
 ## V76 · Trailing points
 
 Converge both flanks of each swept rib onto a single rear point beneath the original fin crown. Keep three visible tips per side. Preserve the V73 base and mirror across XZ. See [study](../cad/study76/README.md).

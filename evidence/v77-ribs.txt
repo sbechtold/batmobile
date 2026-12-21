@@ -1,0 +1,13 @@
+CHECK self hits 0 shell contacts 8306
+CHECK V73 identical vertices
+CHECK V73 identical loops
+CHECK apex X and backing shell X 107.91510772705078 110.82597351074219
+CHECK apex X and backing shell X 109.0 None
+CHECK apex X and backing shell X 105.44000244140625 None
+CHECK apex X and backing shell X 102.44000244140625 88.9805679321289
+CHECK rearward maxima XYZ [[109.0, 46.713, 44.65], [105.44, 45.383, 37.163], [102.44, 44.155, 29.371]]
+CHECK lateral span in final 0.5 mm 1.0453720092773438
+CHECK lateral span in final 0.5 mm 1.4584541320800781
+CHECK lateral span in final 0.5 mm 1.9150543212890625
+CHECK X-only relief below crown, max pullback mm 6.9
+CHECK three successively lower, inboard and forward points per side
