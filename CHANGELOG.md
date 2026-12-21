@@ -1,5 +1,9 @@
 # Change record
 
+## V43 reference review
+
+[OBJ comparison tools](cad/reference_obj/README.md). Verified Blender import and rendered wheelbase-aligned views. No geometry changes.
+
 ## V43 · continuous front wings and earlier hood flare
 
 Specs 03–05. Replaced the shoulder correction with a continuous spline, revised the corner roll, widened the curved hood earlier, added recessed cowl slots and rounded the spinner. The three stills guide the sweep visually. The upper silhouette changes by at most 0.75 mm at the front tip. Front overhang is 36.47 mm. Peak adjacent slope changes on three sampled paths drop by 79–83% against V42. This is a local smoothness check, not a photo accuracy score.
