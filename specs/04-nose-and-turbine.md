@@ -1,5 +1,9 @@
 # 04 · Nose and turbine
 
+## V43 exterior study
+
+Keep the V41 plane, flat fan and spinner reach. Fill out the sides of the spinner and round its end to follow the new three-quarter stills. Retain the open space between the lower lip and the lamp pods.
+
 ## V41 exterior study
 
 Cut the inlet with plane X = −97.55 + 0.74 (Z − 10), rolling the outside edge into the cone. Keep 40 radial vanes in a common plane X = −85.46 ahead of the backing at −84.65. The spinner extends to nominal X −97.18. Keep these features clear of the future drivetrain.

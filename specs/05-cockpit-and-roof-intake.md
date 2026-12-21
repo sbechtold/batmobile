@@ -1,5 +1,9 @@
 # 05 · Cockpit and roof intake
 
+## V43 exterior study
+
+The broad hood now reaches full width about 34 mm ahead of the center glass datum. Add twin rows of recessed slots following the windshield arc, leaving the canopy and aft geometry definitions in place.
+
 ## V42 exterior study
 
 Join the wings to the hood ahead of the glass. Both boundaries run parallel from X −31.5, about 16 mm before the center windshield datum. Preserve the existing glass, roof, side hardware and rear body. Compare the high view with V41 and measure the transverse arc.

@@ -1,5 +1,13 @@
 # Change record
 
+## V43 · continuous front wings and earlier hood flare
+
+Specs 03–05. Replaced the shoulder correction with a continuous spline, revised the corner roll, widened the curved hood earlier, added recessed cowl slots and rounded the spinner. The three stills guide the sweep visually. The upper silhouette changes by at most 0.75 mm at the front tip. Front overhang is 36.47 mm. Peak adjacent slope changes on three sampled paths drop by 79–83% against V42. This is a local smoothness check, not a photo accuracy score.
+
+One region, no boundary or nonmanifold edges and all 20,768 probes hit. Nine stock chassis vertices remain inside the intake envelope. Physical clearance, wall thickness and printing remain unverified. Exterior review only.
+
+[Views](evidence/Batmobile-V43-side.jpg) · [Profile](evidence/v43-profile.txt) · [Checks](evidence/v43-checks.txt) · [Build](cad/study43/README.md)
+
 ## V42 · earlier hood and wing junction
 
 Specs 03 and 05. Spread the central arc into parallel shoulders ahead of the glass. Retained the turbine and the aft surfaces. Across the hood 20 mm forward of the model origin, measured heights at Y 0, 8 and 12 are 32.65, 31.98 and 31.12 mm. Upper elevation differs from V41 by less than 0.020 mm at quarter-millimeter stations.

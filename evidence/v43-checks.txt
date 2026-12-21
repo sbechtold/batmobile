@@ -1,0 +1,20 @@
+Open or nonmanifold edges 0
+Regions 1
+Stock plate vertices inside intake envelope 9
+Example X Y Z [-78.82  -4.4    9.5 ]
+Vertical hits in channels above Z18 20768 minimum Z 24.417520409275387
+X / center / Y8 / Y12 / Y16 / Y19 / Y24 / Y27
+-70 32.651 30.659 27.75 24.83 30.736 31.604 31.751
+-60 32.651 31.369 29.673 27.169 29.608 31.959 32.036
+-50 32.651 31.701 30.471 28.666 28.77 31.162 29.77
+-40 32.651 31.808 30.724 29.138 28.819 30.383 30.655
+-35 32.651 31.844 30.806 29.287 28.919 30.136 30.575
+-30 32.651 31.872 30.869 29.404 29.03 29.949 30.582
+-25 32.651 31.887 30.903 29.467 29.124 29.865 30.642
+-20 32.652 31.337 30.8 29.515 29.208 30.052 30.735
+build/m42/shell.stl Y 22 peak adjacent slope change 0.0648 min slope 0.1725
+build/m42/shell.stl Y 26 peak adjacent slope change 0.0612 min slope 0.1794
+build/m42/shell.stl Y 30 peak adjacent slope change 0.0555 min slope 0.1806
+build/m43/shell.stl Y 22 peak adjacent slope change 0.011 min slope 0.2956
+build/m43/shell.stl Y 26 peak adjacent slope change 0.0128 min slope 0.286
+build/m43/shell.stl Y 30 peak adjacent slope change 0.0102 min slope 0.2909

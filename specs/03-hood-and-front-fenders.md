@@ -1,5 +1,9 @@
 # 03 · Hood and front fenders
 
+## V43 exterior study
+
+Use a continuous spline over the lamp and front wheel. Remove the local height correction and roll the outer edge into the wheel arch. Check Y 22, 26 and 30 at quarter-millimeter spacing. Widen the center from the inlet toward parallel shoulders at Y ±19.25 by X −49.5. Retain curvature across the full hood.
+
 ## V42 exterior study
 
 Flare the hood diagonally from the intake end toward parallel shoulders 38.7 mm apart. Maintain transverse curvature into the rectangular section, increasing the arc radius by up to 21 mm over the V41 local radius. Blend across 7.4 mm per shoulder. Retain the wing slope and turbine geometry.
