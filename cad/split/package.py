@@ -10,6 +10,9 @@ def parts():
             files[f'{folder}/{name}.{ext}']=src/f'{name}.{ext}'
     for name in ['PRINT.md','front-assembly.jpg']:
         files['03-split-drive/'+name]=Path('print/split')/name
+    for folder,ext in [('05-drive','stl'),('CAD','step')]:
+        name='compound-gear-10T.'+ext
+        files[folder+'/'+name]=Path('print/pinion')/name
     return files
 
 def pack(out,files):

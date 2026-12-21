@@ -1,0 +1,35 @@
+bounds (-6.523604393005371, 6.731657028198242, -6.693820476531982, 6.693820476531982, -2.3647751695065255e-16, 19.469999313354492) bad edges 0 regions 1
+Spur and journal unchanged
+plate 3.65 minimum distance 1.4784085479826643 overlap 0.0
+cover 3.65 minimum distance 1.6700000000000017 overlap 0.0
+plate 4.65 minimum distance 0.8714560533869591 overlap 0.0
+cover 4.65 minimum distance 0.9200000000000017 overlap 0.0
+Cover Vector: (-57.83295921106741, -5.576208403837651, 16.50000000000001)
+front-axle-76-x1 -13.2 cap, pilots, rotation and drop pass
+front-axle-76-x1 13.2 cap, pilots, rotation and drop pass
+rear-axle-86-x1 -15 cap, pilots, rotation and drop pass
+rear-axle-86-x1 15 cap, pilots, rotation and drop pass
+old (3.807640552520752, 23.119998931884766, -6.693820476531982, 6.693820476531982, -6.731656551361084, 6.523604869842529)
+old axial offset 0 mm, interference samples 57 /72
+old axial offset -0.1 mm, interference samples 72 /72
+old axial offset 0.1 mm, interference samples 0 /72
+old axial offset -0.15 mm, interference samples 72 /72
+old axial offset -0.2 mm, interference samples 72 /72
+old axial offset 0.2 mm, interference samples 0 /72
+old blocking at 5 degrees output offset 0 72 /72
+old blocking at 5 degrees output offset 0.2 72 /72
+new (3.6500000953674316, 23.119998931884766, -6.693820476531982, 6.693820476531982, -6.731657028198242, 6.523604393005371)
+new axial offset 0 mm, interference samples 0 /72
+new axial offset -0.1 mm, interference samples 0 /72
+new axial offset 0.1 mm, interference samples 0 /72
+new axial offset -0.15 mm, interference samples 0 /72
+new axial offset -0.2 mm, interference samples 0 /72
+new axial offset 0.2 mm, interference samples 0 /72
+new blocking at 5 degrees output offset 0 72 /72
+new blocking at 5 degrees output offset 0.2 72 /72
+Output offset -5 degrees, axial shift -0.2 mm, blocked 72 /72
+Output offset -5 degrees, axial shift 0 mm, blocked 72 /72
+Output offset -5 degrees, axial shift 0.2 mm, blocked 72 /72
+Output offset 5 degrees, axial shift -0.2 mm, blocked 72 /72
+Output offset 5 degrees, axial shift 0 mm, blocked 72 /72
+Output offset 5 degrees, axial shift 0.2 mm, blocked 72 /72

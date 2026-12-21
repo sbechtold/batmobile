@@ -8,7 +8,7 @@ def side(x,y,z,r,h):
     return pin(x,y,z,r,h,(0,1,0))
 plate=read(OUT/'chassis.step')
 cap=read(OUT/'bearing-cap-x4.step').translate((0,0,-WIDTH/2)).rotate((0,0,0),(1,0,0),-90)
-compound=read('cad/rev5/out/front-drive-compound-gear-test.step').translate((0,0,3))
+compound=read('print/pinion/compound-gear-10T.step').translate((0,0,3))
 cover=read('cad/rev7/cleanup-v10/front-drive-one-piece-cover-v8-flange-relief.step').translate((0,0,3))
 print('Cover',cover.Center())
 gear=read('print/hex-b/front-bicone-x1.step').rotate((0,0,0),(1,0,0),90).translate((-72.12,5.698390243295,13))

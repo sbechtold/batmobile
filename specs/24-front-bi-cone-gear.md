@@ -1,5 +1,9 @@
 # 24 · Front bi-cone gear
 
+## Extended compound bevel
+
+Keep the 18T bi-cone and the M2×3 shaft locator. Pair with the extended compound pinion. Check engagement at both limits of axle play. [Checks](../cad/pinion/README.md) · [Print and test](../print/split/PRINT.md)
+
 ## Split bearing production update
 
 Reuse the Hex B gear. A flat-point M2×3 headless screw threads in the hub and enters the blind axle seat. Nominal hub pilot axis Y +3.84839. No loose thrust ring. [Print instructions](../print/split/PRINT.md) · [Rebuild](../cad/split/README.md)

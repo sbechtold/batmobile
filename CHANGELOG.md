@@ -1,5 +1,9 @@
 # Change record
 
+## Extended 10T compound bevel
+
+Increased maximum tip diameter 0.20 mm and extended the face 0.308 mm toward the axle. Relieved the narrow end to avoid bottoming. Unchanged motor spur, cover, chassis, split shafts and 18T bi-cone. [Checks](evidence/pinion.txt) include closed mesh, STEP, chassis, cover and paired tooth sweep. Both print packages use the revised gear. Load capacity, radial bearing play and printed mesh remain untested.
+
 ## V48 · rear shape study
 
 [Rebuild](cad/study48/README.md) · [Centerline and edited regions](evidence/v48-rear.txt). Specs 05, 07 and 08. Flared fins, rounded shoulders and blended roof. Peak centerline slope change fell from 1.26245 to 0.01801. Confirmed the protected outer wheel lip, front and separate lower rear details were unchanged. Some local shading remains near the fin roots and wheel lip. Private surface study only. No production part or clearance changes validated.

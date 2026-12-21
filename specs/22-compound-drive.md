@@ -1,5 +1,9 @@
 # 22 · Compound drive
 
+## Extended compound bevel
+
+Use the 10T extended pinion, 7.40 mm maximum diameter and 1.75 mm axial face. The original 11T motor spur and shaft are retained. [Checks](../cad/pinion/README.md) · [Print and test](../print/split/PRINT.md)
+
 ## Split bearing production update
 
 Install the axle and bi-cone first. Rotate the shaft gently while lowering the compound into engagement. [Print instructions](../print/split/PRINT.md) · [Rebuild](../cad/split/README.md)

@@ -12,7 +12,7 @@ files.update({'PRINT.md':Path(__file__).with_name('PRINT.md'),
 for name in ['preview.jpg','angles.jpg','outlines.png']:
     files[name]=D/('Batmobile-V36-'+name)
 for p in sorted(B.glob('*.stl')):
-    if 'tire' not in p.name and 'chassis' not in p.name:
+    if p.name!='front-drive-compound-gear-test.stl' and 'tire' not in p.name and 'chassis' not in p.name:
         files[('05-drive/' if 'front-drive' in p.name else '06-straps/')+p.name]=p
-assert len(files)==30,len(files)
+assert len(files)==31,len(files)
 kit['pack'](D/'Batmobile-V36-complete.zip',files)

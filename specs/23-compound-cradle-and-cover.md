@@ -1,5 +1,9 @@
 # 23 · Compound cradle and cover
 
+## Extended compound bevel
+
+Retain cradle, bottom pocket and cover. The new bevel sweep clears the plate by 0.87 mm and cover by 0.92 mm minimum at nominal centers. [Checks](../cad/pinion/README.md) · [Print and test](../print/split/PRINT.md)
+
 ## V30 current design
 
 Lower the V28 cradle, screw mounts and cover together by 2.125. Keep the cover file and flange relief. Check the compound drop path.

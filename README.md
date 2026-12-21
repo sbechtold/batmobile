@@ -29,7 +29,7 @@ On Windows use `py -3.12` and activate with `.venv\Scripts\Activate.ps1`. The cu
 
 ## What to print
 
-Use the [split axle kit](print/Batmobile-Split-Axles.zip) and [assembly guide](print/split/PRINT.md). The [chassis](print/split/chassis.stl) takes four removable caps and two grooved shafts. Test one cap and shaft on the small sample first. Keep the Hex B rims and bi-cone, use an M2×3 set screw and omit loose spacers. The previous plate and Hex B kit are historical inputs. [Drive rebuild](cad/split/README.md) · [Full print list](cad/wing36/PRINT.md).
+Use the [split axle kit](print/Batmobile-Split-Axles.zip) and [assembly guide](print/split/PRINT.md). The [chassis](print/split/chassis.stl) takes four removable caps and two grooved shafts. Test one cap and shaft on the small sample first. Keep the Hex B rims and bi-cone, use an M2×3 set screw and omit loose spacers. Use the [extended compound gear](print/pinion/compound-gear-10T.stl) with the existing 18T bi-cone. [Gear validation](cad/pinion/README.md). The previous plate and Hex B kit are historical inputs. [Drive rebuild](cad/split/README.md) · [Full print list](cad/wing36/PRINT.md).
 
 ## Assembly checks
 
