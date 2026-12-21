@@ -1,5 +1,9 @@
 # 05 · Cockpit and roof intake
 
+## V45 exterior study
+
+Keep the paired slots recessed independently of the surround. Round into the lower windshield while retaining the roof, scoop and upper glass.
+
 ## V44 exterior study
 
 Keep the native V43 center glass, roof and intake triangles. Blend the perimeter to sampled OBJ heights. Preserve the donor hood, fenders and rear deck beyond the join.

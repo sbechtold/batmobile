@@ -1,5 +1,9 @@
 # Change record
 
+## V45 · hood vent surround
+
+Specs 03 and 05. [Rebuild](cad/study45/README.md) · [Measured sections](evidence/v45-sections.txt). Centerline drop from X −30 to −20 changed from 1.85 to approximately 0.02 mm. Only the localized canopy mesh changed. The saved file reopened with 30 mesh objects. Visual study only. Overlapping surfaces and mechanical clearance remain unresolved.
+
 ## V44 · donor body and V43 cockpit
 
 Specs 02–08. [Rebuild](cad/study44/README.md). Imported the full donor body, shortened the forward projection by 6 mm and replaced the visible canopy using the V43 mesh. Reopened the saved Blender file and confirmed 30 mesh objects including four wheel pairs and the V43 canopy. Inspected front, rear, high, plan and side renders. This is a private visual study with overlapping surfaces. Assembly clearance, manifold integrity, wall thickness and print fit remain unresolved. No production parts changed.

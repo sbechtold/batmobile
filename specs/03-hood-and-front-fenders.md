@@ -1,5 +1,9 @@
 # 03 · Hood and front fenders
 
+## V45 exterior study
+
+Carry the crowned hood surface through the vent strip. Compare centerline heights from X −30 to −20, targeting less than 0.05 mm of drop.
+
 ## V44 exterior study
 
 Adopt the donor shoulder surfaces from the headlights to the rear arch. Compress the front overhang by 6 mm with a cubic taper ahead of X −87.
