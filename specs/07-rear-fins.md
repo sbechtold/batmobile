@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V81 · Arched inner surfaces
+
+Use the bare-shell rear and oblique photos together. Shape a crown and three lower spines, with the long crease above and shorter ones below. Arch across the inside and drop into one pointed outer edge per spine. Allow local X, Y and Z changes above 29 mm, aft of X 72 mm and beyond Y 30 mm on the positive half. Retain the XZ mirror. See [study](../cad/study81/README.md).
+
 ## V80 · Converging faces
 
 Keep the outward sweep of each fin. In the overhead view the two faces narrow to one apex. Allow the tips to move inward in Y while retaining every X and Z value from V79. Mirror across XZ. See [study](../cad/study80/README.md).

@@ -1,5 +1,9 @@
 # Change record
 
+## V81 · Bare-shell comparison
+
+Reformed the joined V79 webs to recover the arches lost in V80. The upper apex positions and projected spacing change slightly. Retained the lowest anchor and existing mechanical parts. See [checks](evidence/v81-ribs.txt) and [visual findings](cad/study81/README.md).
+
 ## V80 · Narrower fin ends
 
 Contract the cross sections in Y toward each fin's sweep line. Preserve the XZ profile, projected spine spacing and lower shell. Actual lateral point locations change. See [checks](evidence/v80-ribs.txt). Open edges, tip durability and whole-car clearance still require production review.

@@ -1,0 +1,8 @@
+CHECK unchanged outside rear mask 95243 of 157000
+CHECK apex coordinates [[112.8, 45.921, 50.237], [107.87, 45.008, 42.284], [103.78, 44.438, 34.714], [101.33, 44.023, 28.228]]
+CHECK side pitches [9.356 8.604 6.934]
+CHECK mirrored vertices 202531
+CHECK raw boundary/nonmanifold edge counts 1450 1450
+CHECK local intersections 0
+CHECK upper rear region contacts with tire 0
+CHECK upper rear region contacts with tire.001 0
