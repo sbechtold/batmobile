@@ -1,0 +1,49 @@
+"""Run from checkout. Always work on a disposable copy of the CAD inputs."""
+from pathlib import Path
+import argparse,subprocess,sys,shutil,tempfile,hashlib
+from checkpoint import decode
+root=Path(__file__).resolve().parents[1]
+parser=argparse.ArgumentParser()
+parser.add_argument('task',choices=['shell','matched','chassis','all'])
+parser.add_argument('--check',action='store_true',help='compare STLs to the saved baseline')
+args=parser.parse_args()
+out=root/'build'
+out.mkdir(exist_ok=True)
+def run(script):
+ subprocess.run([sys.executable,str(script)],cwd=script.parent,check=True)
+def export(src,dest,ref=None):
+ dest.parent.mkdir(exist_ok=True,parents=True)
+ shutil.copy2(src,dest)
+ digest=hashlib.sha256(dest.read_bytes()).hexdigest()
+ print(digest,dest.relative_to(root),flush=True)
+ if args.check:
+  expected=hashlib.sha256(ref.read_bytes()).hexdigest() if ref else '810c6430425e161a19686ea46e47c70f94899f96143580221d63b9d20880cbda'
+  if digest!=expected:raise ValueError(f'{dest} differs from baseline. Inspect geometry, dependency versions and STL metadata.')
+with tempfile.TemporaryDirectory(dir=out) as work:
+ cad=Path(work)/'cad'
+ shutil.copytree(root/'cad',cad,ignore=shutil.ignore_patterns('__pycache__'))
+ r=cad/'rev7'
+ if args.task in ['matched','all']:
+  m=cad/'matched23'
+  run(m/'generate.py')
+  for src in (m/'STL').rglob('*.stl'):
+   key=src.relative_to(m/'STL')
+   export(src,out/'matched23'/key,root/'print/matched23'/key)
+  shutil.copytree(m/'STEP',out/'STEP',dirs_exist_ok=True)
+ if args.task in ['chassis','all']:
+  f=r/'front-bore-v14'
+  run(f/'fix_front_bores.py')
+  name='batmobile-front-drive-chassis-v14-front-bore-5p5'
+  export(f/(name+'.stl'),out/(name+'.stl'),root/'print/base'/(name+'.stl'))
+  shutil.copy2(f/(name+'.step'),out)
+ if args.task in ['shell','all']:
+  prev=r/'cosmetic-v21'
+  mesh=prev/'mesh.xz'
+  with mesh.open('wb') as target:
+   for part in sorted(prev.glob('mesh.xz.[0-9][0-9]')):
+    with part.open('rb') as f:shutil.copyfileobj(f,target)
+  decode(mesh,prev/'batmobile-body-v21-cosmetic-refinement-assembly.stl')
+  run(r/'hood-v22/reshape.py')
+  name='batmobile-body-v22-refined-hood.stl'
+  export(r/'hood-v22'/name,out/name)
+  shutil.copy2(next((r/'hood-v22').glob('*-assembly.stl')),out)

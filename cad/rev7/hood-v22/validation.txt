@@ -1,0 +1,34 @@
+batmobile-body-v22-refined-hood-assembly.stl bad edges 0 regions 1
+mount -95.0 -23.0 air section mm2 [(7.25, np.float64(8.46)), (8.15, np.float64(8.01)), (9.05, np.float64(7.92)), (10.25, np.float64(4.95))]
+mount -95.0 23.0 air section mm2 [(7.25, np.float64(8.55)), (8.15, np.float64(8.1)), (9.05, np.float64(8.01)), (10.25, np.float64(4.77))]
+mount 91.0 -23.0 air section mm2 [(7.25, np.float64(8.64)), (8.15, np.float64(7.83)), (9.05, np.float64(7.83)), (10.25, np.float64(4.86))]
+mount 91.0 23.0 air section mm2 [(7.25, np.float64(8.55)), (8.15, np.float64(7.92)), (9.05, np.float64(7.92)), (10.25, np.float64(4.86))]
+swept axle volume overlap -72.12 0.0 swept tire volume overlap 0.0
+swept axle volume overlap 66.88 0.0 swept tire volume overlap 0.0
+assembled batmobile-front-drive-chassis-v14-front-bore-5p5-assembly.stl mm3 0.0 bounds -
+downward sweep batmobile-front-drive-chassis-v14-front-bore-5p5-assembly.stl mm3 0.0 bounds -
+assembled front-drive-one-piece-cover-v8-flange-relief-assembly.stl mm3 0.0 bounds -
+downward sweep front-drive-one-piece-cover-v8-flange-relief-assembly.stl mm3 0.0 bounds -
+assembled front-drive-compound-gear-test-assembly.stl mm3 0.0 bounds -
+downward sweep front-drive-compound-gear-test-assembly.stl mm3 0.0 bounds -
+assembled front-axle-bicone-gear-v8-tight-assembly.stl mm3 0.0 bounds -
+downward sweep front-axle-bicone-gear-v8-tight-assembly.stl mm3 0.0 bounds -
+assembled motor-can-visual.stl mm3 0.0 bounds -
+downward sweep motor-can-visual.stl mm3 0.0 bounds -
+assembled motor-hub-visual.stl mm3 0.0 bounds -
+downward sweep motor-hub-visual.stl mm3 0.0 bounds -
+assembled motor-flange-visual.stl mm3 0.0 bounds -
+downward sweep motor-flange-visual.stl mm3 0.0 bounds -
+assembled motor-pinion-visual.stl mm3 0.0 bounds -
+downward sweep motor-pinion-visual.stl mm3 0.0 bounds -
+assembled motor-strap-1-assembly.stl mm3 0.0 bounds -
+downward sweep motor-strap-1-assembly.stl mm3 0.0 bounds -
+assembled motor-strap-0-assembly.stl mm3 0.0 bounds -
+downward sweep motor-strap-0-assembly.stl mm3 0.0 bounds -
+assembled battery-strap-1-assembly.stl mm3 0.0 bounds -
+downward sweep battery-strap-1-assembly.stl mm3 0.0 bounds -
+assembled battery-strap-0-assembly.stl mm3 0.0 bounds -
+downward sweep battery-strap-0-assembly.stl mm3 0.0 bounds -
+battery assembled mm3 0.0 bounds -
+battery downward sweep mm3 0.0 bounds -
+switch 21x7 mm conservative downward sweep mm3 0.0 bounds -

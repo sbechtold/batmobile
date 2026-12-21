@@ -1,0 +1,41 @@
+front outside hub symmetric difference mm3 0
+1-common/front-rim-x2 closed 1 solids (-8.05, 8.05, -8.05, 8.05, 0.0, 12.0)
+rear outside hub symmetric difference mm3 0
+1-common/rear-rim-x2 closed 1 solids (-12.15, 12.15, -12.15, 12.15, 0.0, 16.0)
+gear outside hub symmetric difference mm3 0
+1-common/front-bicone-x1 closed 1 solids (-5.9998, 5.9998, -5.933, 5.933, -0.0, 3.7199)
+collar outside hub symmetric difference mm3 0
+1-common/optional-collar closed 1 solids (-3.8, 3.8, -3.8, 3.8, 0.0, 2.7)
+3-original-lengths/A-front-60mm closed 1 solids (-0.0, 60.0, -2.07, 2.07, 0.0, 4.14)
+3-original-lengths/A-rear-100mm closed 1 solids (-0.0, 100.0, -2.07, 2.07, 0.0, 4.14)
+2-recessed-ends/A-front-74mm closed 1 solids (-0.0, 74.0, -2.07, 2.07, 0.0, 4.14)
+2-recessed-ends/A-rear-92mm closed 1 solids (-0.0, 92.0, -2.07, 2.07, 0.0, 4.14)
+A front nominal overlap mm3 0
+A rear nominal overlap mm3 0
+A gear nominal overlap mm3 0
+A collar nominal overlap mm3 0
+3-original-lengths/B-front-60mm closed 1 solids (-0.0, 60.0, -2.07, 2.07, 0.0, 4.14)
+3-original-lengths/B-rear-100mm closed 1 solids (-0.0, 100.0, -2.07, 2.07, 0.0, 4.14)
+2-recessed-ends/B-front-74mm closed 1 solids (-0.0, 74.0, -2.07, 2.07, 0.0, 4.14)
+2-recessed-ends/B-rear-92mm closed 1 solids (-0.0, 92.0, -2.07, 2.07, 0.0, 4.14)
+B front nominal overlap mm3 0
+B rear nominal overlap mm3 0
+B gear nominal overlap mm3 0
+B collar nominal overlap mm3 0
+3-original-lengths/C-front-60mm closed 1 solids (-0.0, 60.0, -2.07, 2.07, -0.0, 4.14)
+3-original-lengths/C-rear-100mm closed 1 solids (-0.0, 100.0, -2.07, 2.07, -0.0, 4.14)
+2-recessed-ends/C-front-74mm closed 1 solids (-0.0, 74.0, -2.07, 2.07, -0.0, 4.14)
+2-recessed-ends/C-rear-92mm closed 1 solids (-0.0, 92.0, -2.07, 2.07, -0.0, 4.14)
+C front nominal overlap mm3 0
+C rear nominal overlap mm3 0
+C gear nominal overlap mm3 0
+C collar nominal overlap mm3 0
+3-original-lengths/D-front-60mm closed 1 solids (-0.0, 60.0, -2.07, 2.07, -0.0, 4.14)
+3-original-lengths/D-rear-100mm closed 1 solids (-0.0, 100.0, -2.07, 2.07, -0.0, 4.14)
+2-recessed-ends/D-front-74mm closed 1 solids (-0.0, 74.0, -2.07, 2.07, -0.0, 4.14)
+2-recessed-ends/D-rear-92mm closed 1 solids (-0.0, 92.0, -2.07, 2.07, -0.0, 4.14)
+D front nominal overlap mm3 4.68504
+D rear nominal overlap mm3 6.32892
+D gear nominal overlap mm3 1.28216
+D collar nominal overlap mm3 0.86303
+0-test/fit-ladder closed 7 solids (-0.0, 43.25, -4.25, 26.25, -0.0, 16.0)

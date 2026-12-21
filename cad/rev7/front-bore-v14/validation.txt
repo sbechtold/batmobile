@@ -1,0 +1,16 @@
+batmobile-front-drive-chassis-v14-front-bore-5p5 removed mm3 40.99776465020841
+front bore -11 5.5 intersection mm3 0.0
+front bore 11 5.5 intersection mm3 0.0
+trim bounds -74.87 -69.37 -16.0 16.0 7.25 12.75
+all material changes limited to front bearing bores; rear bearings unchanged
+batmobile-front-drive-chassis-v14-front-bore-5p5 volume 55901.27832608074
+batmobile-front-drive-chassis-v14-front-bore-5p5.stl bad edges 0 regions 1
+batmobile-front-drive-chassis-v14-front-bore-5p5-assembly.stl bad edges 0 regions 1
+front-drive-test-chassis-v14-front-bore-5p5 removed mm3 40.997764645733696
+front bore -11 5.5 intersection mm3 0.0
+front bore 11 5.5 intersection mm3 0.0
+trim bounds -74.87 -69.37 -16.0 16.0 7.25 12.75
+all material changes limited to front bearing bores; rear bearings unchanged
+front-drive-test-chassis-v14-front-bore-5p5 volume 21045.412568621377
+front-drive-test-chassis-v14-front-bore-5p5.stl bad edges 0 regions 1
+front-drive-test-chassis-v14-front-bore-5p5-assembly.stl bad edges 0 regions 1

@@ -1,0 +1,19 @@
+import bpy
+from pathlib import Path
+from mathutils import Vector
+P=Path(__file__).resolve().parent
+bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
+def load(p):
+ bpy.ops.wm.stl_import(filepath=str(p));o=bpy.context.selected_objects[0]
+ m=bpy.data.materials.new('Graphite');m.diffuse_color=(.40,.43,.47,1);o.data.materials.append(m)
+ for p in o.data.polygons:p.use_smooth=True
+ return o
+new=load(P/'batmobile-body-v22-refined-hood-assembly.stl')
+sc=bpy.context.scene;bpy.ops.object.camera_add();cam=bpy.context.object;sc.camera=cam;cam.data.type='ORTHO'
+sc.render.engine='BLENDER_WORKBENCH';sc.display.shading.light='STUDIO';sc.display.shading.color_type='MATERIAL';sc.display.shading.show_cavity=True;sc.display.shading.cavity_type='BOTH';sc.display.shading.curvature_ridge_factor=.65;sc.display.shading.curvature_valley_factor=.65;sc.display.shading.background_type='WORLD';sc.world.color=(.12,.12,.12);sc.render.resolution_percentage=100
+def render(n,loc,tgt,scale,res):
+ cam.location=loc;cam.rotation_euler=(Vector(tgt)-cam.location).to_track_quat('-Z','Y').to_euler();cam.data.ortho_scale=scale;sc.render.resolution_x=res[0];sc.render.resolution_y=res[1];sc.render.filepath=str(P/(n+'.png'));bpy.ops.render.render(write_still=True)
+render('front-quarter',(-220,-200,135),(0,0,22),255,(1200,780))
+render('top',(0,0,350),(0,0,20),246,(1400,620))
+render('hood-quarter',(-220,-115,130),(-68,0,28),120,(1200,850))
+render('front',(-350,0,27),(-80,0,27),99,(1100,740))

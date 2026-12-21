@@ -1,0 +1,17 @@
+front-axle-bicone-gear-v8-tight.stl bad edges 0 regions 1
+front-axle-bicone-gear-v8-tight bounds 12.03547350570921 11.905312536778837 3.7555832032488348 volume 185.55177350071594
+front-axle-bicone-gear-v8-extra-tight.stl bad edges 0 regions 1
+front-axle-bicone-gear-v8-extra-tight bounds 12.03547350570921 11.905312536778837 3.7555832032488348 volume 190.48987458210905
+front-axle-bicone-gear-v8-medium.stl bad edges 0 regions 1
+front-axle-bicone-gear-v8-medium bounds 12.03547350570921 11.905312536778837 3.7555832032488348 volume 180.44627916232636
+chassis offset 0 gear intersections [0.0, 0.0, 0.0, 0.0] cyl sweep 0.8925
+chassis offset -0.15 gear intersections [0.0, 0.0, 0.0, 0.0] cyl sweep 0.71324
+chassis offset -0.3 gear intersections [0.0, 0.0, 0.0, 0.0] cyl sweep 0.54646
+cover offset 0 gear intersections [0.0, 0.0, 0.0, 0.0] cyl sweep 0.0
+cover offset -0.15 gear intersections [0.0, 0.0, 0.0, 0.0] cyl sweep 0.0
+cover offset -0.3 gear intersections [0.0, 0.0, 0.0, 0.0] cyl sweep 0.0
+shell / gear mm3 0.0 bounds -
+mesh axial offset 0 intersection mm3 [0.0, 0.0039, 0.01201, 0.0039]
+mesh axial offset -0.15 intersection mm3 [0.01071, 0.03502, 0.04787, 0.03502]
+mesh axial offset -0.3 intersection mm3 [0.08735, 0.08262, 0.09506, 0.08262]
+max back taper angle from vertical 33.69006752597979

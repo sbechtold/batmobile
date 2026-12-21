@@ -1,0 +1,2222 @@
+[
+  {
+    "name": "Left traced fender + rear haunch",
+    "file": "core000.stl",
+    "role": "core",
+    "faces": 12488,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -117.46961212158203,
+        -46.68675231933594,
+        6.5
+      ],
+      [
+        105.15437316894531,
+        -14.573535919189453,
+        43.53071212768555
+      ]
+    ]
+  },
+  {
+    "name": "Right traced fender + rear haunch",
+    "file": "core001.stl",
+    "role": "core",
+    "faces": 12482,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -117.46961212158203,
+        14.573535919189453,
+        6.5
+      ],
+      [
+        105.15437316894531,
+        46.68674850463867,
+        43.53071212768555
+      ]
+    ]
+  },
+  {
+    "name": "Low central hood and rear deck",
+    "file": "core002.stl",
+    "role": "core",
+    "faces": 9792,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -96.54041290283203,
+        -35.44098663330078,
+        6.5
+      ],
+      [
+        104.89681243896484,
+        35.44098663330078,
+        36.353336334228516
+      ]
+    ]
+  },
+  {
+    "name": "Recessed turbine bellmouth / body shroud",
+    "file": "core003.stl",
+    "role": "core",
+    "faces": 14848,
+    "initial_boundary": 512,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -105.4202651977539,
+        -17.471912384033203,
+        6.608453273773193
+      ],
+      [
+        -77.0,
+        17.471912384033203,
+        37.85821533203125
+      ]
+    ]
+  },
+  {
+    "name": "Projecting split front bumper lip",
+    "file": "core004.stl",
+    "role": "core",
+    "faces": 1056,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -118.06060791015625,
+        -36.798194885253906,
+        6.400000095367432
+      ],
+      [
+        -96.39395141601562,
+        -14.300000190734863,
+        7.65937614440918
+      ]
+    ]
+  },
+  {
+    "name": "Projecting split front bumper lip.001",
+    "file": "core005.stl",
+    "role": "core",
+    "faces": 1056,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -118.06060791015625,
+        14.30000114440918,
+        6.400000095367432
+      ],
+      [
+        -96.39395141601562,
+        36.798194885253906,
+        7.65937614440918
+      ]
+    ]
+  },
+  {
+    "name": "Low wraparound sliding canopy",
+    "file": "core006.stl",
+    "role": "core",
+    "faces": 5152,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -22.442995071411133,
+        -24.854759216308594,
+        33.0
+      ],
+      [
+        59.771949768066406,
+        24.854761123657227,
+        47.547183990478516
+      ]
+    ]
+  },
+  {
+    "name": "Raised rear cockpit air scoop",
+    "file": "core007.stl",
+    "role": "core",
+    "faces": 2914,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        25.736082077026367,
+        -15.32583999633789,
+        35.93123245239258
+      ],
+      [
+        67.83006286621094,
+        15.325840950012207,
+        53.975006103515625
+      ]
+    ]
+  },
+  {
+    "name": "Scalloped batwing fin",
+    "file": "core008.stl",
+    "role": "core",
+    "faces": 1400,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        20.28136444091797,
+        -38.74522399902344,
+        27.5
+      ],
+      [
+        117.23435974121094,
+        -31.40586280822754,
+        52.70000076293945
+      ]
+    ]
+  },
+  {
+    "name": "Scalloped batwing fin.001",
+    "file": "core009.stl",
+    "role": "core",
+    "faces": 1400,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        20.28136444091797,
+        31.40586280822754,
+        27.5
+      ],
+      [
+        117.23435974121094,
+        38.74522399902344,
+        52.70000076293945
+      ]
+    ]
+  },
+  {
+    "name": "Inset headlamp bezel",
+    "file": "detail001.stl",
+    "role": "detail",
+    "faces": 300,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -110.80000305175781,
+        -30.350000381469727,
+        9.550000190734863
+      ],
+      [
+        -109.5,
+        -17.850000381469727,
+        13.449999809265137
+      ]
+    ]
+  },
+  {
+    "name": "Inset warm-yellow headlamp",
+    "file": "detail002.stl",
+    "role": "detail",
+    "faces": 260,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -111.20500183105469,
+        -29.549999237060547,
+        10.199999809265137
+      ],
+      [
+        -110.65499877929688,
+        -18.650001525878906,
+        12.800000190734863
+      ]
+    ]
+  },
+  {
+    "name": "Inset headlamp bezel.001",
+    "file": "detail004.stl",
+    "role": "detail",
+    "faces": 300,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -110.80000305175781,
+        17.850000381469727,
+        9.550000190734863
+      ],
+      [
+        -109.5,
+        30.350000381469727,
+        13.449999809265137
+      ]
+    ]
+  },
+  {
+    "name": "Inset warm-yellow headlamp.001",
+    "file": "detail005.stl",
+    "role": "detail",
+    "faces": 260,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -111.20500183105469,
+        18.650001525878906,
+        10.199999809265137
+      ],
+      [
+        -110.65499877929688,
+        29.549999237060547,
+        12.800000190734863
+      ]
+    ]
+  },
+  {
+    "name": "Turbine deep backing",
+    "file": "detail006.stl",
+    "role": "detail",
+    "faces": 380,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -89.25,
+        -11.699999809265137,
+        10.40000057220459
+      ],
+      [
+        -88.35000610351562,
+        11.699999809265137,
+        33.79999923706055
+      ]
+    ]
+  },
+  {
+    "name": "Recessed rotor circular rim",
+    "file": "detail007.stl",
+    "role": "detail",
+    "faces": 3072,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -90.44999694824219,
+        -11.050000190734863,
+        11.050000190734863
+      ],
+      [
+        -89.55000305175781,
+        11.050000190734863,
+        33.150001525878906
+      ]
+    ]
+  },
+  {
+    "name": "Turbine vane",
+    "file": "detail008.stl",
+    "role": "detail",
+    "faces": 12,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -91.9000015258789,
+        3.7514636516571045,
+        22.100000381469727
+      ],
+      [
+        -89.0,
+        10.348043441772461,
+        24.083019256591797
+      ]
+    ]
+  },
+  {
+    "name": "Turbine vane.001",
+    "file": "detail009.stl",
+    "role": "detail",
+    "faces": 12,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -91.9000015258789,
+        3.234220504760742,
+        23.554197311401367
+      ],
+      [
+        -89.0,
+        9.163017272949219,
+        27.8779354095459
+      ]
+    ]
+  },
+  {
+    "name": "Turbine vane.002",
+    "file": "detail010.stl",
+    "role": "detail",
+    "faces": 12,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -91.9000015258789,
+        2.2245965003967285,
+        24.787006378173828
+      ],
+      [
+        -89.0,
+        6.583005428314209,
+        30.793214797973633
+      ]
+    ]
+  },
+  {
+    "name": "Turbine vane.003",
+    "file": "detail011.stl",
+    "role": "detail",
+    "faces": 12,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -91.9000015258789,
+        0.8762978315353394,
+        25.610742568969727
+      ],
+      [
+        -89.0,
+        3.000790596008301,
+        32.385032653808594
+      ]
+    ]
+  },
+  {
+    "name": "Turbine vane.004",
+    "file": "detail012.stl",
+    "role": "detail",
+    "faces": 12,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -91.9000015258789,
+        -1.983018398284912,
+        25.851463317871094
+      ],
+      [
+        -89.0,
+        2.326828887562921e-16,
+        32.44804382324219
+      ]
+    ]
+  },
+  {
+    "name": "Turbine vane.005",
+    "file": "detail013.stl",
+    "role": "detail",
+    "faces": 12,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -91.9000015258789,
+        -5.777935981750488,
+        25.33422088623047
+      ],
+      [
+        -89.0,
+        -1.4541970491409302,
+        31.263017654418945
+      ]
+    ]
+  },
+  {
+    "name": "Turbine vane.006",
+    "file": "detail014.stl",
+    "role": "detail",
+    "faces": 12,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -91.9000015258789,
+        -8.693215370178223,
+        24.324596405029297
+      ],
+      [
+        -89.0,
+        -2.6870057582855225,
+        28.683006286621094
+      ]
+    ]
+  },
+  {
+    "name": "Turbine vane.007",
+    "file": "detail015.stl",
+    "role": "detail",
+    "faces": 12,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -91.9000015258789,
+        -10.28503131866455,
+        22.97629737854004
+      ],
+      [
+        -89.0,
+        -3.5107421875,
+        25.10079002380371
+      ]
+    ]
+  },
+  {
+    "name": "Turbine vane.008",
+    "file": "detail016.stl",
+    "role": "detail",
+    "faces": 12,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -91.9000015258789,
+        -10.348043441772461,
+        20.116981506347656
+      ],
+      [
+        -89.0,
+        -3.7514636516571045,
+        22.100000381469727
+      ]
+    ]
+  },
+  {
+    "name": "Turbine vane.009",
+    "file": "detail017.stl",
+    "role": "detail",
+    "faces": 12,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -91.9000015258789,
+        -9.163017272949219,
+        16.322063446044922
+      ],
+      [
+        -89.0,
+        -3.234220504760742,
+        20.645803451538086
+      ]
+    ]
+  },
+  {
+    "name": "Turbine vane.010",
+    "file": "detail018.stl",
+    "role": "detail",
+    "faces": 12,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -91.9000015258789,
+        -6.583005428314209,
+        13.406785011291504
+      ],
+      [
+        -89.0,
+        -2.2245965003967285,
+        19.412994384765625
+      ]
+    ]
+  },
+  {
+    "name": "Turbine vane.011",
+    "file": "detail019.stl",
+    "role": "detail",
+    "faces": 12,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -91.9000015258789,
+        -3.000790596008301,
+        11.814969062805176
+      ],
+      [
+        -89.0,
+        -0.8762978315353394,
+        18.589258193969727
+      ]
+    ]
+  },
+  {
+    "name": "Turbine vane.012",
+    "file": "detail020.stl",
+    "role": "detail",
+    "faces": 12,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -91.9000015258789,
+        -6.980486927386559e-16,
+        11.751956939697266
+      ],
+      [
+        -89.0,
+        1.983018398284912,
+        18.348535537719727
+      ]
+    ]
+  },
+  {
+    "name": "Turbine vane.013",
+    "file": "detail021.stl",
+    "role": "detail",
+    "faces": 12,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -91.9000015258789,
+        1.4541970491409302,
+        12.936982154846191
+      ],
+      [
+        -89.0,
+        5.777935981750488,
+        18.865779876708984
+      ]
+    ]
+  },
+  {
+    "name": "Turbine vane.014",
+    "file": "detail022.stl",
+    "role": "detail",
+    "faces": 12,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -91.9000015258789,
+        2.6870057582855225,
+        15.51699447631836
+      ],
+      [
+        -89.0,
+        8.693215370178223,
+        19.875404357910156
+      ]
+    ]
+  },
+  {
+    "name": "Turbine vane.015",
+    "file": "detail023.stl",
+    "role": "detail",
+    "faces": 12,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -91.9000015258789,
+        3.5107421875,
+        19.09920883178711
+      ],
+      [
+        -89.0,
+        10.28503131866455,
+        21.22370147705078
+      ]
+    ]
+  },
+  {
+    "name": "Turbine axial bullet spinner",
+    "file": "detail024.stl",
+    "role": "detail",
+    "faces": 8448,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -112.6933822631836,
+        -3.632450580596924,
+        18.467548370361328
+      ],
+      [
+        -89.06836700439453,
+        3.632450580596924,
+        25.732452392578125
+      ]
+    ]
+  },
+  {
+    "name": "Dark recessed roof scoop face",
+    "file": "detail025.stl",
+    "role": "detail",
+    "faces": 260,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        29.899999618530273,
+        -11.0,
+        47.900001525878906
+      ],
+      [
+        30.600000381469727,
+        11.0,
+        51.900001525878906
+      ]
+    ]
+  },
+  {
+    "name": "Batwing sculptural rib",
+    "file": "detail026.stl",
+    "role": "detail",
+    "faces": 556,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        54.853965759277344,
+        -38.357784271240234,
+        35.894474029541016
+      ],
+      [
+        113.5066146850586,
+        -35.40631866455078,
+        49.32984161376953
+      ]
+    ]
+  },
+  {
+    "name": "Batwing sculptural rib.001",
+    "file": "detail027.stl",
+    "role": "detail",
+    "faces": 556,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        54.820838928222656,
+        -38.318763732910156,
+        34.99516677856445
+      ],
+      [
+        110.01522827148438,
+        -35.40632247924805,
+        41.08222579956055
+      ]
+    ]
+  },
+  {
+    "name": "Batwing sculptural rib.002",
+    "file": "detail028.stl",
+    "role": "detail",
+    "faces": 556,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        54.853965759277344,
+        35.40631866455078,
+        35.894474029541016
+      ],
+      [
+        113.5066146850586,
+        38.357784271240234,
+        49.32984161376953
+      ]
+    ]
+  },
+  {
+    "name": "Batwing sculptural rib.003",
+    "file": "detail029.stl",
+    "role": "detail",
+    "faces": 556,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        54.820838928222656,
+        35.40632247924805,
+        34.99516677856445
+      ],
+      [
+        110.01522827148438,
+        38.318763732910156,
+        41.08222961425781
+      ]
+    ]
+  },
+  {
+    "name": "Side turbine inlet bellmouth",
+    "file": "detail030.stl",
+    "role": "detail",
+    "faces": 12800,
+    "initial_boundary": 512,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        6.199397087097168,
+        -39.1341438293457,
+        6.743093013763428
+      ],
+      [
+        23.054323196411133,
+        -21.38590431213379,
+        26.65691566467285
+      ]
+    ]
+  },
+  {
+    "name": "Deep side inlet",
+    "file": "detail031.stl",
+    "role": "detail",
+    "faces": 380,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        12.460000038146973,
+        -34.380001068115234,
+        9.200000762939453
+      ],
+      [
+        22.26000213623047,
+        -21.780000686645508,
+        24.200000762939453
+      ]
+    ]
+  },
+  {
+    "name": "Stacked side gill lips",
+    "file": "detail032.stl",
+    "role": "detail",
+    "faces": 76,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        25.777549743652344,
+        -45.24272155761719,
+        8.086443901062012
+      ],
+      [
+        36.28864288330078,
+        -42.307777404785156,
+        9.765347480773926
+      ]
+    ]
+  },
+  {
+    "name": "Stacked side gill lips.001",
+    "file": "detail033.stl",
+    "role": "detail",
+    "faces": 76,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        26.227548599243164,
+        -44.822723388671875,
+        11.236443519592285
+      ],
+      [
+        36.738643646240234,
+        -41.887779235839844,
+        12.9153470993042
+      ]
+    ]
+  },
+  {
+    "name": "Stacked side gill lips.002",
+    "file": "detail034.stl",
+    "role": "detail",
+    "faces": 76,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        26.677549362182617,
+        -44.4027214050293,
+        14.386444091796875
+      ],
+      [
+        37.18864440917969,
+        -41.467777252197266,
+        16.06534767150879
+      ]
+    ]
+  },
+  {
+    "name": "Stacked side gill lips.003",
+    "file": "detail035.stl",
+    "role": "detail",
+    "faces": 76,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        27.12755012512207,
+        -43.982723236083984,
+        17.53644371032715
+      ],
+      [
+        37.638641357421875,
+        -41.04777908325195,
+        19.215347290039062
+      ]
+    ]
+  },
+  {
+    "name": "Stacked side gill lips.004",
+    "file": "detail036.stl",
+    "role": "detail",
+    "faces": 76,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        27.57754898071289,
+        -43.562721252441406,
+        20.686443328857422
+      ],
+      [
+        38.08864212036133,
+        -40.627777099609375,
+        22.365346908569336
+      ]
+    ]
+  },
+  {
+    "name": "Stacked side gill lips.005",
+    "file": "detail037.stl",
+    "role": "detail",
+    "faces": 76,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        28.027549743652344,
+        -43.142723083496094,
+        23.836442947387695
+      ],
+      [
+        38.53864288330078,
+        -40.20777893066406,
+        25.51534652709961
+      ]
+    ]
+  },
+  {
+    "name": "Exposed lower side pipe",
+    "file": "detail038.stl",
+    "role": "detail",
+    "faces": 96,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -37.105560302734375,
+        -34.27175521850586,
+        8.5532808303833
+      ],
+      [
+        6.068040370941162,
+        -31.320066452026367,
+        13.345869064331055
+      ]
+    ]
+  },
+  {
+    "name": "Exposed lower side pipe.001",
+    "file": "detail039.stl",
+    "role": "detail",
+    "faces": 96,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -37.105560302734375,
+        -33.921756744384766,
+        10.053281784057617
+      ],
+      [
+        6.062268257141113,
+        -31.320232391357422,
+        14.74632740020752
+      ]
+    ]
+  },
+  {
+    "name": "Exposed lower side pipe.002",
+    "file": "detail040.stl",
+    "role": "detail",
+    "faces": 96,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -37.105560302734375,
+        -33.67985916137695,
+        11.5532808303833
+      ],
+      [
+        6.056479454040527,
+        -31.121679306030273,
+        16.146757125854492
+      ]
+    ]
+  },
+  {
+    "name": "Side turbine inlet bellmouth.001",
+    "file": "detail041.stl",
+    "role": "detail",
+    "faces": 12800,
+    "initial_boundary": 512,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        6.199397087097168,
+        21.38590431213379,
+        6.743093013763428
+      ],
+      [
+        23.054323196411133,
+        39.1341438293457,
+        26.65691566467285
+      ]
+    ]
+  },
+  {
+    "name": "Deep side inlet.001",
+    "file": "detail042.stl",
+    "role": "detail",
+    "faces": 380,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        12.460000991821289,
+        21.779998779296875,
+        9.200000762939453
+      ],
+      [
+        22.260000228881836,
+        34.380001068115234,
+        24.200000762939453
+      ]
+    ]
+  },
+  {
+    "name": "Stacked side gill lips.006",
+    "file": "detail043.stl",
+    "role": "detail",
+    "faces": 76,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        25.777549743652344,
+        42.307777404785156,
+        8.086443901062012
+      ],
+      [
+        36.28864288330078,
+        45.24272155761719,
+        9.765347480773926
+      ]
+    ]
+  },
+  {
+    "name": "Stacked side gill lips.007",
+    "file": "detail044.stl",
+    "role": "detail",
+    "faces": 76,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        26.227548599243164,
+        41.887779235839844,
+        11.236443519592285
+      ],
+      [
+        36.738643646240234,
+        44.822723388671875,
+        12.9153470993042
+      ]
+    ]
+  },
+  {
+    "name": "Stacked side gill lips.008",
+    "file": "detail045.stl",
+    "role": "detail",
+    "faces": 76,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        26.677549362182617,
+        41.467777252197266,
+        14.386444091796875
+      ],
+      [
+        37.18864440917969,
+        44.4027214050293,
+        16.06534767150879
+      ]
+    ]
+  },
+  {
+    "name": "Stacked side gill lips.009",
+    "file": "detail046.stl",
+    "role": "detail",
+    "faces": 76,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        27.12755012512207,
+        41.04777908325195,
+        17.53644371032715
+      ],
+      [
+        37.638641357421875,
+        43.982723236083984,
+        19.215347290039062
+      ]
+    ]
+  },
+  {
+    "name": "Stacked side gill lips.010",
+    "file": "detail047.stl",
+    "role": "detail",
+    "faces": 76,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        27.57754898071289,
+        40.627777099609375,
+        20.686443328857422
+      ],
+      [
+        38.08864212036133,
+        43.562721252441406,
+        22.365346908569336
+      ]
+    ]
+  },
+  {
+    "name": "Stacked side gill lips.011",
+    "file": "detail048.stl",
+    "role": "detail",
+    "faces": 76,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        28.027549743652344,
+        40.20777893066406,
+        23.836442947387695
+      ],
+      [
+        38.53864288330078,
+        43.142723083496094,
+        25.51534652709961
+      ]
+    ]
+  },
+  {
+    "name": "Exposed lower side pipe.003",
+    "file": "detail049.stl",
+    "role": "detail",
+    "faces": 96,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -37.105560302734375,
+        31.320066452026367,
+        8.5532808303833
+      ],
+      [
+        6.068040370941162,
+        34.27175521850586,
+        13.345869064331055
+      ]
+    ]
+  },
+  {
+    "name": "Exposed lower side pipe.004",
+    "file": "detail050.stl",
+    "role": "detail",
+    "faces": 96,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -37.105560302734375,
+        31.320232391357422,
+        10.053281784057617
+      ],
+      [
+        6.062268257141113,
+        33.921756744384766,
+        14.74632740020752
+      ]
+    ]
+  },
+  {
+    "name": "Exposed lower side pipe.005",
+    "file": "detail051.stl",
+    "role": "detail",
+    "faces": 96,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -37.105560302734375,
+        31.121679306030273,
+        11.553281784057617
+      ],
+      [
+        6.056479454040527,
+        33.67985916137695,
+        16.146757125854492
+      ]
+    ]
+  },
+  {
+    "name": "Rear jet nozzle fairing",
+    "file": "detail052.stl",
+    "role": "detail",
+    "faces": 12800,
+    "initial_boundary": 512,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        93.43750762939453,
+        -8.92138957977295,
+        5.348262786865234
+      ],
+      [
+        105.00000762939453,
+        8.92138957977295,
+        27.6517391204834
+      ]
+    ]
+  },
+  {
+    "name": "Rear jet metallic lip",
+    "file": "detail053.stl",
+    "role": "detail",
+    "faces": 3072,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        104.8499984741211,
+        -10.350000381469727,
+        6.149999618530273
+      ],
+      [
+        106.3499984741211,
+        10.350000381469727,
+        26.850000381469727
+      ]
+    ]
+  },
+  {
+    "name": "Rear exhaust throat",
+    "file": "detail054.stl",
+    "role": "detail",
+    "faces": 380,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        101.30000305175781,
+        -8.899999618530273,
+        7.600000381469727
+      ],
+      [
+        102.30000305175781,
+        8.899999618530273,
+        25.399999618530273
+      ]
+    ]
+  },
+  {
+    "name": "Rear lamp bezel",
+    "file": "detail055.stl",
+    "role": "detail",
+    "faces": 1532,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        104.20000457763672,
+        -39.349998474121094,
+        14.749999046325684
+      ],
+      [
+        105.4000015258789,
+        -33.25,
+        20.849998474121094
+      ]
+    ]
+  },
+  {
+    "name": "Rear stop lamp",
+    "file": "detail056.stl",
+    "role": "detail",
+    "faces": 1532,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        105.0999984741211,
+        -39.0,
+        15.09999942779541
+      ],
+      [
+        105.70000457763672,
+        -33.599998474121094,
+        20.5
+      ]
+    ]
+  },
+  {
+    "name": "Rear lamp bezel.001",
+    "file": "detail057.stl",
+    "role": "detail",
+    "faces": 1532,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        104.20000457763672,
+        -38.29999923706055,
+        8.899999618530273
+      ],
+      [
+        105.4000015258789,
+        -34.29999923706055,
+        12.899999618530273
+      ]
+    ]
+  },
+  {
+    "name": "Rear reverse lamp",
+    "file": "detail058.stl",
+    "role": "detail",
+    "faces": 1532,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        105.0999984741211,
+        -37.95000076293945,
+        9.25
+      ],
+      [
+        105.70000457763672,
+        -34.64999771118164,
+        12.549999237060547
+      ]
+    ]
+  },
+  {
+    "name": "Rear small exhaust outlet",
+    "file": "detail059.stl",
+    "role": "detail",
+    "faces": 3072,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        104.81999969482422,
+        -16.079999923706055,
+        6.420000076293945
+      ],
+      [
+        105.57999420166016,
+        -11.920000076293945,
+        10.579999923706055
+      ]
+    ]
+  },
+  {
+    "name": "Small exhaust deep face",
+    "file": "detail060.stl",
+    "role": "detail",
+    "faces": 380,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        104.25,
+        -15.5,
+        7.0
+      ],
+      [
+        104.75,
+        -12.5,
+        10.0
+      ]
+    ]
+  },
+  {
+    "name": "Rear small exhaust outlet.001",
+    "file": "detail061.stl",
+    "role": "detail",
+    "faces": 3072,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        104.81999969482422,
+        -22.079999923706055,
+        6.420000076293945
+      ],
+      [
+        105.57999420166016,
+        -17.920000076293945,
+        10.579999923706055
+      ]
+    ]
+  },
+  {
+    "name": "Small exhaust deep face.001",
+    "file": "detail062.stl",
+    "role": "detail",
+    "faces": 380,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        104.25,
+        -21.5,
+        7.0
+      ],
+      [
+        104.75,
+        -18.5,
+        10.0
+      ]
+    ]
+  },
+  {
+    "name": "Rear lamp bezel.002",
+    "file": "detail063.stl",
+    "role": "detail",
+    "faces": 1532,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        104.20000457763672,
+        33.25,
+        14.749999046325684
+      ],
+      [
+        105.4000015258789,
+        39.349998474121094,
+        20.849998474121094
+      ]
+    ]
+  },
+  {
+    "name": "Rear stop lamp.001",
+    "file": "detail064.stl",
+    "role": "detail",
+    "faces": 1532,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        105.0999984741211,
+        33.599998474121094,
+        15.09999942779541
+      ],
+      [
+        105.70000457763672,
+        39.0,
+        20.5
+      ]
+    ]
+  },
+  {
+    "name": "Rear lamp bezel.003",
+    "file": "detail065.stl",
+    "role": "detail",
+    "faces": 1532,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        104.20000457763672,
+        34.29999923706055,
+        8.899999618530273
+      ],
+      [
+        105.4000015258789,
+        38.29999923706055,
+        12.899999618530273
+      ]
+    ]
+  },
+  {
+    "name": "Rear reverse lamp.001",
+    "file": "detail066.stl",
+    "role": "detail",
+    "faces": 1532,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        105.0999984741211,
+        34.64999771118164,
+        9.25
+      ],
+      [
+        105.70000457763672,
+        37.95000076293945,
+        12.549999237060547
+      ]
+    ]
+  },
+  {
+    "name": "Rear small exhaust outlet.002",
+    "file": "detail067.stl",
+    "role": "detail",
+    "faces": 3072,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        104.81999969482422,
+        11.920000076293945,
+        6.420000076293945
+      ],
+      [
+        105.57999420166016,
+        16.079999923706055,
+        10.579999923706055
+      ]
+    ]
+  },
+  {
+    "name": "Small exhaust deep face.002",
+    "file": "detail068.stl",
+    "role": "detail",
+    "faces": 380,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        104.25,
+        12.5,
+        7.0
+      ],
+      [
+        104.75,
+        15.5,
+        10.0
+      ]
+    ]
+  },
+  {
+    "name": "Rear small exhaust outlet.003",
+    "file": "detail069.stl",
+    "role": "detail",
+    "faces": 3072,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        104.81999969482422,
+        17.920000076293945,
+        6.420000076293945
+      ],
+      [
+        105.57999420166016,
+        22.079999923706055,
+        10.579999923706055
+      ]
+    ]
+  },
+  {
+    "name": "Small exhaust deep face.003",
+    "file": "detail070.stl",
+    "role": "detail",
+    "faces": 380,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        104.25,
+        18.5,
+        7.0
+      ],
+      [
+        104.75,
+        21.5,
+        10.0
+      ]
+    ]
+  },
+  {
+    "name": "Left/right divided front windshield",
+    "file": "detail071.stl",
+    "role": "detail",
+    "faces": 2444,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -21.26331329345703,
+        -18.100000381469727,
+        35.10640335083008
+      ],
+      [
+        4.593379020690918,
+        -1.098914623260498,
+        43.5
+      ]
+    ]
+  },
+  {
+    "name": "Wraparound side window",
+    "file": "detail072.stl",
+    "role": "detail",
+    "faces": 2216,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -5.5,
+        -24.959884643554688,
+        35.971675872802734
+      ],
+      [
+        28.5,
+        -11.975273132324219,
+        44.63530731201172
+      ]
+    ]
+  },
+  {
+    "name": "Front brake louver",
+    "file": "detail073.stl",
+    "role": "detail",
+    "faces": 416,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -111.00182342529297,
+        -36.644039154052734,
+        8.165355682373047
+      ],
+      [
+        -105.0119857788086,
+        -32.195167541503906,
+        18.274398803710938
+      ]
+    ]
+  },
+  {
+    "name": "Front brake louver.001",
+    "file": "detail074.stl",
+    "role": "detail",
+    "faces": 416,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -106.58759307861328,
+        -38.207679748535156,
+        9.107266426086426
+      ],
+      [
+        -100.63320922851562,
+        -35.014122009277344,
+        19.161998748779297
+      ]
+    ]
+  },
+  {
+    "name": "Front brake louver.002",
+    "file": "detail075.stl",
+    "role": "detail",
+    "faces": 416,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -102.17875671386719,
+        -39.131202697753906,
+        10.034257888793945
+      ],
+      [
+        -96.21742248535156,
+        -36.7028923034668,
+        20.058494567871094
+      ]
+    ]
+  },
+  {
+    "name": "Hood vent bar",
+    "file": "detail076.stl",
+    "role": "detail",
+    "faces": 236,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -40.290000915527344,
+        -31.072641372680664,
+        33.93731689453125
+      ],
+      [
+        -39.709999084472656,
+        -23.468517303466797,
+        34.935874938964844
+      ]
+    ]
+  },
+  {
+    "name": "Hood vent bar.001",
+    "file": "detail077.stl",
+    "role": "detail",
+    "faces": 236,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -38.84000015258789,
+        -31.08223533630371,
+        33.80725860595703
+      ],
+      [
+        -38.2599983215332,
+        -23.469036102294922,
+        34.87278366088867
+      ]
+    ]
+  },
+  {
+    "name": "Hood vent bar.002",
+    "file": "detail078.stl",
+    "role": "detail",
+    "faces": 236,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -37.38999938964844,
+        -31.089492797851562,
+        33.68593978881836
+      ],
+      [
+        -36.80999755859375,
+        -23.469337463378906,
+        34.81505584716797
+      ]
+    ]
+  },
+  {
+    "name": "Hood vent bar.003",
+    "file": "detail079.stl",
+    "role": "detail",
+    "faces": 236,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -35.94000244140625,
+        -31.097820281982422,
+        33.572566986083984
+      ],
+      [
+        -35.36000061035156,
+        -23.469587326049805,
+        34.76360321044922
+      ]
+    ]
+  },
+  {
+    "name": "Hood vent bar.004",
+    "file": "detail080.stl",
+    "role": "detail",
+    "faces": 236,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -34.4900016784668,
+        -31.10528564453125,
+        33.46665573120117
+      ],
+      [
+        -33.90999984741211,
+        -23.469890594482422,
+        34.71305847167969
+      ]
+    ]
+  },
+  {
+    "name": "Rear deck cooling vent",
+    "file": "detail081.stl",
+    "role": "detail",
+    "faces": 296,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        75.5999984741211,
+        -13.31195068359375,
+        33.218929290771484
+      ],
+      [
+        76.4000015258789,
+        -3.289780378341675,
+        34.259483337402344
+      ]
+    ]
+  },
+  {
+    "name": "Rear deck cooling vent.001",
+    "file": "detail082.stl",
+    "role": "detail",
+    "faces": 296,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        77.19999694824219,
+        -13.311796188354492,
+        32.9240608215332
+      ],
+      [
+        78.0,
+        -3.289774179458618,
+        33.9637565612793
+      ]
+    ]
+  },
+  {
+    "name": "Rear deck cooling vent.002",
+    "file": "detail083.stl",
+    "role": "detail",
+    "faces": 296,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        78.79999542236328,
+        -13.31177043914795,
+        32.626441955566406
+      ],
+      [
+        79.5999984741211,
+        -3.2897660732269287,
+        33.66501235961914
+      ]
+    ]
+  },
+  {
+    "name": "Rear deck cooling vent.003",
+    "file": "detail084.stl",
+    "role": "detail",
+    "faces": 296,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        80.4000015258789,
+        -13.311662673950195,
+        32.31623077392578
+      ],
+      [
+        81.20000457763672,
+        -3.289762020111084,
+        33.35383224487305
+      ]
+    ]
+  },
+  {
+    "name": "Rear deck cooling vent.004",
+    "file": "detail085.stl",
+    "role": "detail",
+    "faces": 296,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        82.0,
+        -13.311574935913086,
+        31.998083114624023
+      ],
+      [
+        82.80000305175781,
+        -3.2897539138793945,
+        33.03451156616211
+      ]
+    ]
+  },
+  {
+    "name": "Rear deck cooling vent.005",
+    "file": "detail086.stl",
+    "role": "detail",
+    "faces": 296,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        83.5999984741211,
+        -13.31151294708252,
+        31.669212341308594
+      ],
+      [
+        84.4000015258789,
+        -3.2897517681121826,
+        32.70454025268555
+      ]
+    ]
+  },
+  {
+    "name": "Left/right divided front windshield.001",
+    "file": "detail087.stl",
+    "role": "detail",
+    "faces": 2444,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -21.33856773376465,
+        1.100000023841858,
+        35.20000076293945
+      ],
+      [
+        4.605820178985596,
+        18.175365447998047,
+        43.60689163208008
+      ]
+    ]
+  },
+  {
+    "name": "Wraparound side window.001",
+    "file": "detail088.stl",
+    "role": "detail",
+    "faces": 2216,
+    "initial_boundary": 0,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -5.528945446014404,
+        12.002226829528809,
+        36.0
+      ],
+      [
+        28.52106285095215,
+        25.079708099365234,
+        44.740760803222656
+      ]
+    ]
+  },
+  {
+    "name": "Front brake louver.003",
+    "file": "detail089.stl",
+    "role": "detail",
+    "faces": 416,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -111.00183868408203,
+        32.196231842041016,
+        8.165035247802734
+      ],
+      [
+        -105.01192474365234,
+        36.64384841918945,
+        18.274471282958984
+      ]
+    ]
+  },
+  {
+    "name": "Front brake louver.004",
+    "file": "detail090.stl",
+    "role": "detail",
+    "faces": 416,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -106.58687591552734,
+        35.016624450683594,
+        9.108162879943848
+      ],
+      [
+        -100.63387298583984,
+        38.20750427246094,
+        19.16205406188965
+      ]
+    ]
+  },
+  {
+    "name": "Front brake louver.005",
+    "file": "detail091.stl",
+    "role": "detail",
+    "faces": 416,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -102.17874908447266,
+        36.70341491699219,
+        10.034252166748047
+      ],
+      [
+        -96.2174301147461,
+        39.13115310668945,
+        20.05849838256836
+      ]
+    ]
+  },
+  {
+    "name": "Hood vent bar.005",
+    "file": "detail092.stl",
+    "role": "detail",
+    "faces": 236,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -40.290000915527344,
+        23.468547821044922,
+        33.937103271484375
+      ],
+      [
+        -39.709999084472656,
+        31.072668075561523,
+        34.93587112426758
+      ]
+    ]
+  },
+  {
+    "name": "Hood vent bar.006",
+    "file": "detail093.stl",
+    "role": "detail",
+    "faces": 236,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -38.84000015258789,
+        23.46914291381836,
+        33.806907653808594
+      ],
+      [
+        -38.2599983215332,
+        31.082284927368164,
+        34.872772216796875
+      ]
+    ]
+  },
+  {
+    "name": "Hood vent bar.007",
+    "file": "detail094.stl",
+    "role": "detail",
+    "faces": 236,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -37.38999938964844,
+        23.469594955444336,
+        33.685020446777344
+      ],
+      [
+        -36.80999755859375,
+        31.089460372924805,
+        34.81503677368164
+      ]
+    ]
+  },
+  {
+    "name": "Hood vent bar.008",
+    "file": "detail095.stl",
+    "role": "detail",
+    "faces": 236,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -35.94000244140625,
+        23.469831466674805,
+        33.57071304321289
+      ],
+      [
+        -35.36000061035156,
+        31.097957611083984,
+        34.76359939575195
+      ]
+    ]
+  },
+  {
+    "name": "Hood vent bar.009",
+    "file": "detail096.stl",
+    "role": "detail",
+    "faces": 236,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        -34.4900016784668,
+        23.469907760620117,
+        33.4663200378418
+      ],
+      [
+        -33.90999984741211,
+        31.105318069458008,
+        34.713050842285156
+      ]
+    ]
+  },
+  {
+    "name": "Rear deck cooling vent.006",
+    "file": "detail097.stl",
+    "role": "detail",
+    "faces": 296,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        75.5999984741211,
+        3.289776086807251,
+        33.21897888183594
+      ],
+      [
+        76.4000015258789,
+        13.311952590942383,
+        34.25947952270508
+      ]
+    ]
+  },
+  {
+    "name": "Rear deck cooling vent.007",
+    "file": "detail098.stl",
+    "role": "detail",
+    "faces": 296,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        77.19999694824219,
+        3.289778232574463,
+        32.924293518066406
+      ],
+      [
+        78.0,
+        13.311952590942383,
+        33.9637451171875
+      ]
+    ]
+  },
+  {
+    "name": "Rear deck cooling vent.008",
+    "file": "detail099.stl",
+    "role": "detail",
+    "faces": 296,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        78.79999542236328,
+        3.2897679805755615,
+        32.62664794921875
+      ],
+      [
+        79.5999984741211,
+        13.311784744262695,
+        33.66500473022461
+      ]
+    ]
+  },
+  {
+    "name": "Rear deck cooling vent.009",
+    "file": "detail100.stl",
+    "role": "detail",
+    "faces": 296,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        80.4000015258789,
+        3.2897701263427734,
+        32.316410064697266
+      ],
+      [
+        81.20000457763672,
+        13.311765670776367,
+        33.353816986083984
+      ]
+    ]
+  },
+  {
+    "name": "Rear deck cooling vent.010",
+    "file": "detail101.stl",
+    "role": "detail",
+    "faces": 296,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        82.0,
+        3.289760112762451,
+        31.998231887817383
+      ],
+      [
+        82.80000305175781,
+        13.311705589294434,
+        33.03449630737305
+      ]
+    ]
+  },
+  {
+    "name": "Rear deck cooling vent.011",
+    "file": "detail102.stl",
+    "role": "detail",
+    "faces": 296,
+    "initial_boundary": 20,
+    "nonmanifold": 0,
+    "bounds": [
+      [
+        83.5999984741211,
+        3.2897558212280273,
+        31.669340133666992
+      ],
+      [
+        84.4000015258789,
+        13.311574935913086,
+        32.704532623291016
+      ]
+    ]
+  }
+]
