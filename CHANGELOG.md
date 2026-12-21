@@ -1,5 +1,9 @@
 # Change record
 
+## V29 · flat shell lands and smaller snap rims
+
+Specs 01, 02, 09 and 14–18. Bed contact increases from 2953.6 to 4118.9 mm². Selected a 19.5 mm rim flange and 1.15 mm side setback. V28 chassis and axles unchanged. [Print list](cad/flat29/PRINT.md) · [Assembly checks](evidence/v29-fit.txt) · [Wheel checks](evidence/v29-wheels.txt) · [Preview](evidence/Batmobile-V29-preview.jpg). No sampled drop-path interference. Physical print, support removal, snap fit and powered travel remain untested.
+
 ## V27 and V28 · equal wheels and inset floor
 
 Combined release. Specs 01–03, 09–18 and 20–24. Reuse four identical rear wheel assemblies. Front and rear tracks 68 and 78 are packaging choices. Raise front gear group and motor 5.125. Change front shaft to 82. Both body and chassis land on Z3. Maintain the same insert locations.

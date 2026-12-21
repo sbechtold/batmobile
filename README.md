@@ -1,10 +1,10 @@
 # 1989 Batmobile · motorized print project
 
-The **V28 shell and flush chassis** use four existing rear wheel sets, the original compound drive and V23 keyed interfaces. Start with [printing and assembly](cad/flush28/PRINT.md) and [generation](cad/flush28/README.md). The V26 shell and older chassis are parent files only.
+The **V29 shell and wheels** fit the unchanged V28 flush chassis, drive and shafts. Start with [printing and assembly](cad/flat29/PRINT.md) and [generation](cad/flat29/README.md). Earlier wheels are a separate matched set.
 
 [25 active specs and one retired](specs/README.md) · [Change history](CHANGELOG.md) · [Fit instructions](cad/matched23/README.txt) · [Update rules](AGENTS.md)
 
-![V28 shell, equal wheels, underside and drivetrain](evidence/Batmobile-V28-preview.jpg)
+![V29 shell, wheel detail and underside](evidence/Batmobile-V29-preview.jpg)
 
 ## Resume from a fresh clone
 
@@ -18,14 +18,14 @@ python3.12 tools/verify.py
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-sh cad/flush28/rebuild.sh
+sh cad/flat29/rebuild.sh
 ```
 
-On Windows use `py -3.12` and activate with `.venv\Scripts\Activate.ps1`. The current build also uses ImageMagick for the preview and sha256sum. Use a fresh build directory. The older tools/rebuild.py jobs rebuild parent parts. The complete package is build/m28/Batmobile-V28-complete.zip.
+On Windows use `py -3.12` and activate with `.venv\Scripts\Activate.ps1`. The current build also uses ImageMagick for the preview and sha256sum. Use a fresh build directory. The older tools/rebuild.py jobs rebuild parent parts. The complete package is build/m29/Batmobile-V29-complete.zip.
 
 ## What to print
 
-Use the [V28 quantities and fit instructions](cad/flush28/PRINT.md). The rear tire and keyed rim are common to both axles. Print one 82 mm front and one 92 mm rear shaft in the selected fit. Print the V28 plate and body as a pair.
+Use the [V29 quantities and fit instructions](cad/flat29/PRINT.md). The V29 tire and keyed rim are common to both axles. Print one 82 mm front and one 92 mm rear shaft in the selected fit. Print the V28 plate and V29 body as a pair.
 
 ## Assembly checks
 
@@ -45,4 +45,4 @@ Use the [V28 quantities and fit instructions](cad/flush28/PRINT.md). The rear ti
 
 ## Keep the next handoff current
 
-Read [AGENTS.md](AGENTS.md) before changing a part. Update its spec and any affected interfaces, source, inputs, print files and change log in the same revision. Run the affected job without `--check` for intentional geometry changes. Review the output before promoting it to the baseline. Update evidence/v28.sha256 for V28, evidence/v26.sha256 for V26, evidence/v25.sha256 for V25, evidence/v24.sha256 for V24 or the parent hash in the rebuild script for V22 if the shell changed, then run the checks again. Use `python tools/verify.py --write` after reviewing source and print changes. Commit and push, then verify the remote branch and share the GitHub commit link.
+Read [AGENTS.md](AGENTS.md) before changing a part. Update its spec and any affected interfaces, source, inputs, print files and change log in the same revision. Run the affected job without `--check` for intentional geometry changes. Review the output before promoting it to the baseline. Update evidence/v29.sha256 for V29, evidence/v28.sha256 for V28, evidence/v26.sha256 for V26, evidence/v25.sha256 for V25, evidence/v24.sha256 for V24 or the parent hash in the rebuild script for V22 if the shell changed, then run the checks again. Use `python tools/verify.py --write` after reviewing source and print changes. Commit and push, then verify the remote branch and share the GitHub commit link.

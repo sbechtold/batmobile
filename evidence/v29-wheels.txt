@@ -1,0 +1,4 @@
+rim OD, width, volume 19.5 16.0 3799.390773249701
+tire OD, width, volume 30.25 16.0 7010.385917120487
+Overlap beyond rigid barrel mm3 2.0287709866648456
+Six keys clear. TPU preload 0.10 radial, including blend into end tapers.

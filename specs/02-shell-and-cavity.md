@@ -1,10 +1,16 @@
 # 02 · Shell and cavity
 
-## V28 current design
+## V29 current design
+
+Flat contact lands extend below the fenders and along the sides. Set the bottom edge in by 1.15 along the sides over a 5.45 rise. Preserve axle slots, insert pilots, seating ledge, cavity and inlet relief.
+
+[Generator and tests](../cad/flat29/README.md)
+
+## V28 history
 
 Use the V28 perimeter frame and matching recessed plate. Open 7.3 wide slots from below. Preserve all four insert locations. The V26 skin is locally lifted to clear the front drive.
 
-[Current CAD and tests](../cad/flush28/README.md)
+[V28 CAD and tests](../cad/flush28/README.md)
 
 ## Earlier design and retained details
 

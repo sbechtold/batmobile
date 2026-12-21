@@ -1,10 +1,16 @@
 # 14 · Cross fit and calibration
 
-## V28 current design
+## V29 current design
+
+Keep 4.86 span and 1.85 slot width in the new rim, with a 0.30 deep lead-in at both ends. Use the same 16 mm test socket.
+
+[Generator and tests](../cad/flat29/README.md)
+
+## V28 history
 
 Use the 16 mm socket for all wheels and the short gear gauge for the front. Select one variant per shaft. The 12 mm socket is historical.
 
-[Current CAD and tests](../cad/flush28/README.md)
+[V28 CAD and tests](../cad/flush28/README.md)
 
 ## Earlier design and retained details
 

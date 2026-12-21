@@ -1,10 +1,16 @@
 # 16 · Rear rim
 
-## V28 current design
+## V29 current design
+
+Four identical PETG rims with 19.50 flange OD, 18.10 barrel OD, width 16, six torque keys, seven vents and a V23 cross. Fit only the matching V29 TPU tire.
+
+[Generator and tests](../cad/flat29/README.md)
+
+## V28 history
 
 Print four copies of the existing V23 rear rim, two per axle. Keep the 24.30 flange, 22.60 barrel, 16 width and common cross socket.
 
-[Current CAD and tests](../cad/flush28/README.md)
+[V28 CAD and tests](../cad/flush28/README.md)
 
 ## Earlier design and retained details
 

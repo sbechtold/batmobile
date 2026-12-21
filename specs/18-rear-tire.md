@@ -1,10 +1,16 @@
 # 18 · Rear tire
 
-## V28 current design
+## V29 current design
+
+Four TPU tires, OD 30.25 and width 16. Radius difference from flange to tread 5.375. Barrel seat ID 17.90, six pockets and flexible end beads. Test one pair for snap force and retention before completing the set.
+
+[Generator and tests](../cad/flat29/README.md)
+
+## V28 history
 
 Four copies of the original rear tire at OD 30.25 and width 16. Centers at Y ±34 in front and ±39 at rear.
 
-[Current CAD and tests](../cad/flush28/README.md)
+[V28 CAD and tests](../cad/flush28/README.md)
 
 ## Earlier design and retained details
 

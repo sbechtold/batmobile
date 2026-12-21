@@ -1,0 +1,52 @@
+shell.stl faces 1893090 open/nonmanifold edges 0 regions 1
+(-117.94667053222656, 116.84172058105469, -46.756412506103516, 46.74586486816406, 3.0, 56.114830017089844)
+axle 0
+wheel 0
+axle 0
+wheel 0
+chassis.stl faces 40528 open/nonmanifold edges 0 regions 1
+chassis drop 0
+motor-strap-1-assembly.stl 0
+against chassis 0
+motor-strap-0-assembly.stl 0
+against chassis 0
+opposite clip 0
+clip against chassis 0
+battery-strap-1-assembly.stl 0
+against chassis 0
+battery-strap-0-assembly.stl 0
+against chassis 0
+motor-pinion-visual.stl 0
+against chassis 0
+motor-hub-visual.stl 0
+against chassis 0
+motor-flange-visual.stl 0
+against chassis 0
+motor-can-visual.stl 0
+against chassis 0
+front-drive-one-piece-cover-v8-flange-relief-assembly.stl 0
+against chassis 0
+front-drive-compound-gear-test-assembly.stl 0
+against chassis 0
+front-axle-bicone-gear-v8-tight-assembly.stl 0
+against chassis 0
+battery envelope 0
+switch envelope 0
+Seat and pilot verified -95 -23
+Seat and pilot verified -95 23
+Seat and pilot verified 91 -23
+Seat and pilot verified 91 23
+rim.stl faces 18392 open/nonmanifold edges 0 regions 1
+tire.stl faces 17780 open/nonmanifold edges 0 regions 1
+Batmobile-V29-shell.stl faces 1893090 open/nonmanifold edges 0 regions 1
+Batmobile-V28-chassis.stl faces 40528 open/nonmanifold edges 0 regions 1
+axles/A-front-82mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+axles/A-rear-92mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+axles/B-front-82mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+axles/B-rear-92mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+axles/C-front-82mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+axles/C-rear-92mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+axles/D-front-82mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+axles/D-rear-92mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+../m28/Batmobile-V28-shell.stl bed area mm2 2953.6 bed extent mm [204.  82.   0.]
+Batmobile-V29-shell.stl bed area mm2 4118.9 bed extent mm [220.15000153  86.59999847   0.        ]
