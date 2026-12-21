@@ -11,6 +11,9 @@ python "$P/profiles.py"
 python "$P/outlines.py"
 sha256sum -c evidence/v36.sha256
 sh "$P/sheet.sh"
+python cad/coarse/roll.py
+python cad/coarse/check.py
+python cad/coarse/shell.py
 python cad/split/check.py
 python cad/split/shell.py
 python "$P/package.py"

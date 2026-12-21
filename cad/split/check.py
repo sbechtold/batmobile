@@ -8,10 +8,10 @@ def side(x,y,z,r,h):
     return pin(x,y,z,r,h,(0,1,0))
 plate=read(OUT/'chassis.step')
 cap=read(OUT/'bearing-cap-x4.step').translate((0,0,-WIDTH/2)).rotate((0,0,0),(1,0,0),-90)
-compound=read('print/pinion/compound-gear-10T.step').translate((0,0,3))
+compound=read('print/coarse/compound-5T.step').translate((0,0,3))
 cover=read('cad/rev7/cleanup-v10/front-drive-one-piece-cover-v8-flange-relief.step').translate((0,0,3))
 print('Cover',cover.Center())
-gear=read('print/hex-b/front-bicone-x1.step').rotate((0,0,0),(1,0,0),90).translate((-72.12,5.698390243295,13))
+gear=read('print/coarse/bi-cone-9T.step').rotate((0,0,0),(1,0,0),90).translate((-72.12,5.698390243295,13))
 clear(gear,plate,'gear')
 clear(compound,plate,'compound')
 clear(cover,plate,'cover')
@@ -22,7 +22,7 @@ for x,z,cy,pad,L in stations:
         clear(gear,shaft,'gear fit')
         clear(shaft,pin(x,LOCK,z+1,1,3),'M2x3 tip')
         clear(gear,pin(x,LOCK,z+1,.82,3.4),'gear pilot')
-        for a,b,r,R in [(-2.82146,-1.80161,3.85,6.01),(-1.80161,.89839,6.01,4.21)]:
+        for a,b,r,R in [(-2.75161,-1.65161,4.46,6.29),(-1.65161,.89839,6.29,4.09)]:
             clear(plate,cq.Solid.makeCone(r,R,b-a,(x,a,z),(0,1,0)),'tooth sweep')
         clear(plate,side(x,.898,z,4.36,4.81),'hub sweep')
     clear(plate,shaft,'shaft')

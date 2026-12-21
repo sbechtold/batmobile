@@ -1,5 +1,11 @@
 # 22 · Compound drive
 
+## Matched coarse gears
+
+5T bevel and unchanged 11T motor spur. Axial bevel width 1.75, maximum tip circle 7.70. Pair with 9T axle gear only. Overall reduction remains 1.65:1. [Print and test](../print/coarse/GEARS.md) · [Validation](../cad/coarse/README.md)
+
+Earlier gear versions follow for reference.
+
 ## Extended compound bevel
 
 Use the 10T extended pinion, 7.40 mm maximum diameter and 1.75 mm axial face. The original 11T motor spur and shaft are retained. [Checks](../cad/pinion/README.md) · [Print and test](../print/split/PRINT.md)

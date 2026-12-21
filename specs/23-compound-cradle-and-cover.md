@@ -1,5 +1,11 @@
 # 23 · Compound cradle and cover
 
+## Matched coarse gears
+
+Retain split plate, cover and screws. At nominal centers the new pinion sweep clears the plate by 0.79 and cover by 0.92. The 9T sweep clears the cover by 0.35. [Print and test](../print/coarse/GEARS.md) · [Validation](../cad/coarse/README.md)
+
+Earlier gear versions follow for reference.
+
 ## Extended compound bevel
 
 Retain cradle, bottom pocket and cover. The new bevel sweep clears the plate by 0.87 mm and cover by 0.92 mm minimum at nominal centers. [Checks](../cad/pinion/README.md) · [Print and test](../print/split/PRINT.md)

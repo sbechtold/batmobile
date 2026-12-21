@@ -1,5 +1,11 @@
 # 24 · Front bi-cone gear
 
+## Matched coarse gears
+
+9T bi-cone with 12.56 maximum tip circle, 8.45 overall width, unchanged 4.30 Hex B opening and M2×3 side locator. Mate only with the 5T pinion. [Print and test](../print/coarse/GEARS.md) · [Validation](../cad/coarse/README.md)
+
+Earlier gear versions follow for reference.
+
 ## Extended compound bevel
 
 Keep the 18T bi-cone and the M2×3 shaft locator. Pair with the extended compound pinion. Check engagement at both limits of axle play. [Checks](../cad/pinion/README.md) · [Print and test](../print/split/PRINT.md)

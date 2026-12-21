@@ -1,0 +1,43 @@
+bounds (-6.523604393005371, 6.731657028198242, -6.693820476531982, 6.693820476531982, -2.436540830056034e-16, 19.469999313354492) bad edges 0 regions 1
+bounds (-6.066014289855957, 6.28000020980835, -6.256102561950684, 6.256102561950684, -6.938893903907228e-17, 8.449999809265137) bad edges 0 regions 1
+Spur and journal unchanged
+plate 3.65 minimum distance 1.4622108950124517 overlap 0.0
+cover 3.65 minimum distance 1.769999999999996 overlap 0.0
+plate 4.55 minimum distance 0.7896658277634936 overlap 0.0
+cover 4.55 minimum distance 0.9200000000000159 overlap 0.0
+ring plate 2.05 -0.2 0.8021084576210089 0.0
+ring cover 2.05 -0.2 0.34890639547732244 0.0
+ring plate 2.05 0 0.6332647328823042 0.0
+ring cover 2.05 0 0.34890639547732244 0.0
+ring plate 2.05 0.2 0.46532252862396833 0.0
+ring cover 2.05 0.2 0.34890639547732244 0.0
+ring plate 3.15 -0.2 0.6655395245827281 0.0
+ring cover 3.15 -0.2 0.34890639547732244 0.0
+ring plate 3.15 0 0.534892873273379 0.0
+ring cover 3.15 0 0.34890639547732244 0.0
+ring plate 3.15 0.2 0.4042462219640332 0.0
+ring cover 3.15 0.2 0.34890639547732244 0.0
+Cover Vector: (-57.83295921106741, -5.576208403837651, 16.50000000000001)
+front-axle-76-x1 -13.2 cap, pilots, rotation and drop pass
+front-axle-76-x1 13.2 cap, pilots, rotation and drop pass
+rear-axle-86-x1 -15 cap, pilots, rotation and drop pass
+rear-axle-86-x1 15 cap, pilots, rotation and drop pass
+Axial shift -0.2 output offset 0 intersections 0 /144
+Axial shift -0.2 output offset -6 intersections 144 /144
+Axial shift -0.2 output offset 6 intersections 144 /144
+Axial shift -0.1 output offset 0 intersections 0 /144
+Axial shift -0.1 output offset -6 intersections 144 /144
+Axial shift -0.1 output offset 6 intersections 144 /144
+Axial shift 0 output offset 0 intersections 0 /144
+Axial shift 0 output offset -6 intersections 144 /144
+Axial shift 0 output offset 6 intersections 144 /144
+Axial shift 0.1 output offset 0 intersections 0 /144
+Axial shift 0.1 output offset -6 intersections 144 /144
+Axial shift 0.1 output offset 6 intersections 144 /144
+Axial shift 0.2 output offset 0 intersections 0 /144
+Axial shift 0.2 output offset -6 intersections 144 /144
+Axial shift 0.2 output offset 6 intersections 144 /144
+pinion 0 V36 shell drop hits 0
+bi-cone -0.2 V36 shell drop hits 0
+bi-cone 0 V36 shell drop hits 0
+bi-cone 0.2 V36 shell drop hits 0

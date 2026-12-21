@@ -1,5 +1,9 @@
 # Change record
 
+## Coarse 5T and 9T bevels
+
+Replaced both bevels together. Retain the motor spur, reduction, split chassis, axle, locator and cover. [Validation](evidence/coarse.txt) includes STEP, STL, cover, plate, V36 shell drop and 720 synchronized mesh samples. Matched gear, split and full archives carry the revised instructions. Physical print, torque and running quality remain unverified.
+
 ## V49 · V36-inspired rear quarters
 
 [Build and comparison](cad/study49/README.md) · [Checks](evidence/v49-rear.txt). Specs 07 and 08. Replaced the visible rear wings and shoulders using the V36 membrane construction and supplied photo. Reviewed the rear, profile and oblique views. Retained the center deck and separate lower hardware. Exterior study with overlapping surfaces, some local seams, no production release or mechanical fit validation.
