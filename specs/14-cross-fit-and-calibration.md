@@ -1,5 +1,11 @@
 # 14 · Hex fit and calibration
 
+## V95 rear drive
+
+Use the 30 × 40 rear test section with actual driven shaft and two caps. Check both limits of axial play. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)
+
+Earlier configurations follow for reference.
+
 ## Split bearing production update
 
 Retain B interfaces at the wheels and gear. Trial-fit the actual cap and journal with two M2×8 screws on the test seat. Check 0.20 nominal radial clearance and 0.40 total lateral play. [Print instructions](../print/split/PRINT.md) · [Rebuild](../cad/split/README.md)

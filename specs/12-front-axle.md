@@ -1,5 +1,11 @@
 # 12 · Front axle
 
+## V95 rear drive
+
+Passive B shaft length 76 without locator pocket. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)
+
+Earlier configurations follow for reference.
+
 ## Split bearing production update
 
 76 long. Round 3.60 journals, 5.60 wide at ±13.2 from center. A 2.25 diameter blind seat 1.10 deep on the upper flat sits 3.84839 toward the hub from center. Fit gear before lowering into the saddles. [Print instructions](../print/split/PRINT.md) · [Rebuild](../cad/split/README.md)

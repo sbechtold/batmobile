@@ -1,5 +1,11 @@
 # 26 · Slide switch and wiring
 
+## V95 rear drive
+
+Transverse underside slider X −61, pilots Y ±7.5, slot 6.4 × 11.2. Confirm switch and lead routing. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)
+
+Earlier configurations follow for reference.
+
 ## Design and interfaces
 
 Bottom access at X80 Y0. Switch plate about 20 × 6 with holes about 15 apart. Slider opening 11.2 × 6.4. Platform top Z6.5, pilots diameter 1.65 at X72.5 and 87.5. Direct-thread M2 into plastic, no inserts. Hardware tabs and actuator travel are provisional.

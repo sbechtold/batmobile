@@ -1,5 +1,9 @@
 # Change record
 
+## V95 · Rear drive and flush V91 cavity
+
+Switched drive to the rear and moved switch and battery forward. New axle pair, motor supports and thrust stop. Retained V91 exterior and wheel wells. Enlarged the 10T bevel OD to 8.10. Verified shell topology, nominal rotation, four body seats, installation grid and 1,800 travel samples plus 6,480 centered steps. Bearing displacement can exceed the 0.19 wheel margin. Test rear section, switch, wiring, pinion and loaded wheel rotation before power. [Measurements](cad/rwd95/CLEARANCE.md) · [Run log](evidence/v95-rwd.txt)
+
 ## V94 · Rear-drive layout
 
 Tested a rotated drive under V91 with the battery and switch forward. Smallest sampled budget over the moved motor hardware is 3.79 mm. Plate, shaft seat, wiring and actual shell fit are unresolved. Production remains unchanged. [Measurements](evidence/v94-layout.txt) · [Study](cad/layout94/README.md)

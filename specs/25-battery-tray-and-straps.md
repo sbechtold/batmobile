@@ -1,5 +1,11 @@
 # 25 · Battery tray and straps
 
+## V95 rear drive
+
+Body 51 × 26 × 17 centered X −27.24. Strap centers −43.24 and −11.24. Verify terminals. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)
+
+Earlier configurations follow for reference.
+
 ## Direct M2 chassis update
 
 The [revised plate](../cad/direct-m2/build.py) uses eight blind 1.65 mm diameter pilots, 4.6 mm deep, at the existing motor and battery centers. Use M2×6 through 3 mm feet for 3 mm engagement. Check printed grip by hand. The body screw counterbores and shell inserts remain unchanged.

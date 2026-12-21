@@ -1,0 +1,3 @@
+# V95 • Rear drive
+
+Base [063011e](https://github.com/sbechtold/batmobile/commit/063011eca7b02746b289cb959e670cfd5d86777d) plus the V95 scripts in cad/rwd95. For the archived scripts, copy Source/*.py, Source/*.sh and the three root Markdown guides into cad/rwd95 in that checkout. Copy Checks.txt to evidence/v95-rwd.txt. Use the existing repository inputs, including the V91 proof built per cad/study91. Run sh cad/rwd95/run.sh from repository root with clean build directories for 92, 94 and 95. Requires CadQuery 2.7, NumPy, SciPy, manifold3d 4, VTK, Blender 4.3 and ImageMagick. See PRINT.md for hardware and sequencing, DRIVE.md for calibration and CLEARANCE.md for test limits. The archive log records original validation. Review fresh stdout for a rebuild.

@@ -1,5 +1,11 @@
 # 01 · Assembly and datums
 
+## V95 rear drive
+
+Rear drive. Front −72.12 at Z13, rear 66.88 at Z15.125, underside Z3. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)
+
+Earlier configurations follow for reference.
+
 ## V39 exterior study
 
 Review envelope only. Overall length about 226 mm including the fin tips. Wheelbase 139 mm. Stock drive supports interfere with the new throat. Defer chassis and drivetrain until approval.

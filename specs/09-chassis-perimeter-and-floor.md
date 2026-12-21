@@ -1,5 +1,11 @@
 # 09 · Chassis perimeter and floor
 
+## V95 rear drive
+
+V95 3.5 thick plate, Z3 to 6.5. Rear center trimmed to X91.25, shoulders to 94.45. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)
+
+Earlier configurations follow for reference.
+
 ## Current compound mount
 
 Use print/snap/chassis.stl. Preserve the perimeter and body seats. The headed locator has a 7.20 mm radius floor relief with 2.80 mm remaining deck. [Rebuild and checks](../cad/snap/README.md) · [Test first](../print/snap/SNAP.md)

@@ -1,5 +1,7 @@
 # Component specifications
 
+[V95 rear drive](../cad/rwd95/PRINT.md) supersedes front-drive specifications for this build. Component IDs stay fixed, including 24 for the 18T now on the rear axle.
+
 All dimensions are in millimeters. The V36 baseline uses a V36 shell and flush split bearing plate, Hex B rims, V30 front and V29 rear tires and 4.00/4.30 mm Hex B interfaces. Earlier scripts document how features were built. Follow the current parts list in the [project guide](../README.md).
 
 - [01 · Assembly and datums](01-assembly-and-datums.md)

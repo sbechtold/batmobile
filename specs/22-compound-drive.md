@@ -1,5 +1,11 @@
 # 22 · Compound drive
 
+## V95 rear drive
+
+Use V95 10T max OD 8.10 with unchanged 11T spur. Compound Y4.80161 Z15.125. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)
+
+Earlier configurations follow for reference.
+
 ## Current compound mount
 
 Keep the 11T spur and wide-tip bevel pair. Drop the shaft into the open saddles. Thrust faces allow 0.50 mm total side play. [Rebuild and checks](../cad/snap/README.md) · [Test first](../print/snap/SNAP.md)

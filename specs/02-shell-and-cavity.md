@@ -1,5 +1,11 @@
 # 02 · Shell and cavity
 
+## V95 rear drive
+
+V91 exterior with mirrored pockets for rear drive. Seat Z6.5, perimeter allowance 0.28. Preserve original wheel wells. Check loaded tire clearance. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)
+
+Earlier configurations follow for reference.
+
 ## V94 · Rear-drive feasibility only
 
 Keep V91 fixed. Use the existing axle stations and a transverse switch just behind the front axle. Check the new motor bridge below the cockpit and battery straps below the hood. Measure to the exterior separately from final cavity and wall checks. [Study](../cad/layout94/README.md)

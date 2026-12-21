@@ -1,5 +1,13 @@
 # 1989 Batmobile · motorized print project
 
+## V95 • Current rear-drive first article
+
+[Print and hardware](cad/rwd95/PRINT.md) · [Test section](cad/rwd95/DRIVE.md) · [Clearances](cad/rwd95/CLEARANCE.md) · [Rebuild](cad/rwd95/README.md) · [Evidence](evidence/v95-rwd.txt)
+
+Use the revised V91 cavity, V95 chassis, shafts and compound with the wide 18T rear gear, snap cover, split caps and B wheels. Check wheel rub under load before power.
+
+## Earlier studies and front-drive history
+
 [V94 rear-drive layout](cad/layout94/README.md) · Feasibility only.
 
 [V93 Option C profile comparison](cad/study93/README.md) · Preview only. V91 remains the exterior baseline.
@@ -96,13 +104,13 @@
 
 [H2D four-wheel plate](print/h2d/All-4-Wheels.3mf) · [Aligned STL pairs](print/h2d/Aligned-STLs.zip) · [Two-material setup and test](print/h2d/PRINT.md) · [Preview](print/h2d/plate.jpg)
 
-Use **V36 shell and split bearing chassis with direct M2 strap pilots**, two 26 mm front tires, two 30.25 mm rear tires and four common 19.5 mm rims. [Print guide](cad/wing36/PRINT.md) · [Rebuild](cad/wing36/README.md).
+Historical front drive used **V36 shell and split bearing chassis with direct M2 strap pilots**, two 26 mm front tires, two 30.25 mm rear tires and four common 19.5 mm rims. [Print guide](cad/wing36/PRINT.md) · [Rebuild](cad/wing36/README.md).
 
 [25 active specs and one retired](specs/README.md) · [Change history](CHANGELOG.md) · [Fit instructions](print/split/PRINT.md) · [Update rules](AGENTS.md)
 
 ![V36 side profile and assembly](evidence/Batmobile-V36-preview.jpg)
 
-## Resume from a fresh clone
+## V36 history • Resume from a fresh clone
 
 For the shell and all jobs install Blender 4.3.2 with the blender executable on PATH. Use Python 3.12 (tested on Linux with 3.12.16). Run commands from the repository root. The integrity check uses the standard library. The generators require the pinned CAD environment. Allow several GB of RAM and at least 1 GB of working disk beyond the Python installation.
 
@@ -119,13 +127,13 @@ sh cad/wing36/rebuild.sh
 
 On Windows use `py -3.12` and activate with `.venv\Scripts\Activate.ps1`. The current build also uses g++ with OpenMP, Inkscape and ImageMagick for the preview and sha256sum. Use a fresh build directory. The older tools/rebuild.py jobs rebuild parent parts. The complete package is build/m36/Batmobile-V36-complete.zip.
 
-## What to print
+## V36 historical print list
 
 For the new compound supports, [download the snap mount kit](print/Batmobile-Snap-Mount.zip) and [test the 36 mm section first](print/snap/SNAP.md). Use one [two-hook cover](print/snap/compound-cover-x1.stl) and two outer M2×6 screws. [CAD and checks](cad/snap/README.md)
 
 Use the [split axle kit](print/Batmobile-Split-Axles.zip) and [assembly guide](print/split/PRINT.md). The [chassis](print/snap/chassis.stl) takes four removable caps and two grooved shafts. Test one cap and shaft on the small sample first. Keep the Hex B rims and M2×3 set screw. Install the [matched 10T and 18T gears](print/Batmobile-Matched-Gears.zip) together. [Gear instructions](print/wide10/GEARS.md) · [CAD and validation](cad/wide10/README.md). The previous plate and Hex B kit are historical inputs. [Drive rebuild](cad/split/README.md) · [Full print list](cad/wing36/PRINT.md).
 
-## Assembly checks
+## V36 historical assembly checks
 
 1. With power disconnected, align the gear screw with the front axle hole and lower both axles into the split mounts. Seat the caps and check free rotation. Follow the [assembly guide](print/split/PRINT.md).
 2. Fit the compound gear and one-piece cover. Mount tires and rims. Check both front wheels turn together.

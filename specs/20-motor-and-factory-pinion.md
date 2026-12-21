@@ -1,5 +1,11 @@
 # 20 · Motor and factory pinion
 
+## V95 rear drive
+
+Motor points aft along +X at Y −3 Z24.125. Verify actual factory pinion. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)
+
+Earlier configurations follow for reference.
+
 ## Current compound mount
 
 Fit the motor after both hooks engage. At nominal centers the pinion clears the caps by 0.55 mm and the flange by 0.60 mm. Check both with the motor secured. [Rebuild and checks](../cad/snap/README.md) · [Test first](../print/snap/SNAP.md)

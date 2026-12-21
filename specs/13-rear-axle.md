@@ -1,5 +1,11 @@
 # 13 · Rear axle
 
+## V95 rear drive
+
+Driven B shaft length 86 with Ø2.25 × 1.10 deep locator pocket Y −3.848. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)
+
+Earlier configurations follow for reference.
+
 ## Split bearing production update
 
 86 long. Round 3.60 journals, 5.60 wide at ±15.00 from center. Keep 78 track and recessed wheel screws. [Print instructions](../print/split/PRINT.md) · [Rebuild](../cad/split/README.md)

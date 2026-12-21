@@ -1,5 +1,11 @@
 # 24 · Front bi-cone gear
 
+## V95 rear drive
+
+Move wide10 18T to rear axle, hub toward negative Y, headless M2×3 locator. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)
+
+Earlier configurations follow for reference.
+
 ## Current compound mount
 
 Use a recessed M2×3 set screw or a fully seated M2×3 with head up to Ø4 × 2 on the snap plate. Check free rotation through the full side travel. [Rebuild and checks](../cad/snap/README.md) · [Test first](../print/snap/SNAP.md)

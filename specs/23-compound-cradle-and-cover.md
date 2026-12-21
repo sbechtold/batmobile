@@ -1,5 +1,11 @@
 # 23 · Compound cradle and cover
 
+## V95 rear drive
+
+Extended thrust cheek limits total axial travel to 0.25. Retain the dual-hook cover and two M2×6. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)
+
+Earlier configurations follow for reference.
+
 ## Current compound mount
 
 Replace the entire four-post cover and cradle with two 3.60 mm wide supports, one 2.60 mm thick U-shaped cover with a 3.10 mm wide outer crossbar, two motor-side snaps and two outer M2×6 screws. Use 4.10 mm seats around 3.60 mm journals. [Rebuild and checks](../cad/snap/README.md) · [Test first](../print/snap/SNAP.md)

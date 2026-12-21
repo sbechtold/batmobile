@@ -1,5 +1,11 @@
 # 11 · Axle bearings and slots
 
+## V95 rear drive
+
+Split caps retained. Front bearing centers Y ±13.2, rear ±15. Journals Ø3.6 × 5.6. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)
+
+Earlier configurations follow for reference.
+
 ## Split bearing production update
 
 Axes remain at X −72.12 Z13 and X66.88 Z15.125. Bearing centers Y ±13.2 front and ±15 rear. Each 12 × 5.2 × 4 cap uses two M2×8 screws at X offsets ±4.1. Vertical 2.30 clearance, 1.65 pilots 5 deep. Mated bore 4.00. Check shell clearance over the heads. [Print instructions](../print/split/PRINT.md) · [Rebuild](../cad/split/README.md)

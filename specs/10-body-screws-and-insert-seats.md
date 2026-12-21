@@ -1,5 +1,11 @@
 # 10 · Body screws and insert seats
 
+## V95 rear drive
+
+Four M2×6 at X −95 and 91, Y ±23. Ø3.26 × 3.45 shell pilots, Ø2.39 relief to depth 5.68. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)
+
+Earlier configurations follow for reference.
+
 ## V33 current design
 
 Keep M2×6 screw positions at X −95 and 91, Y ±23. The V30 plate retains 2.3 mm clearance and 4.3 × 2.1 counterbores. Mesh target for insert pilots is 3.26 mm diameter by 3.45 mm with a 2.39 mm relief beyond. Confirm actual insert fit.
