@@ -1,5 +1,7 @@
 # 1989 Batmobile · motorized print project
 
+[V60 straight fin flare](cad/study60/README.md) · Exterior review only.
+
 [V59 shark fin study](cad/study59/README.md) · Exterior review only.
 
 [V58 bare fin profile](cad/study58/README.md) · Exterior review only.

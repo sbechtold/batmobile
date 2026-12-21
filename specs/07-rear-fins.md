@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V60 straight outward flare
+
+Keep V59 X and Z. Target |Y| = 35.35 + 0.163(X − 80) + 0.18(Z − 42) mm for the exposed fin midplane. Blend into the quarter at the root, retain the rolled perimeter and defer ribs. See [study](../cad/study60/README.md).
+
 ## V59 simple shark fin
 
 Continue the rear shoulder into one rising arc with a swept point and concave trailing edge. Keep the V57 root through 27 mm, wheel openings and tire coverage. Omit ribs pending silhouette approval. See [study](../cad/study59/README.md).

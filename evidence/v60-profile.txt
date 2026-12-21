@@ -1,0 +1,7 @@
+CHECK V60 tire outer 47.0 stations missing 0.25 mm cover 0
+CHECK V60 tire.001 outer 47.0 stations missing 0.25 mm cover 0
+CHECK nonadjacent fin triangle intersections 0
+CHECK protected vertices 57126
+CHECK side profile X and Z unchanged for all vertices
+CHECK V59 100 upper panel midpoints, RMS / max absolute lateral deviation mm 0.3912 0.9018
+CHECK V60 100 upper panel midpoints, RMS / max absolute lateral deviation mm 0.0154 0.0398

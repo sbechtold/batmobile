@@ -1,5 +1,9 @@
 # Change record
 
+## V60 · straight fin flare
+
+Straightened both bare fins laterally. The maximum sampled upper panel offset fell from 0.902 to 0.040 mm. Side coordinates, wheel protection, tire coverage and fin overlap checks passed. See [results](evidence/v60-profile.txt). Production files unchanged. Physical fit and printability remain unverified.
+
 ## V59 · bare shark fins
 
 Rebuilt the tip and trailing curve from the integrated V57 base. V58 is the visual comparison. See [geometry checks](evidence/v59-profile.txt). No production changes. Physical fit and printability remain unverified.
