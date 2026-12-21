@@ -1,0 +1,48 @@
+CHECK region [19. 18. 23.] vertices 2522 max displacement 1.146431353160978
+CHECK region [72. 20. 12.] vertices 24201 max displacement 1.6171095351708547
+CHECK V66 tire outer 47.0 stations missing 0.25 mm cover 0
+CHECK V66 tire.001 outer 47.0 stations missing 0.25 mm cover 0
+CHECK nonadjacent fin triangle intersections 0
+CHECK symmetry 34 objects 453604 453604 on plane 2445
+CHECK reflected world max delta 0.0
+CHECK max crown center error mm 0.0224
+CHECK width at 0.45 mm depth X45:85 step 5 [3.002 2.99  2.957 2.64  2.427 2.252 2.136 2.105 2.08 ]
+CHECK max crown center error mm 0.0224
+CHECK width at 0.45 mm depth X45:85 step 5 [3.002 2.99  2.96  2.639 2.427 2.252 2.136 2.105 2.08 ]
+CHECK tip and wheel protection verified 41315
+CHECK Batmobile-V65-study.blend section -6 max inward reversal mm 0.0
+CHECK Batmobile-V65-study.blend section -5 max inward reversal mm 0.0
+CHECK Batmobile-V65-study.blend section -4 max inward reversal mm 0.0
+CHECK Batmobile-V65-study.blend section -3 max inward reversal mm 0.0
+CHECK Batmobile-V65-study.blend section -2 max inward reversal mm 0.0
+CHECK Batmobile-V65-study.blend section 0 max inward reversal mm 0.0
+CHECK Batmobile-V65-study.blend section 2 max inward reversal mm 0.0
+CHECK X 35 crown sag across 2 mm chord 0.0026
+CHECK X 40 crown sag across 2 mm chord 0.1352
+CHECK X 45 crown sag across 2 mm chord 0.174
+CHECK X 50 crown sag across 2 mm chord 0.1811
+CHECK X 55 crown sag across 2 mm chord 0.1598
+CHECK X 60 crown sag across 2 mm chord 0.234
+CHECK X 65 crown sag across 2 mm chord 0.2898
+CHECK X 70 crown sag across 2 mm chord 0.3466
+CHECK X 75 crown sag across 2 mm chord 0.392
+CHECK X 80 crown sag across 2 mm chord 0.3932
+CHECK X 85 crown sag across 2 mm chord 0.4006
+CHECK Batmobile-V66-study.blend section -6 max inward reversal mm 0.0
+CHECK Batmobile-V66-study.blend section -5 max inward reversal mm 0.0
+CHECK Batmobile-V66-study.blend section -4 max inward reversal mm 0.0
+CHECK Batmobile-V66-study.blend section -3 max inward reversal mm 0.0
+CHECK Batmobile-V66-study.blend section -2 max inward reversal mm 0.0
+CHECK Batmobile-V66-study.blend section 0 max inward reversal mm 0.0
+CHECK Batmobile-V66-study.blend section 2 max inward reversal mm 0.0
+CHECK X 35 crown sag across 2 mm chord 0.0747
+CHECK X 40 crown sag across 2 mm chord 0.157
+CHECK X 45 crown sag across 2 mm chord 0.1903
+CHECK X 50 crown sag across 2 mm chord 0.1813
+CHECK X 55 crown sag across 2 mm chord 0.1597
+CHECK X 60 crown sag across 2 mm chord 0.234
+CHECK X 65 crown sag across 2 mm chord 0.2898
+CHECK X 70 crown sag across 2 mm chord 0.3466
+CHECK X 75 crown sag across 2 mm chord 0.392
+CHECK X 80 crown sag across 2 mm chord 0.3932
+CHECK X 85 crown sag across 2 mm chord 0.4006

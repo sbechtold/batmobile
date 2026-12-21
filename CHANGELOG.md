@@ -1,5 +1,9 @@
 # Change record
 
+## V66 · Rear fin joins
+
+Revised both roots with local distance filters. Added matched close-ups and seven camera views. Verified exact reflection, protected tips and wheel region, sampled tire cover and zero nonadjacent intersections in the tested upper rear sides. See [checks](evidence/v66-profile.txt). No production changes. Physical fit and printability remain unverified.
+
 ## V65 · eased fin edge
 
 The crest narrows from 3.11 to 2.08 mm measured 0.45 mm below its top over 40 mm of travel. Tip and protected wheel vertices matched V64. The seven leading shoulder checks showed no measurable inward reversal at four decimal places. See [checks](evidence/v65-profile.txt). No production changes. Print and physical fit remain unverified.

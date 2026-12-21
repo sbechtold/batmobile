@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V66 · Shoulder and trailing base
+
+Blend the shoulder ridge gradually into the crown. Carry the trailing edge directly into the rounded fender above the lamps without a raised foot. Preserve V65 tips, straight overhead flare, XZ symmetry and wheel coverage. Keep ribs deferred. See [study](../cad/study66/README.md).
+
 ## V65 rounded fin edge
 
 Let the broad shoulder narrow gradually into the rounded crest. Retain the straight outward guide, V64 pointed tip, wheel protection and XZ symmetry. See [study](../cad/study65/README.md).
