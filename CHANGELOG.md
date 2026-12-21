@@ -1,5 +1,9 @@
 # Change record
 
+## V80 · Narrower fin ends
+
+Contract the cross sections in Y toward each fin's sweep line. Preserve the XZ profile, projected spine spacing and lower shell. Actual lateral point locations change. See [checks](evidence/v80-ribs.txt). Open edges, tip durability and whole-car clearance still require production review.
+
 ## V79 · Fin surface cleanup
 
 Joined the V78 overlay to the shell and blended the upper seam and forward ends of the spines. Relieved the buried rib end over the inner wheel return. Compared the mirrored geometry, tip coordinates, sampled profile and local mesh with V78. See [checks](evidence/v79-ribs.txt). No changes to mechanical parts. Open shell edges and inner tire clearance still require a production pass.

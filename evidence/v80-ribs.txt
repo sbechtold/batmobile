@@ -1,0 +1,12 @@
+CHECK identical X and Z for all original vertices 157000
+CHECK apex coordinates [[113.6, 44.391, 50.856], [108.67, 43.338, 43.636], [104.58, 42.185, 35.891], [101.33, 41.445, 28.228]]
+CHECK side pitches [8.743 8.759 8.323]
+CHECK span within 2 mm of point, old and new 3.753528594970703 1.03070068359375
+CHECK span within 2 mm of point, old and new 5.131740570068359 1.532928466796875
+CHECK span within 2 mm of point, old and new 5.632770538330078 1.8573837280273438
+CHECK span within 2 mm of point, old and new 8.705581665039062 3.6408653259277344
+CHECK mirrored vertices 202531
+CHECK raw boundary/nonmanifold edge counts 1450 1450
+CHECK local intersections 0
+CHECK upper rear region contacts with tire 0
+CHECK upper rear region contacts with tire.001 0

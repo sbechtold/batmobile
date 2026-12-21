@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V80 · Converging faces
+
+Keep the outward sweep of each fin. In the overhead view the two faces narrow to one apex. Allow the tips to move inward in Y while retaining every X and Z value from V79. Mirror across XZ. See [study](../cad/study80/README.md).
+
 ## V79 · Blended roots
 
 Keep the four V78 tip coordinates, spacing and side silhouette. Join the crown and soften the forward start of each spine into the fender while retaining the distinct edges toward the rear. Mirror across XZ. See [study](../cad/study79/README.md).
