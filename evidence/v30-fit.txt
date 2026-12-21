@@ -1,0 +1,77 @@
+shell.stl faces 1743228 open/nonmanifold edges 0 regions 1
+(-117.29762268066406, 117.0896987915039, -46.861392974853516, 46.81793212890625, 3.0, 54.02357482910156)
+axle 0
+wheel 0
+axle 0
+wheel 0
+chassis.stl faces 40536 open/nonmanifold edges 0 regions 1
+chassis drop 0
+motor-strap-1-assembly.stl 0
+against chassis 0
+motor-strap-0-assembly.stl 0
+against chassis 0
+opposite clip 0
+clip against chassis 0
+battery-strap-1-assembly.stl 0
+against chassis 0
+battery-strap-0-assembly.stl 0
+against chassis 0
+motor-pinion-visual.stl 0
+against chassis 0
+motor-hub-visual.stl 0
+against chassis 0
+motor-flange-visual.stl 0
+against chassis 0
+motor-can-visual.stl 0
+against chassis 0
+front-drive-one-piece-cover-v8-flange-relief-assembly.stl 0
+against chassis 0
+front-drive-compound-gear-test-assembly.stl 0
+against chassis 0
+front-axle-bicone-gear-v8-tight-assembly.stl 0
+against chassis 0
+battery envelope 0
+switch envelope 0
+Seat and pilot verified -95 -23
+Seat and pilot verified -95 23
+Seat and pilot verified 91 -23
+Seat and pilot verified 91 23
+rim.stl faces 18392 open/nonmanifold edges 0 regions 1
+tire.stl faces 17780 open/nonmanifold edges 0 regions 1
+front-tire.stl faces 17780 open/nonmanifold edges 0 regions 1
+Batmobile-V30-shell.stl faces 1743228 open/nonmanifold edges 0 regions 1
+Batmobile-V30-chassis.stl faces 40536 open/nonmanifold edges 0 regions 1
+axles/A-front-82mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+axles/A-rear-92mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+axles/B-front-82mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+axles/B-rear-92mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+axles/C-front-82mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+axles/C-rear-92mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+axles/D-front-82mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+axles/D-rear-92mm.stl faces 1372 open/nonmanifold edges 0 regions 1
+../m28/Batmobile-V28-shell.stl bed area mm2 2953.6 bed extent mm [204.  82.   0.]
+Batmobile-V30-shell.stl bed area mm2 4071.0 bed extent mm [217.66497803  87.07006454   0.        ]
+chassis 1 44847.07261415348
+Batmobile-V30-chassis 1 44847.07261415346
+Bearing X-72.12 nominal 0 mm3
+Tire X-72.12 side -1 0 mm3
+Tire X-72.12 side 1 0 mm3
+Bearing X66.88 nominal 0 mm3
+Tire X66.88 side -1 0 mm3
+Tire X66.88 side 1 0 mm3
+Head and shaft -95 -23 0 mm3
+Head and shaft -95 23 0 mm3
+Head and shaft 91 -23 0 mm3
+Head and shaft 91 23 0 mm3
+Floor 3.5, counterbore 2.1, head inset .1, projection 4.6, tip reserve .75 mm
+Battery 0 mm3
+Switch actuator 0 mm3
+Can 0 mm3
+Compound STEP coordinates Vector: (-58.02594543526108, -4.801609756703539, 10.000000000000888)
+Compound lift 0 0 mm3
+Compound lift 2 0 mm3
+Compound lift 5 0 mm3
+Compound lift 12 0 mm3
+Front tire OD and width 26.00630407997961 16.007761325439624
+Six key sockets clear. Same V29 bead preload.
+Final shell probe found zero nonadjacent triangle contacts.

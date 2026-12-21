@@ -1,6 +1,12 @@
 # 18 · Rear tire
 
-## V29 current design
+## V30 current design
+
+Two V29 TPU tires, 30.25 OD by 16 wide, rear only. Both ends use the same rim.
+
+[Generation and validation](../cad/profile30/README.md)
+
+## V29 history
 
 Four TPU tires, OD 30.25 and width 16. Radius difference from flange to tread 5.375. Barrel seat ID 17.90, six pockets and flexible end beads. Test one pair for snap force and retention before completing the set.
 

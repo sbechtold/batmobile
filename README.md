@@ -1,10 +1,10 @@
 # 1989 Batmobile · motorized print project
 
-The **V29 shell and wheels** fit the unchanged V28 flush chassis, drive and shafts. Start with [printing and assembly](cad/flat29/PRINT.md) and [generation](cad/flat29/README.md). Earlier wheels are a separate matched set.
+Use **V30 shell and chassis**, two 26 mm front tires, two 30.25 mm rear tires and four common 19.5 mm rims. [Print guide](cad/profile30/PRINT.md) · [Rebuild](cad/profile30/README.md).
 
 [25 active specs and one retired](specs/README.md) · [Change history](CHANGELOG.md) · [Fit instructions](cad/matched23/README.txt) · [Update rules](AGENTS.md)
 
-![V29 shell, wheel detail and underside](evidence/Batmobile-V29-preview.jpg)
+![V30 side profile and assembly](evidence/Batmobile-V30-preview.jpg)
 
 ## Resume from a fresh clone
 
@@ -18,14 +18,14 @@ python3.12 tools/verify.py
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-sh cad/flat29/rebuild.sh
+sh cad/profile30/rebuild.sh
 ```
 
-On Windows use `py -3.12` and activate with `.venv\Scripts\Activate.ps1`. The current build also uses ImageMagick for the preview and sha256sum. Use a fresh build directory. The older tools/rebuild.py jobs rebuild parent parts. The complete package is build/m29/Batmobile-V29-complete.zip.
+On Windows use `py -3.12` and activate with `.venv\Scripts\Activate.ps1`. The current build also uses ImageMagick for the preview and sha256sum. Use a fresh build directory. The older tools/rebuild.py jobs rebuild parent parts. The complete package is build/m30/Batmobile-V30-complete.zip.
 
 ## What to print
 
-Use the [V29 quantities and fit instructions](cad/flat29/PRINT.md). The V29 tire and keyed rim are common to both axles. Print one 82 mm front and one 92 mm rear shaft in the selected fit. Print the V28 plate and V29 body as a pair.
+Use the [V30 print list](cad/profile30/PRINT.md). V29 owners need the new body, chassis and two front tires. Keep the 82 and 92 mm shafts and drive parts.
 
 ## Assembly checks
 
@@ -45,4 +45,4 @@ Use the [V29 quantities and fit instructions](cad/flat29/PRINT.md). The V29 tire
 
 ## Keep the next handoff current
 
-Read [AGENTS.md](AGENTS.md) before changing a part. Update its spec and any affected interfaces, source, inputs, print files and change log in the same revision. Run the affected job without `--check` for intentional geometry changes. Review the output before promoting it to the baseline. Update evidence/v29.sha256 for V29, evidence/v28.sha256 for V28, evidence/v26.sha256 for V26, evidence/v25.sha256 for V25, evidence/v24.sha256 for V24 or the parent hash in the rebuild script for V22 if the shell changed, then run the checks again. Use `python tools/verify.py --write` after reviewing source and print changes. Commit and push, then verify the remote branch and share the GitHub commit link.
+Read [AGENTS.md](AGENTS.md) before changing a part. Update its spec and any affected interfaces, source, inputs, print files and change log in the same revision. Run the affected job without `--check` for intentional geometry changes. Review the output before promoting it to the baseline. Update evidence/v30.sha256 for V30, evidence/v29.sha256 for V29, evidence/v28.sha256 for V28, evidence/v26.sha256 for V26, evidence/v25.sha256 for V25, evidence/v24.sha256 for V24 or the parent hash in the rebuild script for V22 if the shell changed, then run the checks again. Use `python tools/verify.py --write` after reviewing source and print changes. Commit and push, then verify the remote branch and share the GitHub commit link.

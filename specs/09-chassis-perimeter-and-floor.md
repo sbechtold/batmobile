@@ -1,6 +1,12 @@
 # 09 · Chassis perimeter and floor
 
-## V29 current design
+## V30 current design
+
+The plate occupies Z3 through Z6.5. Keep nominal 0.25 lateral clearance, inset the joint beneath the shell, and lower only the front drive plinths by 2.125 from V28.
+
+[Generation and validation](../cad/profile30/README.md)
+
+## V29 history
 
 Retain the V28 plate unchanged. The V29 shell surrounds the plate with the same 0.25 lateral allowance. Both undersides are coplanar.
 
@@ -14,7 +20,7 @@ Separate 3.5 floor Z3 to 6.5. Recess around the plate with 0.25 lateral gap per 
 
 ## Acceptance checks
 
-Verify the assembled fit using the current [instructions](../cad/flat29/PRINT.md).
+Verify the assembled fit using the earlier [instructions](../cad/flat29/PRINT.md).
 
 ## CAD source
 

@@ -1,6 +1,12 @@
 # 13 · Rear axle
 
-## V28 current design
+## V30 current design
+
+Retain the 92 shaft, track 78 and Z15.125. New front center is 2.125 lower.
+
+[Generation and validation](../cad/profile30/README.md)
+
+## V28 history
 
 Keep the 92 shaft at 78 track. The V28 generator checks byte equality with all four original 92 mm variants.
 

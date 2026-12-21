@@ -1,6 +1,12 @@
 # 10 · Body screws and insert seats
 
-## V28 current design
+## V30 current design
+
+Retain four M2×6 seats at X −95 and 91, Y ±23. Nominal 3.2 insert pilots, 2.3 clearance, 4.3 × 2.1 recess. Check the printed holes against actual inserts.
+
+[Generation and validation](../cad/profile30/README.md)
+
+## V28 history
 
 Use unchanged X/Y centers and M2×6 counterbores. All seats Z6.5. The 4.6 projection leaves 0.75 tip clearance. Check the actual insert before installation.
 

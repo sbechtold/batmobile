@@ -1,6 +1,12 @@
 # 02 · Shell and cavity
 
-## V29 current design
+## V30 current design
+
+Use the V30 shell and plate together. Blend lower side rails into the body. Preserve the arched cavity, Z3 plane and open wheel paths. Inspect the stepped seats and first layers after slicing.
+
+[Generation and validation](../cad/profile30/README.md)
+
+## V29 history
 
 Flat contact lands extend below the fenders and along the sides. Set the bottom edge in by 1.15 along the sides over a 5.45 rise. Preserve axle slots, insert pilots, seating ledge, cavity and inlet relief.
 

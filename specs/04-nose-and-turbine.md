@@ -1,5 +1,11 @@
 # 04 · Nose and turbine
 
+## V30 current design
+
+Turn the lower front lip inward 2.4 at its leading edge, tapering to zero by X −104. Preserve turbine detailing.
+
+[Generation and validation](../cad/profile30/README.md)
+
 ## Design and interfaces
 
 Retain the recessed circular intake, attached radial blades and shortened center bullet between paired rounded headlight pods. Keep the lower channels beside the turbine open. The V22 pass also fairs the upper shroud lip.

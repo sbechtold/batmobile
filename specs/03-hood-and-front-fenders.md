@@ -1,6 +1,12 @@
 # 03 · Hood and front fenders
 
-## V28 current design
+## V30 current design
+
+Lower the front shoulder and ease the hood down over the relocated drive. Keep the raised center over the motor. Front wheel access is a downward-open R14.25 arch at Z13.
+
+[Generation and validation](../cad/profile30/README.md)
+
+## V28 history
 
 Retain the round hood sections with a smooth lift over the axle and motor. Front wheel well radius 16.35, starting at absolute Y25.3. Keep the nose tip at the V26 elevation.
 

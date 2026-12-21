@@ -1,6 +1,12 @@
 # 14 · Cross fit and calibration
 
-## V29 current design
+## V30 current design
+
+Reuse the V29 rim and V23 calibration series across both tracks. Only the front TPU tire changes in the wheel set.
+
+[Generation and validation](../cad/profile30/README.md)
+
+## V29 history
 
 Keep 4.86 span and 1.85 slot width in the new rim, with a 0.30 deep lead-in at both ends. Use the same 16 mm test socket.
 

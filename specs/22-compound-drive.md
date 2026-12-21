@@ -1,6 +1,12 @@
 # 22 · Compound drive
 
-## V28 current design
+## V30 current design
+
+Translate the original compound gear by +3 in Z from its legacy datum. Tooth geometry and front drive ratio are unchanged.
+
+[Generation and validation](../cad/profile30/README.md)
+
+## V28 history
 
 Lift the original compound gear to Z15.125 with the axle. Keep the existing ratio. At equal axle speed the front rolling distance increases by a factor of 1.5125. Test available torque.
 

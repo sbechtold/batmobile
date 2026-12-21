@@ -1,6 +1,12 @@
 # 16 · Rear rim
 
-## V29 current design
+## V30 current design
+
+Same four V29 rims with 19.5 flange, 18.1 barrel, six keys and 16 width. Pair the rear with V29 tires at Y ±39, Z15.125.
+
+[Generation and validation](../cad/profile30/README.md)
+
+## V29 history
 
 Four identical PETG rims with 19.50 flange OD, 18.10 barrel OD, width 16, six torque keys, seven vents and a V23 cross. Fit only the matching V29 TPU tire.
 

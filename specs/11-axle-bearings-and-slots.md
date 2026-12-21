@@ -1,6 +1,12 @@
 # 11 · Axle bearings and slots
 
-## V28 current design
+## V30 current design
+
+Front Z13 with 5.50 bearing and rear Z15.125 with 5.20 bearing. Use R3.65 open axle slots and R14.25 front and R16.35 rear drop paths.
+
+[Generation and validation](../cad/profile30/README.md)
+
+## V28 history
 
 Retain 5.50 front and 5.20 rear bores at common Z15.125. Both slots are open to the bottom. Wheel envelopes are 30.25 OD by 16 on both axles.
 

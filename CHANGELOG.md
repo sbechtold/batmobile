@@ -1,5 +1,11 @@
 # Change record
 
+## V30 · side profile, flush sill and unequal tires
+
+Specs 01–07, 09–18 and 20–24. Keep the shared V29 rim, use 26 front and 30.25 rear by 16 wide. Lower front drive by 2.125. Blend the lower band, revise shoulders, glazing, pipe slope and fins. Flat contact area 4071 mm². Approximate length 234.4 mm across the shell. Zero sampled drop collisions and zero open or nonmanifold edges. Some surface ripple remains. No physical fit or powered test yet.
+
+[Checks](evidence/v30-fit.txt) · [Preview](evidence/Batmobile-V30-preview.jpg) · [Build](cad/profile30/README.md) · [Optional rear-drive layout study](evidence/v30-rwd-study.txt)
+
 ## V29 · flat shell lands and smaller snap rims
 
 Specs 01, 02, 09 and 14–18. Bed contact increases from 2953.6 to 4118.9 mm². Selected a 19.5 mm rim flange and 1.15 mm side setback. V28 chassis and axles unchanged. [Print list](cad/flat29/PRINT.md) · [Assembly checks](evidence/v29-fit.txt) · [Wheel checks](evidence/v29-wheels.txt) · [Preview](evidence/Batmobile-V29-preview.jpg). No sampled drop-path interference. Physical print, support removal, snap fit and powered travel remain untested.

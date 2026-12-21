@@ -1,5 +1,11 @@
 # 05 · Cockpit and roof intake
 
+## V30 current design
+
+Move the high windshield surface rearward by up to 4.5 relative to the frame build. Recess the side glass up to 0.68 with a rising sill and tapered trailing edge.
+
+[Generation and validation](../cad/profile30/README.md)
+
 ## Design and interfaces
 
 Two windshield panes with one central divider, a low narrow canopy and a tapered roof. Preserve the recessed intake above the cockpit and its smooth transition to the rear deck. V21 refines the scoop and divider.

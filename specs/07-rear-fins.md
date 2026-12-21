@@ -1,8 +1,14 @@
 # 07 · Rear fins
 
+## V30 current design
+
+Raise the crown toward X92 by up to 0.6, then trim the high tip vertically by up to 0.75. Preserve the fluted trailing edge.
+
+[Generation and validation](../cad/profile30/README.md)
+
 ## Design and interfaces
 
-Twin swept fins grow out of the rear haunches, with flared rounded crowns and a scalloped trailing edge. The V21 loft in cosmetic-v21/build_v21.py is the current shape. The outer crown targets Z53.5 and the rear loft is capped at X117.
+Twin swept fins grow out of the rear haunches, with flared rounded crowns and a scalloped trailing edge. The V21 loft in cosmetic-v21/build_v21.py is the earlier shape. The outer crown targets Z53.5 and the rear loft is capped at X117.
 
 ## V24 revision
 

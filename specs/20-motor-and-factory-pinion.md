@@ -1,6 +1,12 @@
 # 20 · Motor and factory pinion
 
-## V28 current design
+## V30 current design
+
+Use the original 24 × 33.5 can with attached pinion on axis Y3 Z22, 2.125 lower than V28.
+
+[Generation and validation](../cad/profile30/README.md)
+
+## V28 history
 
 Lift the entire motor and original pinion by 5.125 to Y3 Z24.125. Keep X positions and the original flange.
 

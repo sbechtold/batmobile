@@ -1,6 +1,12 @@
 # 21 · Motor saddle and retainers
 
-## V28 current design
+## V30 current design
+
+Raise the legacy saddle and clips 3 above V14. Reuse both side clips and bridge. Verify strap screw engagement.
+
+[Generation and validation](../cad/profile30/README.md)
+
+## V28 history
 
 Raise motor saddle and retainers 5.125 on solid feet. Seat Z22.625. Preserve X/Y mounting centers.
 

@@ -1,6 +1,12 @@
 # 24 · Front bi-cone gear
 
-## V28 current design
+## V30 current design
+
+Keep the existing cross and tooth profiles on the 82 shaft at Z13. Turn the steep face toward the compound drive and hand-test mesh.
+
+[Generation and validation](../cad/profile30/README.md)
+
+## V28 history
 
 Keep the V23 socket and V8 tooth form. Raise the front bi-cone to Z15.125 with its mating journal. Retain the original axial setting.
 

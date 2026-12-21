@@ -1,6 +1,12 @@
 # 01 · Assembly and datums
 
-## V29 current design
+## V30 current design
+
+Keep 139 wheelbase, X −72.12 and +66.88, tracks 68 and 78. Axle centers Z13 and Z15.125. Match 26 front and 30.25 rear tire ODs. Both undersides remain at Z3.
+
+[Generation and validation](../cad/profile30/README.md)
+
+## V29 history
 
 Keep the V28 tracks, road clearance and axle heights. V29 shell and V28 plate contact the same Z3 plane. All four V29 wheel assemblies are 30.25 OD by 16 wide.
 
@@ -14,7 +20,7 @@ Road Z0. Both axle centers Z15.125 at X −72.12 and 66.88. Wheelbase 139, front
 
 ## Acceptance checks
 
-Verify the assembled fit using the current [instructions](../cad/flat29/PRINT.md).
+Verify the assembled fit using the earlier [instructions](../cad/flat29/PRINT.md).
 
 ## CAD source
 

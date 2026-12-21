@@ -1,6 +1,12 @@
 # 23 · Compound cradle and cover
 
-## V28 current design
+## V30 current design
+
+Lower the V28 cradle, screw mounts and cover together by 2.125. Keep the cover file and flange relief. Check the compound drop path.
+
+[Generation and validation](../cad/profile30/README.md)
+
+## V28 history
 
 Cover seat Z17.125. Raise the entire cradle and cover 5.125. Keep screw pilots and pinion opening. Confirm free drop with power disconnected.
 

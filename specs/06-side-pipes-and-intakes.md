@@ -1,5 +1,11 @@
 # 06 · Side pipes and intakes
 
+## V30 current design
+
+Slope the exposed pipe bank upward toward the round duct. Blend the lower rocker into the Z3 skirt and preserve the louver bank.
+
+[Generation and validation](../cad/profile30/README.md)
+
 ## Design and interfaces
 
 Three supported pipe runs per side from about X −38 to +6. Retain couplings at the V24 stations, bellmouth intakes, engine relief and six haunch louvers per side. Keep the pipes attached along their length.
