@@ -1,5 +1,9 @@
 # Change record
 
+## V47 · flush gun covers
+
+Spec 03. [Rebuild](cad/study47/README.md) · [Surface checks](evidence/v47-panels.txt). Both doors follow the wing skin with recessed seams, slots and latches. Checked 33,726 points per side and reviewed oblique and overview renders. Faint perimeter shading remains at grazing angles. Cosmetic depths are provisional. Open study surfaces still require integration and wall and clearance validation. Production parts unchanged.
+
 ## V46 · continuous hood and cowl
 
 Specs 03 and 05. [Rebuild](cad/study46/README.md) · [Measured sections](evidence/v46-sections.txt). One sampled panel spans the V45 joint while retaining the vent recesses. Worst adjacent slope change over the seven test paths fell from 0.80145 to 0.00174. Reviewed the close-up, side and elevated views and reopened the Blender study. Geometry overlaps remain at the perimeter. Wall thickness, printability and mechanical clearance are outstanding. No production changes.

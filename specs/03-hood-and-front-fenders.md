@@ -1,5 +1,9 @@
 # 03 · Hood and front fenders
 
+## V47 exterior study
+
+Both gun covers follow the surrounding fender curvature. Recess the perimeter, six transverse vents and forward latch on each side. Keep the V46 central cowl and the rear unchanged. See [geometry and review checks](../cad/study47/README.md).
+
 ## V46 exterior study
 
 Use one continuous visible surface across the former donor and canopy boundary. Check slope changes at seven offsets from the spine to the wing, in addition to height.

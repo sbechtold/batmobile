@@ -1,6 +1,6 @@
 # 1989 Batmobile · motorized print project
 
-[V46 exterior study](cad/study46/README.md) · Requires private V45 model · Awaiting exterior approval.
+[V47 exterior study](cad/study47/README.md) · Requires private V46 model · Awaiting exterior approval.
 
 [V43 exterior study](cad/study43/README.md) · [Hood and side renders](evidence/Batmobile-V43-side.jpg).
 

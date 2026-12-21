@@ -1,0 +1,2 @@
+CHECK side -1 samples 33726 max protrusion mm 1e-05 peak vs skin mm 0.0
+CHECK side 1 samples 33726 max protrusion mm 1e-05 peak vs skin mm 0.0
