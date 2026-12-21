@@ -1,5 +1,9 @@
 # 09 · Chassis perimeter and floor
 
+## V98 • Sloped hood cavity and paired motor straps
+
+V97 plate unchanged. Mount both bridges on the existing four motor pilots. [Printing](../cad/cavity98/PRINT.md) · [Checks](../cad/cavity98/CLEARANCE.md) · [Evidence](../evidence/v98-cavity.txt)
+
 ## V97 • 5 mm ride height
 
 Plate spans Z5 to 8.5. Spur and output pockets leave 2.5 and 2.8 of floor. Print chassis-bed at Z0. [Printing](../cad/ride97/PRINT.md) · [Clearances](../cad/ride97/CLEARANCE.md) · [Evidence](../evidence/v97-ride.txt)

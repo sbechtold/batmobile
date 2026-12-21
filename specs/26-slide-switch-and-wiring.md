@@ -1,5 +1,9 @@
 # 26 · Slide switch and wiring
 
+## V98 • Sloped hood cavity and paired motor straps
+
+Retain V96 riser on V97 chassis, 5.4 mm nominal tip height. Check actual leads under the new slopes. [Printing](../cad/cavity98/PRINT.md) · [Checks](../cad/cavity98/CLEARANCE.md) · [Evidence](../evidence/v98-cavity.txt)
+
 ## V97 • 5 mm ride height
 
 Install one V96 riser on Z8.5 deck. Modeled slider tip Z5.4. Confirm actual actuator and fasteners. [Printing](../cad/ride97/PRINT.md) · [Clearances](../cad/ride97/CLEARANCE.md) · [Evidence](../evidence/v97-ride.txt)

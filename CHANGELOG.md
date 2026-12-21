@@ -1,5 +1,9 @@
 # Change record
 
+## V98 • Sloped hood cavity and paired motor straps
+
+V98 shell with V91 exterior, sloped front cavity and two full motor straps. V97 chassis and wheels, V96 riser and V95 rear drive retained. Mesh, symmetry, exterior, fit and gear sampling passed. Verify physical supports, wiring, bearings and pinion fit. [Printing](cad/cavity98/PRINT.md) · [Checks](cad/cavity98/CLEARANCE.md) · [Evidence](evidence/v98-cavity.txt)
+
 ## V97 • 5 mm ride height
 
 Use V97 chassis and rear test section, V96 riser and unchanged V95 mechanical parts, wheels and shell with V91 exterior. Four body seats, 59-mesh assembly, gear sweeps, shell installation and wheel clearance passed digital checks. Physical pinion, wiring, slider and loaded wheel checks remain. [Printing](cad/ride97/PRINT.md) · [Clearances](cad/ride97/CLEARANCE.md) · [Evidence](evidence/v97-ride.txt)

@@ -1,5 +1,9 @@
 # 11 · Axle bearings and slots
 
+## V98 • Sloped hood cavity and paired motor straps
+
+Keep axle tunnels clear through the new sloped hood cavity. Front axle swept gap to shell 1.15 mm or more at nominal centers. [Printing](../cad/cavity98/PRINT.md) · [Checks](../cad/cavity98/CLEARANCE.md) · [Evidence](../evidence/v98-cavity.txt)
+
 ## V97 • 5 mm ride height
 
 Front and rear journal centers sit 8 and 10.125 above the underside. Keep V95 shafts and split caps. [Printing](../cad/ride97/PRINT.md) · [Clearances](../cad/ride97/CLEARANCE.md) · [Evidence](../evidence/v97-ride.txt)

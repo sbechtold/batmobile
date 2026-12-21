@@ -1,0 +1,359 @@
+
+mesh
+input, output, net cc 291.0523341833883 296.8883436306451 5.836009447256802
+components [(703592, 296888.34363064513)]
+bounds (-112.76087951660156, 113.76753997802734, -48.464332580566406, 48.464332580566406, 0.0, 52.42011260986328) faces 703620
+volume mm3 296888.34372519277 degenerate 0
+repeated directed edges 0 mismatch 0
+regions [703620]
+XZ mirror exact for vertices and triangles
+V98 nonadjacent triangle intersections on complete mesh 0
+Turbine face rays intercepted 23040
+Blender 4.3.2
+Timer 'STL Import' took 612.42 ms
+
+Blender quit
+
+clear
+M2-bat38--1 plate 2.95055
+M2-bat38-1 plate 2.95055
+M2-bat6--1 plate 2.95055
+M2-bat6-1 plate 2.95055
+M2-capfront-1-4.1 plate 3.93408
+M2-capfront-14.1 plate 3.93406
+M2-capfront1-4.1 plate 3.93408
+M2-capfront14.1 plate 3.93406
+M2-caprear-1-4.1 plate 3.93407
+M2-caprear-14.1 plate 3.93406
+M2-caprear1-4.1 plate 3.93407
+M2-caprear14.1 plate 3.93406
+M2-cover-52.15 plate 3.34396
+M2-cover-62.85 plate 3.34396
+M2-hubfront-1 shaft-front 4.22913
+M2-hubfront1 shaft-front 4.22913
+M2-hubrear-1 shaft-rear 4.22913
+M2-hubrear1 shaft-rear 4.22913
+M2-locator gear18 1.81918
+M2-motor-15--1 plate 2.95055
+M2-motor-15-1 plate 2.95056
+M2-motor-39--1 plate 2.95055
+M2-motor-39-1 plate 2.95055
+gear10 motor-pinion 21.55682
+motor-flange motor-hub 76.95754
+unexpected []
+Print strap at X 9.76 closest shell distance 0.6099999046325681
+Print strap at X 33.76 closest shell distance 0.7499983215332051
+Closest distance (capped at 5) M2-bat38--1 2.25
+Closest distance (capped at 5) M2-bat38-1 2.25
+Closest distance (capped at 5) M2-bat6--1 2.25
+Closest distance (capped at 5) M2-bat6-1 2.25
+Closest distance (capped at 5) M2-capfront-1-4.1 0.7071061761626197
+Closest distance (capped at 5) M2-capfront-14.1 0.7071061761626197
+Closest distance (capped at 5) M2-capfront1-4.1 0.7071061761626184
+Closest distance (capped at 5) M2-capfront14.1 0.7071061761626184
+Closest distance (capped at 5) M2-caprear-1-4.1 2.5
+Closest distance (capped at 5) M2-caprear-14.1 2.5
+Closest distance (capped at 5) M2-caprear1-4.1 2.5
+Closest distance (capped at 5) M2-caprear14.1 2.5
+Closest distance (capped at 5) M2-cover-52.15 3.0249996185302734
+Closest distance (capped at 5) M2-cover-62.85 3.0249996185302734
+Closest distance (capped at 5) M2-hubfront-1 5.0
+Closest distance (capped at 5) M2-hubfront1 5.0
+Closest distance (capped at 5) M2-hubrear-1 5.0
+Closest distance (capped at 5) M2-hubrear1 5.0
+Closest distance (capped at 5) M2-locator 5.0
+Closest distance (capped at 5) M2-motor-15--1 3.264100253993628
+Closest distance (capped at 5) M2-motor-15-1 2.0
+Closest distance (capped at 5) M2-motor-39--1 3.264100253993628
+Closest distance (capped at 5) M2-motor-39-1 2.0
+Closest distance (capped at 5) Rim-PETGfront-1 0.88348388671875
+Closest distance (capped at 5) Rim-PETGfront1 0.88348388671875
+Closest distance (capped at 5) Rim-PETGrear-1 0.9052753595852481
+Closest distance (capped at 5) Rim-PETGrear1 0.9052753595852481
+Closest distance (capped at 5) Tire-TPUfront-1 0.8687497092014321
+Closest distance (capped at 5) Tire-TPUfront1 0.8685073286580139
+Closest distance (capped at 5) Tire-TPUrear-1 0.785213195857127
+Closest distance (capped at 5) Tire-TPUrear1 0.785213195857127
+Closest distance (capped at 5) battery 1.7599983215332031
+Closest distance (capped at 5) cap-front-1 0.9999990463256836
+Closest distance (capped at 5) cap-front1 0.9999990463256836
+Closest distance (capped at 5) cap-rear-1 2.3618872906333412
+Closest distance (capped at 5) cap-rear1 2.3618872906333412
+Closest distance (capped at 5) cover 3.799294096582511
+Closest distance (capped at 5) gear10 3.0437926249788583
+Closest distance (capped at 5) gear18 3.1021080017089844
+Closest distance (capped at 5) motor-can 0.6400032043457031
+Closest distance (capped at 5) motor-flange 0.8845659905422912
+Closest distance (capped at 5) motor-hub 4.509160561065747
+Closest distance (capped at 5) motor-pinion 0.7400016784667969
+Closest distance (capped at 5) riser 5.0
+Closest distance (capped at 5) shaft-front 1.155213467089267
+Closest distance (capped at 5) shaft-rear 1.004799016173352
+Closest distance (capped at 5) strap-aft 0.7499961853027344
+Closest distance (capped at 5) strap-battery0 0.75
+Closest distance (capped at 5) strap-battery1 0.75
+Closest distance (capped at 5) strap-motor1 0.6100001335144043
+Closest distance (capped at 5) switch-envelope 5.0
+Closest distance (capped at 5) switch-slider 5.0
+Plate intersection volume 0.0
+Full shaft envelope to shell -72.12 1.1552099733633774
+Full shaft envelope to shell 66.88 1.0047976586607377
+
+fit
+Blender 4.3.2
+Read blend: "/tmp/v97/v97/Batmobile-V97-assembly.blend"
+Saved: '/tmp/v97/build/m98/before.png'
+Time: 00:01.86 (Saving: 00:00.26)
+
+Saved: '/tmp/v97/build/m98/beforehood.png'
+Time: 00:00.90 (Saving: 00:00.35)
+
+Timer 'STL Import' took 576.49 ms
+Saved: '/tmp/v97/build/m98/after.png'
+Time: 00:00.98 (Saving: 00:00.25)
+
+Saved: '/tmp/v97/build/m98/afterhood.png'
+Time: 00:01.03 (Saving: 00:00.43)
+
+Saved: '/tmp/v97/build/m98/straps.png'
+Time: 00:00.85 (Saving: 00:00.37)
+
+Saved: '/tmp/v97/build/m98/deck.png'
+Time: 00:00.67 (Saving: 00:00.32)
+
+Saved: '/tmp/v97/build/m98/assembled.png'
+Time: 00:01.36 (Saving: 00:00.42)
+
+M2-bat38--1 min Z 14.0
+M2-bat38-1 min Z 14.0
+M2-bat6--1 min Z 14.0
+M2-bat6-1 min Z 14.0
+M2-body-95--1 min Z 5.1
+M2-body-95-1 min Z 5.1
+M2-body91--1 min Z 5.1
+M2-body91-1 min Z 5.1
+M2-capfront-1-4.1 min Z 9.0
+M2-capfront-14.1 min Z 9.0
+M2-capfront1-4.1 min Z 9.0
+M2-capfront14.1 min Z 9.0
+M2-caprear-1-4.1 min Z 11.125
+M2-caprear-14.1 min Z 11.125
+M2-caprear1-4.1 min Z 11.125
+M2-caprear14.1 min Z 11.125
+M2-cover-52.15 min Z 13.475
+M2-cover-62.85 min Z 13.475
+M2-hubfront-1 min Z 11.0
+M2-hubfront1 min Z 11.0
+M2-hubrear-1 min Z 13.125
+M2-hubrear1 min Z 13.125
+M2-locator min Z 16.125
+M2-motor-15--1 min Z 19.625
+M2-motor-15-1 min Z 19.625
+M2-motor-39--1 min Z 19.625
+M2-motor-39-1 min Z 19.625
+Rim-PETGfront-1 min Z 3.251091
+Rim-PETGfront1 min Z 3.251091
+Rim-PETGrear-1 min Z 5.376091
+Rim-PETGrear1 min Z 5.376091
+Tire-TPUfront-1 min Z 0.0
+Tire-TPUfront1 min Z 0.0
+Tire-TPUrear-1 min Z 0.0
+Tire-TPUrear1 min Z 0.0
+battery min Z 8.5
+cap-front-1 min Z 13.0
+cap-front1 min Z 13.0
+cap-rear-1 min Z 15.125
+cap-rear1 min Z 15.125
+cover min Z 9.575001
+gear10 min Z 8.393343
+gear18 min Z 8.852108
+motor-can min Z 12.126343
+motor-flange min Z 17.000797
+motor-hub min Z 20.625393
+motor-pinion min Z 16.875813
+shaft-front min Z 11.0
+shaft-rear min Z 13.125
+strap-battery0 min Z 17.0
+strap-battery1 min Z 17.0
+strap-motor1 min Z 22.625
+switch-envelope min Z 10.9
+switch-slider min Z 5.4
+plate min Z 5.0
+riser min Z 8.5
+strap-aft min Z 22.625
+Info: Saved "Batmobile-V98-assembly.blend"
+
+Blender quit
+M2-bat38--1 plate 2.95055
+M2-bat38-1 plate 2.95055
+M2-bat6--1 plate 2.95055
+M2-bat6-1 plate 2.95055
+M2-capfront-1-4.1 plate 3.93408
+M2-capfront-14.1 plate 3.93406
+M2-capfront1-4.1 plate 3.93408
+M2-capfront14.1 plate 3.93406
+M2-caprear-1-4.1 plate 3.93407
+M2-caprear-14.1 plate 3.93406
+M2-caprear1-4.1 plate 3.93407
+M2-caprear14.1 plate 3.93406
+M2-cover-52.15 plate 3.34396
+M2-cover-62.85 plate 3.34396
+M2-hubfront-1 shaft-front 4.22913
+M2-hubfront1 shaft-front 4.22913
+M2-hubrear-1 shaft-rear 4.22913
+M2-hubrear1 shaft-rear 4.22913
+M2-locator gear18 1.81918
+M2-motor-15--1 plate 2.95055
+M2-motor-15-1 plate 2.95056
+M2-motor-39--1 plate 2.95055
+M2-motor-39-1 plate 2.95055
+gear10 motor-pinion 21.55682
+motor-flange motor-hub 76.95754
+unexpected []
+M2-bat38--1 minimum vertical drop gap mm 7.12
+M2-bat38-1 minimum vertical drop gap mm 7.12
+M2-bat6--1 minimum vertical drop gap mm 7.12
+M2-bat6-1 minimum vertical drop gap mm 7.12
+M2-capfront-1-4.1 minimum vertical drop gap mm 1.0
+M2-capfront-14.1 minimum vertical drop gap mm 1.0
+M2-capfront1-4.1 minimum vertical drop gap mm 1.0
+M2-capfront14.1 minimum vertical drop gap mm 1.0
+M2-caprear-1-4.1 minimum vertical drop gap mm 3.38
+M2-caprear-14.1 minimum vertical drop gap mm 3.38
+M2-caprear1-4.1 minimum vertical drop gap mm 3.38
+M2-caprear14.1 minimum vertical drop gap mm 3.38
+M2-cover-52.15 minimum vertical drop gap mm 3.0
+M2-cover-62.85 minimum vertical drop gap mm 3.0
+M2-hubfront-1 minimum vertical drop gap mm 15.88
+M2-hubfront1 minimum vertical drop gap mm 15.88
+M2-hubrear-1 minimum vertical drop gap mm 15.88
+M2-hubrear1 minimum vertical drop gap mm 15.88
+M2-locator minimum vertical drop gap mm 5.38
+M2-motor-15--1 minimum vertical drop gap mm 7.0
+M2-motor-15-1 minimum vertical drop gap mm 2.62
+M2-motor-39--1 minimum vertical drop gap mm 7.0
+M2-motor-39-1 minimum vertical drop gap mm 2.62
+Rim-PETGfront-1 minimum vertical drop gap mm 5.5
+Rim-PETGfront1 minimum vertical drop gap mm 5.5
+Rim-PETGrear-1 minimum vertical drop gap mm 7.88
+Rim-PETGrear1 minimum vertical drop gap mm 7.88
+Tire-TPUfront-1 minimum vertical drop gap mm 2.25
+Tire-TPUfront1 minimum vertical drop gap mm 2.25
+Tire-TPUrear-1 minimum vertical drop gap mm 2.5
+Tire-TPUrear1 minimum vertical drop gap mm 2.5
+battery minimum vertical drop gap mm 3.62
+cap-front-1 minimum vertical drop gap mm 2.5
+cap-front1 minimum vertical drop gap mm 2.5
+cap-rear-1 minimum vertical drop gap mm 5.38
+cap-rear1 minimum vertical drop gap mm 5.38
+cover minimum vertical drop gap mm 5.0
+gear10 minimum vertical drop gap mm 5.5
+gear18 minimum vertical drop gap mm 3.12
+motor-can minimum vertical drop gap mm 2.62
+motor-flange minimum vertical drop gap mm 2.88
+motor-hub minimum vertical drop gap mm 6.5
+motor-pinion minimum vertical drop gap mm 2.75
+plate minimum vertical drop gap mm 0.0
+riser minimum vertical drop gap mm 13.88
+shaft-front minimum vertical drop gap mm 2.62
+shaft-rear minimum vertical drop gap mm 2.5
+strap-aft minimum vertical drop gap mm 0.88
+strap-battery0 minimum vertical drop gap mm 0.75
+strap-battery1 minimum vertical drop gap mm 0.75
+strap-motor1 minimum vertical drop gap mm 2.62
+switch-envelope minimum vertical drop gap mm 7.88
+switch-slider minimum vertical drop gap mm 18.25
+Seated -95 -23 pilot and tip relief present
+Seated -95 23 pilot and tip relief present
+Seated 91 -23 pilot and tip relief present
+Seated 91 23 pilot and tip relief present
+battery min sampled vertical roof 3.125
+bridge min sampled vertical roof 3.0
+motor min sampled vertical roof 7.875
+pinion min sampled vertical roof 10.625
+
+exterior
+Exterior (0, 0, -1) hits 289710 max depth change mm 1.9073486328125e-06
+Exterior (1, 0, 0) hits 67453 max depth change mm 0
+Exterior (0, 1, 0) hits 129564 max depth change mm 3.814697265625e-06
+Exterior (-1, 0, 0) hits 67453 max depth change mm 3.814697265625e-06
+Exterior (0, -1, 0) hits 129564 max depth change mm 3.814697265625e-06
+Front bay projected underside shallower than 45 degrees above plate seat, mm2 762.88 max pocket depth 30.97571563720703
+Front bay projected underside shallower than 45 degrees above plate seat, mm2 183.0 max pocket depth 24.10000228881836
+Blender 4.3.2
+Timer 'STL Import' took 750.74 ms
+Timer 'STL Import' took 630.34 ms
+
+Blender quit
+
+rotation
+axle -72.12 -13.2 rotation, drop and cap pilots pass
+axle -72.12 13.2 rotation, drop and cap pilots pass
+axle 66.88 -15 rotation, drop and cap pilots pass
+axle 66.88 15 rotation, drop and cap pilots pass
+deck spur distance 0.0
+deck journal distance 0.2499999999999993
+deck motor envelope 7.25 1.3718421065575341
+deck motor envelope 7.125 0.5700000000000003
+deck motor envelope 3.5 1.820171695198011
+cover spur distance 0.5
+cover journal distance 0.24999999999992636
+cover motor envelope 7.25 0.5499999999999972
+cover motor envelope 7.125 0.6000000000000014
+cover motor envelope 3.5 1.8921609768255196
+gear, hub and motor sweeps pass
+Floor X 52.135 remaining 2.5 mm
+Floor X 66.88 remaining 2.8 mm
+All body counterbores seat at 7.10, heads Z5.10. Both switch pilots open. Eight cap pilots 5 deep for 4 engagement.
+Nominal spur to pocket floor 0.8919999999999995 18T to pocket floor 1.005
+
+roll
+0 -0.2 [0, 72, 72]
+0 -0.1 [0, 72, 72]
+0 0 [0, 72, 72]
+0 0.1 [0, 72, 72]
+0 0.2 [0, 72, 72]
+0.0625 -0.2 [0, 72, 72]
+0.0625 -0.1 [0, 72, 72]
+0.0625 0 [0, 72, 72]
+0.0625 0.1 [0, 72, 72]
+0.0625 0.2 [0, 72, 72]
+0.125 -0.2 [0, 72, 72]
+0.125 -0.1 [0, 72, 72]
+0.125 0 [0, 72, 72]
+0.125 0.1 [0, 72, 72]
+0.125 0.2 [0, 72, 72]
+0.1875 -0.2 [0, 72, 72]
+0.1875 -0.1 [0, 72, 72]
+0.1875 0 [0, 72, 72]
+0.1875 0.1 [0, 72, 72]
+0.1875 0.2 [0, 72, 72]
+0.25 -0.2 [0, 72, 72]
+0.25 -0.1 [0, 72, 72]
+0.25 0 [0, 72, 72]
+0.25 0.1 [0, 72, 72]
+0.25 0.2 [0, 72, 72]
+One-direction first contact, degrees 0.34375 1.6875
+9 input revolutions, 5 output revolutions, centered travel, 6480 clear
+
+verify
+Reopened study, 58 meshes. All V98 shell local triangle coordinates unchanged.
+All four tire contact planes at road Z0.
+Blender 4.3.2
+Read blend: "/tmp/v97/build/m98/Batmobile-V98-assembly.blend"
+
+Blender quit
+
+wheels
+wheel swept cylinder -72.12 -1 radial minimum 0.8668746948242188
+top 0.8813228607177734
+wheel swept cylinder -72.12 1 radial minimum 0.8668766021728516
+top 0.8813199996948242
+wheel swept cylinder 66.88 -1 radial minimum 0.7757978439331055
+top 0.7851343154907227
+wheel swept cylinder 66.88 1 radial minimum 0.7757978439331055
+top 0.7851343154907227
+Blender 4.3.2
+Timer 'STL Import' took 631.41 ms
+
+Blender quit

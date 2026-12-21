@@ -1,5 +1,9 @@
 # 02 · Shell and cavity
 
+## V98 • Sloped hood cavity and paired motor straps
+
+Internal changes only. Replace the deep front pocket by a symmetric 45° vault with a 24.1 mm crown above the base and add aft strap clearance. V91 exterior retained. [Printing](../cad/cavity98/PRINT.md) · [Checks](../cad/cavity98/CLEARANCE.md) · [Evidence](../evidence/v98-cavity.txt)
+
 ## V97 • 5 mm ride height
 
 Use the exact V95 shell at road Z5. V91 exterior retained, seat Z8.5. [Printing](../cad/ride97/PRINT.md) · [Clearances](../cad/ride97/CLEARANCE.md) · [Evidence](../evidence/v97-ride.txt)

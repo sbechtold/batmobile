@@ -1,5 +1,9 @@
 # Component specifications
 
+## V98 • Sloped hood cavity and paired motor straps
+
+V98 shell with V91 exterior, sloped front cavity and two full motor straps. V97 chassis and wheels, V96 riser and V95 rear drive retained. Mesh, symmetry, exterior, fit and gear sampling passed. Verify physical supports, wiring, bearings and pinion fit. [Printing](../cad/cavity98/PRINT.md) · [Checks](../cad/cavity98/CLEARANCE.md) · [Evidence](../evidence/v98-cavity.txt)
+
 ## V97 • 5 mm ride height
 
 Use V97 for current rear drive. Earlier ride heights are historical. [Printing](../cad/ride97/PRINT.md) · [Clearances](../cad/ride97/CLEARANCE.md) · [Evidence](../evidence/v97-ride.txt)

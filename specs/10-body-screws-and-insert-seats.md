@@ -1,5 +1,9 @@
 # 10 · Body screws and insert seats
 
+## V98 • Sloped hood cavity and paired motor straps
+
+All four V97 shell inserts and body seats remain at the same positions. [Printing](../cad/cavity98/PRINT.md) · [Checks](../cad/cavity98/CLEARANCE.md) · [Evidence](../evidence/v98-cavity.txt)
+
 ## V97 • 5 mm ride height
 
 All four seats Z8.5. Screw heads Z5.1 and tip relief 1.08. [Printing](../cad/ride97/PRINT.md) · [Clearances](../cad/ride97/CLEARANCE.md) · [Evidence](../evidence/v97-ride.txt)

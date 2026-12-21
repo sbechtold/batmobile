@@ -1,5 +1,9 @@
 # 25 · Battery tray and straps
 
+## V98 • Sloped hood cavity and paired motor straps
+
+Battery and both battery straps retained. Nearest strap clearance 0.75 mm. [Printing](../cad/cavity98/PRINT.md) · [Checks](../cad/cavity98/CLEARANCE.md) · [Evidence](../evidence/v98-cavity.txt)
+
 ## V97 • 5 mm ride height
 
 Battery rests at Z8.5, strap seats Z17. [Printing](../cad/ride97/PRINT.md) · [Clearances](../cad/ride97/CLEARANCE.md) · [Evidence](../evidence/v97-ride.txt)

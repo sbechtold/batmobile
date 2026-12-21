@@ -1,5 +1,9 @@
 # 21 · Motor saddle and retainers
 
+## V98 • Sloped hood cavity and paired motor straps
+
+Print two identical motor-screw-down-strap parts at X9.76 and X33.76, each with two M2×6. Omit both side clips. Closest shell gaps 0.61 and 0.75 mm. [Printing](../cad/cavity98/PRINT.md) · [Checks](../cad/cavity98/CLEARANCE.md) · [Evidence](../evidence/v98-cavity.txt)
+
 ## V97 • 5 mm ride height
 
 Mount feet stay at Z22.625. Shortened supports retain the direct screw pilots. [Printing](../cad/ride97/PRINT.md) · [Clearances](../cad/ride97/CLEARANCE.md) · [Evidence](../evidence/v97-ride.txt)

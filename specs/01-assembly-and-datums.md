@@ -1,5 +1,9 @@
 # 01 · Assembly and datums
 
+## V98 • Sloped hood cavity and paired motor straps
+
+Retain V97 datums, wheel sizes and ride height. Two identical full bridges. [Printing](../cad/cavity98/PRINT.md) · [Checks](../cad/cavity98/CLEARANCE.md) · [Evidence](../evidence/v98-cavity.txt)
+
 ## V97 • 5 mm ride height
 
 Road Z5 underside, wheelbase 139. Axles remain at Z13 and Z15.125. [Printing](../cad/ride97/PRINT.md) · [Clearances](../cad/ride97/CLEARANCE.md) · [Evidence](../evidence/v97-ride.txt)

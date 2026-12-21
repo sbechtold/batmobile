@@ -1,5 +1,9 @@
 # 20 · Motor and factory pinion
 
+## V98 • Sloped hood cavity and paired motor straps
+
+Same motor axis. Minimum modeled can gap to shell 0.64 mm. Confirm terminals clear both full bridges. [Printing](../cad/cavity98/PRINT.md) · [Checks](../cad/cavity98/CLEARANCE.md) · [Evidence](../evidence/v98-cavity.txt)
+
 ## V97 • 5 mm ride height
 
 Motor stays at road Z24.125, nominal bridge gap to shell 2.62. [Printing](../cad/ride97/PRINT.md) · [Clearances](../cad/ride97/CLEARANCE.md) · [Evidence](../evidence/v97-ride.txt)
