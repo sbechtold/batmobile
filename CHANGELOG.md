@@ -1,5 +1,11 @@
 # Change record
 
+## V40 · head-on intake study
+
+Specs 02–04. Lowered the study cavity locally. Extended the round barrel, separated the wing contours and raised the smaller rotor. Maximum upper silhouette change from V39 is 0.15 mm at 0.25 mm sampling. The wheelbase and nose overhang are unchanged. The reference camera is approximate. The production plate still interferes and the fine vanes have not been print-tested.
+
+[Views](evidence/Batmobile-V40-side.jpg) · [Silhouette checks](evidence/v40-profile.txt) · [Mesh and plate checks](evidence/v40-checks.txt)
+
 ## V39 · front profile review
 
 Specs 01, 03 and 04. Shortened the front overhang by 8.88 mm while retaining the 139 mm wheelbase. Blended the intake crown into the wings with about 1 mm of rise at the axle. Kept the cockpit and fins from V38. The mean difference at six side photo targets fell from 4.60 to 0.24 mm. These are fitted image points, not manufacturing tolerances.

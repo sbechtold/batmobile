@@ -1,5 +1,9 @@
 # 03 · Hood and front fenders
 
+## V40 exterior study
+
+Continue the round center section to X −59 before easing into the hood. Remove the center groove, taper the front of the fender seams and form two independent shoulders. Keep the V39 overhang. Check upper elevation every 0.25 mm against V39 with a 0.20 mm limit.
+
 ## V39 exterior study
 
 Use a 36.46 mm front overhang from the axle to the tip. Match six wheelbase-scaled landmarks. Blend back into the unchanged shoulder at X −61. Preserve the V38 cockpit and fins.

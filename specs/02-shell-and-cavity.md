@@ -1,5 +1,9 @@
 # 02 · Shell and cavity
 
+## V40 exterior study
+
+Lower the study cavity ceiling by up to 5 mm beneath the two hood channels from X −33 toward X −63. The current chassis and motor are excluded. Check both channels with vertical rays before reviewing the silhouette.
+
 ## V36 current design
 
 Maintain the equipment envelope. The high strap pocket spans X −19.44 to −10.56. Check vertical installation with the motor, straps and clips.

@@ -1,5 +1,9 @@
 # 04 · Nose and turbine
 
+## V40 exterior study
+
+Use a rounded inlet lip with a tapered lower opening and a rotor centered at Z20.45. Rotor outer ring radius 7.62. Model 40 radial vanes and a shorter rounded spinner. Preserve the approximately 1 mm rise above the wings at the front axle.
+
 ## V39 exterior study
 
 Set the intake center at Z18.15. Sweep the lip back at 0.56 mm per mm of rise plus a quadratic setback above Z22. Blend the barrel into each shoulder. Aim for 1 mm of crown above the fender at the front axle. Curve the backing forward below Z23 to clear the axle opening.
