@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V51 overhead sweep
+
+Keep the wings close to the cockpit, then progressively increase their spacing through the tips. The approximate crest half-span in mm is 30.55 + 0.00157 × max(0, x − 32)² in study coordinates. Blend from the existing root between x = 34 and 52 mm. Keep the original OBJ-derived wheel lip and smooth shoulder over the tire. Preserve the V50 front, cockpit and afterburner hardware. See the [study](../cad/study51/README.md).
+
 ## V50 exterior study
 
 Use the original OBJ sweep and continuous fender-to-fin mesh. Remove the V49 replacement quarters and avoid the double flare. Protect the wheel opening and inspect the fender with angled illumination.

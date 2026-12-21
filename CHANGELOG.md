@@ -1,5 +1,9 @@
 # Change record
 
+## V51 · rear study
+
+Restored the OBJ-derived rear shoulder, adjusted the outward wing sweep against the overhead reference and recorded wheel lip and ridge measurements. No mechanical release.
+
 ## V50 · reference comparison only
 
 Rear rejected. [Matched camera check](cad/study50/README.md) · [Projected fin spans](evidence/v50-audit.txt). V50 splays the tips beyond the OBJ and retains its boxy outer ledge. The photo shows broad arched ribs flowing into rounded quarters. No model changes.

@@ -1,5 +1,7 @@
 # 1989 Batmobile · motorized print project
 
+[V51 rear wing and wheel arch study](cad/study51/README.md) · Exterior review only.
+
 [V50 rear study](cad/study50/README.md) · Private V47 and V48 inputs · Front shape accepted for this pass. Rear and finish under review.
 
 [V43 exterior study](cad/study43/README.md) · [Hood and side renders](evidence/Batmobile-V43-side.jpg).
