@@ -1,5 +1,9 @@
 # 03 · Hood and front fenders
 
+## V46 exterior study
+
+Use one continuous visible surface across the former donor and canopy boundary. Check slope changes at seven offsets from the spine to the wing, in addition to height.
+
 ## V45 exterior study
 
 Carry the crowned hood surface through the vent strip. Compare centerline heights from X −30 to −20, targeting less than 0.05 mm of drop.

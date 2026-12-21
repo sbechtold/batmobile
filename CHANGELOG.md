@@ -1,5 +1,9 @@
 # Change record
 
+## V46 · continuous hood and cowl
+
+Specs 03 and 05. [Rebuild](cad/study46/README.md) · [Measured sections](evidence/v46-sections.txt). One sampled panel spans the V45 joint while retaining the vent recesses. Worst adjacent slope change over the seven test paths fell from 0.80145 to 0.00174. Reviewed the close-up, side and elevated views and reopened the Blender study. Geometry overlaps remain at the perimeter. Wall thickness, printability and mechanical clearance are outstanding. No production changes.
+
 ## V45 · hood vent surround
 
 Specs 03 and 05. [Rebuild](cad/study45/README.md) · [Measured sections](evidence/v45-sections.txt). Centerline drop from X −30 to −20 changed from 1.85 to approximately 0.02 mm. Only the localized canopy mesh changed. The saved file reopened with 30 mesh objects. Visual study only. Overlapping surfaces and mechanical clearance remain unresolved.

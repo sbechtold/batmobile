@@ -1,5 +1,9 @@
 # 05 · Cockpit and roof intake
 
+## V46 exterior study
+
+Preserve both rows of slots independently of the continuous surface. Terminate the new panel below the upper glass trim. Leave the roof and scoop in place.
+
 ## V45 exterior study
 
 Keep the paired slots recessed independently of the surround. Round into the lower windshield while retaining the roof, scoop and upper glass.
