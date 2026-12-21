@@ -1,6 +1,8 @@
 # 1989 Batmobile · motorized print project
 
-[V43 exterior study](cad/study43/README.md) · [Hood and side renders](evidence/Batmobile-V43-side.jpg) · Awaiting profile review.
+[V44 exterior study](cad/study44/README.md) · Private OBJ required · Awaiting exterior approval.
+
+[V43 exterior study](cad/study43/README.md) · [Hood and side renders](evidence/Batmobile-V43-side.jpg).
 
 Use **V36 shell and V30 chassis with direct M2 strap pilots**, two 26 mm front tires, two 30.25 mm rear tires and four common 19.5 mm rims. [Print guide](cad/wing36/PRINT.md) · [Rebuild](cad/wing36/README.md).
 

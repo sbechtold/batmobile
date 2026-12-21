@@ -1,5 +1,9 @@
 # 04 · Nose and turbine
 
+## V44 exterior study
+
+Retain the donor fan, projecting spinner and lower inlet contour with the same longitudinal adjustment as the front wings.
+
 ## V43 exterior study
 
 Keep the V41 plane, flat fan and spinner reach. Fill out the sides of the spinner and round its end to follow the new three-quarter stills. Retain the open space between the lower lip and the lamp pods.

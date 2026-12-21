@@ -1,5 +1,9 @@
 # Change record
 
+## V44 · donor body and V43 cockpit
+
+Specs 02–08. [Rebuild](cad/study44/README.md). Imported the full donor body, shortened the forward projection by 6 mm and replaced the visible canopy using the V43 mesh. Reopened the saved Blender file and confirmed 30 mesh objects including four wheel pairs and the V43 canopy. Inspected front, rear, high, plan and side renders. This is a private visual study with overlapping surfaces. Assembly clearance, manifold integrity, wall thickness and print fit remain unresolved. No production parts changed.
+
 ## V43 reference review
 
 [OBJ comparison tools](cad/reference_obj/README.md). Verified Blender import and rendered wheelbase-aligned views. No geometry changes.

@@ -1,5 +1,9 @@
 # 06 · Side pipes and intakes
 
+## V44 exterior study
+
+Use the OBJ diagonal sill, recessed mechanical components, angled intake and stepped louvers together.
+
 ## V34 current design
 
 Angle both mouths toward the nose by 0.53 radians from transverse. Use a common tilted axis for each rolled rim and blind recess. Preserve the pump and louvers.

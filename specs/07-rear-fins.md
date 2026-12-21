@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V44 exterior study
+
+Carry the donor wheel arch directly into its fin root. Keep the continuous raised ridge, tapered tips and sculpted grooves on both sides.
+
 ## V37 exterior study
 
 Preserve the V36 web, rib tapers and fin stations.

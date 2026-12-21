@@ -1,5 +1,9 @@
 # 08 · Rear deck and afterburner
 
+## V44 exterior study
+
+Use the donor rear deck, paired vents, lamp housings and exhaust. Blend the V43 canopy out by X 65.
+
 ## V33 current design
 
 Carry the intake into a descending spine. Include paired vents, central exhaust, four outlets and stacked lamps.

@@ -1,5 +1,9 @@
 # 02 · Shell and cavity
 
+## V44 exterior study
+
+The study combines the private OBJ and the V43 upper canopy with overlapping surfaces. The production cavity and fastener design remain separate.
+
 ## V41 exterior study
 
 Close both channels over the study cavity. The roof of the void drops from Z26.95 to Z20.95 between X −1 and −17. This reduces equipment headroom. Verify the revised drive layout and shell thickness before release.

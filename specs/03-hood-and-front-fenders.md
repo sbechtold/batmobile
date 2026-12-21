@@ -1,5 +1,9 @@
 # 03 · Hood and front fenders
 
+## V44 exterior study
+
+Adopt the donor shoulder surfaces from the headlights to the rear arch. Compress the front overhang by 6 mm with a cubic taper ahead of X −87.
+
 ## V43 exterior study
 
 Use a continuous spline over the lamp and front wheel. Remove the local height correction and roll the outer edge into the wheel arch. Check Y 22, 26 and 30 at quarter-millimeter spacing. Widen the center from the inlet toward parallel shoulders at Y ±19.25 by X −49.5. Retain curvature across the full hood.

@@ -1,5 +1,9 @@
 # 05 · Cockpit and roof intake
 
+## V44 exterior study
+
+Keep the native V43 center glass, roof and intake triangles. Blend the perimeter to sampled OBJ heights. Preserve the donor hood, fenders and rear deck beyond the join.
+
 ## V43 exterior study
 
 The broad hood now reaches full width about 34 mm ahead of the center glass datum. Add twin rows of recessed slots following the windshield arc, leaving the canopy and aft geometry definitions in place.
