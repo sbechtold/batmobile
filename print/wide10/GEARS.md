@@ -1,6 +1,6 @@
 # Wide-tip 10T and 18T bevel pair
 
-Print one compound-wide-10T and one bi-cone-wide-18T. Fit both together. Earlier gears with the same counts use different tooth profiles. Use the snap chassis and two hook caps with the split axle, M2×3 locator and motor. The motor spur still has 11 teeth.
+Print one compound-wide-10T and one bi-cone-wide-18T. Fit both together. Earlier gears with the same counts use different tooth profiles. Use the snap chassis and one dual-hook cover with the split axle, M2×3 locator and motor. The motor spur still has 11 teeth.
 
 ![Original and revised 10T and 18T pairs at equal scale](comparison.jpg)
 

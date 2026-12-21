@@ -1,37 +1,38 @@
 head to compound 2.6578 0.0
-seated caps 0.0 0.0
+seated cover 0.0 0.0
+journal 0.25 0.0
+spur with axial float 0.5 0.0
+nearest axle screw 1.3566 0.0
 pilot 0.005 0.0
 clearance 0.15 0.0
-head to shaft 0.5682 0.0
+head to shaft 0.5785 0.0
 nearest axle cap screw 1.9035 0.0
-journal 0.25 0.0
 pilot 0.005 0.0
 clearance 0.15 0.0
-head to shaft 0.5682 0.0
+head to shaft 0.5785 0.0
 nearest axle cap screw 12.1239 0.0
-journal 0.25 0.0
 plate lock 0.5425 0.0
 plate can 2.0131 0.0
 plate flange 1.5064 0.0
 plate hub 5.0068 0.0
 plate pinion 1.3718 0.0
 plate spur 0.25 0.0
-caps lock 1.6 0.0
-caps can 5.35 0.0
-caps flange 0.6 0.0
-caps hub 2.7439 0.0
-caps pinion 0.55 0.0
-caps spur 0.75 0.0
-drop 0 0.25 0.0
-drop 1 0.25 0.0
-drop 2 0.25 0.0
-drop 3 0.25 0.0
-drop 4 0.25 0.0
-drop 5 0.3946 0.0
-drop 6 0.75 0.0
-drop 7 0.75 0.0
-drop 8 0.8793 0.0
-Cover Vector: (-57.50000000000008, -4.47909359953699, 14.523178353100475)
+cover lock 1.6 0.0
+cover can 4.8918 0.0
+cover flange 0.6 0.0
+cover hub 1.8922 0.0
+cover pinion 0.55 0.0
+cover spur 0.75 0.0
+drop 0 clear
+drop 1 clear
+drop 2 clear
+drop 3 clear
+drop 4 clear
+drop 5 clear
+drop 6 clear
+drop 7 clear
+drop 8 clear
+Cover Vector: (-57.499999999999964, -7.563292046256325, 15.324765881649064)
 front-axle-76-x1 -13.2 cap, pilots, rotation and drop pass
 front-axle-76-x1 13.2 cap, pilots, rotation and drop pass
 rear-axle-86-x1 -15 cap, pilots, rotation and drop pass
@@ -40,16 +41,16 @@ Spur and journal unchanged
 plate 3.95 minimum distance 1.7331969736113941 overlap 0.0
 cover 3.95 minimum distance 2.819999999999993 overlap 0.0
 plate 4.65 minimum distance 1.236739665410631 overlap 0.0
-cover 4.65 minimum distance 2.069999999999993 overlap 0.0
+cover 4.65 minimum distance 1.7944765855251688 overlap 0.0
 ring plate 2.1 -0.2 0.8049999999999997 0.0
-ring cover 2.1 -0.2 1.352248692528152 0.0
+ring cover 2.1 -0.2 1.3522486925281516 0.0
 ring plate 2.1 0 0.8049999999999997 0.0
-ring cover 2.1 0 1.352248692528152 0.0
+ring cover 2.1 0 1.3522486925281516 0.0
 ring plate 2.1 0.2 0.8049999999999997 0.0
-ring cover 2.1 0.2 1.3267356444172524 0.0
+ring cover 2.1 0.2 1.326735644417252 0.0
 ring plate 3.16 -0.2 0.8049999999999997 0.0
-ring cover 3.16 -0.2 1.352248692528152 0.0
+ring cover 3.16 -0.2 1.3522486925281516 0.0
 ring plate 3.16 0 0.8049999999999997 0.0
-ring cover 3.16 0 1.352248692528152 0.0
+ring cover 3.16 0 1.3522486925281516 0.0
 ring plate 3.16 0.2 0.8049999999999997 0.0
-ring cover 3.16 0.2 1.3267356444172524 0.0
+ring cover 3.16 0.2 1.3267356444172522 0.0

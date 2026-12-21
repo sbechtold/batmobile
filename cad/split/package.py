@@ -4,7 +4,7 @@ from zipfile import ZipFile,ZIP_DEFLATED
 def snap():
     root=Path('print/snap')
     files={'03-split-drive/'+n:root/n for n in ['SNAP.md','snap-assembly.jpg']}
-    for name in ['chassis','compound-cap-x2','test-mount-x1']:
+    for name in ['chassis','compound-cover-x1','test-mount-x1']:
         folder='01-new' if name=='chassis' else '03-split-drive'
         files[folder+'/'+name+'.stl']=root/(name+'.stl')
         files['CAD/'+name+'.step']=root/(name+'.step')

@@ -13,7 +13,7 @@ Print the 76 mm front shaft, one cap and the optional test seat. The test seat d
 | Part | Total production quantity | Print position |
 | --- | ---: | --- |
 | Split chassis | 1 | Flat bottom on bed |
-| Compound hook cap | 2 | Broad hooked side down |
+| Compound cover | 1 | Flat U face down, hooks up |
 | Bearing cap | 4 | Stand on the supplied end, semicircle vertical |
 | Front axle 76 mm | 1 | Long flat down, locating hole up |
 | Rear axle 86 mm | 1 | Long flat down |
@@ -26,7 +26,7 @@ Use the B test profile at 100% scale in mm. Start with solid PETG and 0.12 mm la
 ## Fasteners
 
 - Eight M2×8 screws, two per axle cap. Flat underside, head up to 4 mm wide × 2 mm high. Each passes through a 2.30 mm cap hole into a 1.65 mm pilot 5 mm deep. Nominal engagement is 4 mm. No inserts or washers.
-- Two M2×6 screws, one per compound cap, Ø4 × 2 mm head maximum.
+- Two M2×6 screws, one per arm of the compound cover, Ø4 × 2 mm head maximum.
 - One M2×3 flat-point headless set screw in the 18T bi-cone hub. The hub takes the threads. The axle has a blind clearance hole for the tip. For a headed alternative see SNAP.md. The old 2 mm screw is too short to locate the shaft reliably.
 - Four M2×6 wheel screws with the same head limit. No washers. Heads sit 0.30 mm below the wheel face.
 
@@ -35,7 +35,7 @@ Use the B test profile at 100% scale in mm. Start with solid PETG and 0.12 mm la
 1. Disconnect power. Check both bare shafts in the lower saddles. The 3.60 mm journals fit 4.00 mm bores. Each 5.60 mm groove straddles a 5.20 mm mount. Target 0.20 mm radial clearance and 0.40 mm total side play. Remove the front axle to install the gear.
 2. Slide the bi-cone onto the front shaft. Its long hub belongs on the side with the locating hole. The hole center is 34.15 mm from the nearer end, 3.85 mm off center. Line up both holes using a blunt pin, remove it and start the M2×3 by hand. The tip should enter the axle hole and the headless outer end should sit just below the hub surface. Stop at light contact. Do not drive through the shaft.
 3. Lower the shaft and gear into the open front saddles with the short steep gear face toward the compound pinion. Fit the rear shaft. Seat all four caps with the curved faces down. Check free rotation after each pair of screws. Shoulders must stay outside the caps. Verify that the hub clears the pad throughout rotation.
-4. Drop in the compound gear, turning the front shaft slightly to mesh the teeth. Snap both motor-side hooks into place and install one outer M2×6 per cap. Before fitting the motor, turn the compound gear by hand through several revolutions in each direction. Repeat with the axle gently pushed to each side. Apply light drag to a wheel and watch for the compound shaft lifting or the teeth jumping. Stop if the gears bind or the shaft shifts.
+4. Drop in the compound gear, turning the front shaft slightly to mesh the teeth. Snap both motor-side hooks into place and install one outer M2×6 per arm. Before fitting the motor, turn the compound gear by hand through several revolutions in each direction. Repeat with the axle gently pushed to each side. Apply light drag to a wheel and watch for the compound shaft lifting or the teeth jumping. Stop if the gears bind or the shaft shifts.
 5. Align the six tire keys. Seat each rim on its internal shoulder and install one recessed M2×6 screw per wheel. Check gaps between inner rim faces of 52 mm front and 62 mm rear. Both front wheels must turn together when the compound gear turns. Check again after seating the shell.
 
 The CAD checks do not establish printed friction, thread strength, tooth backlash or service life.

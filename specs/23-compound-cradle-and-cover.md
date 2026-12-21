@@ -2,7 +2,7 @@
 
 ## Current compound mount
 
-Replace the entire four-post cover and cradle with two 3.60 mm wide supports, two identical 2 mm bridge caps with motor-side snaps and one outer M2×6 per cap. Use 4.10 mm seats around 3.60 mm journals. [Rebuild and checks](../cad/snap/README.md) · [Test first](../print/snap/SNAP.md)
+Replace the entire four-post cover and cradle with two 3.60 mm wide supports, one 2.60 mm thick U-shaped cover with a 3.10 mm wide outer crossbar, two motor-side snaps and two outer M2×6 screws. Use 4.10 mm seats around 3.60 mm journals. [Rebuild and checks](../cad/snap/README.md) · [Test first](../print/snap/SNAP.md)
 
 ## Wide-tip production pair
 

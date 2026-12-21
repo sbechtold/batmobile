@@ -36,15 +36,15 @@ part('split/front-axle-76-x1',(x,-38,11),(0,0,90),(.97,.4,.045))
 part('wide10/bi-cone-wide-18T',(x,5.69839,13),(90,0,0),(.02,.46,.38))
 bolt(x,3.84839,17.35,2,2)
 part('wide10/compound-wide-10T',(-68.17,-4.80161,13),(0,90,0),(.83,.57,.23))
+part('snap/compound-cover-x1',(-57.5,0,27.35),(180,0,0),(.035,.39,.89))
 for cx in [-62.85,-52.15]:
-    part('snap/compound-cap-x2',(cx+1.8,0,10),(0,-90,0),(.035,.39,.89))
     bolt(cx,-10.35,28,1,6)
     bolt(cx,-10.35,34,2,2)
 bpy.ops.object.camera_add()
 
 cam=s.camera=bpy.context.object
 target=Vector((-61,-4,18))
-cam.location=target+Vector((88,45,48))
+cam.location=target+Vector((65,65,65))
 cam.rotation_euler=(target-cam.location).to_track_quat('-Z','Y').to_euler()
 cam.data.type='ORTHO'
 cam.data.ortho_scale=64

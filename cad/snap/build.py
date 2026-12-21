@@ -66,14 +66,33 @@ def tower(x,s):
     cheek=box(x+s*1.95,Y,5,.7,5,6.35)
     return post.fuse(cheek).cut(journal(x)).cut(box(x,Y,13,5,4.1,4)).cut(pin(x,SY,9.75,.825,6)).clean()
 
-def retainer():
-    body=profile(0,[(-12.8,14.75),(-1.14,14.75),(-.78,14.39),(-.78,8.62),
-        (-1.38,8.62),(-1.38,8.32),(-.66,7.45),(.27,7.45),(.27,16.1),
-        (-.38,16.75),(-12.8,16.75)])
-    return body.cut(journal(0)).cut(pin(0,SY,14,1.15,4))
+TOP=17.35
+MID=sum(XS)/2
 
-def install(cap,x):
-    return cap.translate((0,0,-W/2)).rotate((0,0,0),(0,1,0),-90).translate((x,0,0))
+def cover():
+    # Crossbar lies outside the complete tooth sweep. Keep the motor slot open.
+    body=box(MID,-14.30,14.75,14.3,3.1,TOP-14.75)
+    for x,sign in zip(XS,(-1,1)):
+        arm=(cq.Workplane('YZ',origin=(x-W/2,0,0))
+             .moveTo(-15.85,14.75).lineTo(-1.33,14.75)
+             .radiusArc((-.78,14.20),.55)
+             .lineTo(-.78,8.62).lineTo(-1.38,8.62).lineTo(-1.38,8.32)
+             .lineTo(-.66,7.45).lineTo(.27,7.45).lineTo(.27,TOP)
+             .lineTo(-15.85,TOP).close().extrude(W).val())
+        # Extra material outside each screw, away from the rotating spur.
+        ear=pin(x+sign*.4,SY,14.75,2.2,TOP-14.75)
+        body=body.fuse(arm,ear).cut(journal(x)).cut(pin(x,SY,14,1.15,4))
+    body=body.clean().Solids()[0]
+    corners=[e for e in body.Edges() if e.BoundingBox().zlen>2.59
+             and any(abs(e.Center().y-y)<.001 for y in (-15.85,-12.75))]
+    return body.fillet(1.2,corners).clean()
+
+def install(part):
+    return part.rotate((0,0,0),(1,0,0),180).translate((MID,0,TOP))
+
+def export_cover():
+    save(cover().translate((-MID,0,-TOP)).rotate((0,0,0),(1,0,0),180),
+         'compound-cover-x1')
 
 if __name__=='__main__':
     plate=read('print/split/chassis.step')
@@ -82,6 +101,6 @@ if __name__=='__main__':
     for x,s in zip(XS,[1,-1]):
         plate=plate.fuse(tower(x,s))
     plate=plate.clean()
-    save(retainer().rotate((0,0,0),(0,1,0),90).translate((0,0,W/2)),'compound-cap-x2')
+    export_cover()
     save(plate.intersect(box(-64,0,2,36,36,30)).translate((0,0,-3)),'test-mount-x1')
     save(plate,'chassis')

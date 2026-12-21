@@ -1,5 +1,9 @@
 # Change record
 
+## One-piece compound cover
+
+Joined the two arms with a 3.10 mm outer crossbar, increased thickness to 2.60 mm and rounded the hook roots and screw ears. Reuse the snap plate, test mount and both M2×6 screws. The closed single-region STL and STEP passed journal and rotation checks. Minimum cover gaps were 0.50 mm at full spur travel, 0.55 mm at the pinion and 0.60 mm at the flange. Verified the three drivetrain archives. Hook fatigue, layer adhesion and strength under load still need testing. [Fit guide](print/snap/SNAP.md) · [Checks](evidence/snap.txt)
+
 ## Compound mount · motor-side hooks
 
 Replaced four posts and the 3 mm cover with two 2 mm hook caps and two outer M2×6 screws. Added headed locator relief and a 36 mm test section. Reuse the wide-tip gears, shafts and axle caps. Exported single solids and closed single-region meshes. The Ø4 × 2 seated head sweep cleared the plate by 0.54 mm including front axle travel. Motor pinion and flange cleared caps by 0.55 and 0.60 mm. Drop, shaft, bevel and package checks passed. Test the actual hardware, PETG hooks, motor fit and loaded rotation before use. [Results](evidence/snap.txt) · [Guide](print/snap/SNAP.md)

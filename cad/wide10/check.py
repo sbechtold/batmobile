@@ -10,7 +10,7 @@ print('Spur and journal unchanged')
 plate=read('print/snap/chassis.step')
 import runpy
 snap=runpy.run_path('cad/snap/build.py')
-cover=cq.Compound.makeCompound([snap['install'](read('print/snap/compound-cap-x2.step'),x) for x in snap['XS']])
+cover=snap['install'](read('print/snap/compound-cover-x1.step'))
 for (x,r),(end,R) in zip([(x,r) for x,_,r,*a in PIN],[(x,r) for x,_,r,*a in PIN[1:]]):
     cone=cq.Solid.makeCone(r,R,end-x,(X+x,Y,13),(1,0,0))
     for label,item in [('plate',plate),('cover',cover)]:
