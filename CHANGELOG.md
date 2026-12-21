@@ -1,5 +1,9 @@
 # Change record
 
+## V38 · cockpit profile review
+
+Updated spec 05. Moved the windshield aft, reshaped the glazing, lifted the rear roof and reshaped the intake. [Side render](evidence/Batmobile-V38-side.jpg) · [Photo measurements](evidence/v38-profile.txt). Mean absolute height difference at eight traced cockpit points dropped from 1.63 to 0.21 mm. These are approximate photo comparisons. The existing nose and fins remain outside this adjustment. No change to production hardware. Mechanical clearances and printing deferred until profile approval.
+
 ## Direct M2 chassis mounts
 
 Converted four motor and four battery insert seats to 1.65 × 4.6 mm blind pilots. The updated V36 package substitutes the revised plate only. Original V30 files remain the generator inputs. Verified eight local additions, zero material removed, four unchanged body counterbores, 14 direct pilots, STEP validity and a connected STL with no boundary or nonmanifold edges. M2×6 assumes 3 mm feet. Printed thread grip remains untested.

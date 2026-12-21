@@ -1,5 +1,9 @@
 # 05 · Cockpit and roof intake
 
+## V38 exterior study
+
+Set the center windshield base at X −15.20, moving it aft 8.45 mm. Retain the split glass. Sweep the lower edge up to a rounded rear corner. Shape the roof into the scoop at X29.45 with a 51.3 mm crown at X33.5. Blend the fairing back into the existing deck by X62. Check the side silhouette against the same eight wheel-aligned photo landmarks as V37.
+
 ## V37 exterior study
 
 Translate V36 windshield, glass, roof and intake down 4.3 mm together. Return to deck height from X33 to X83.
