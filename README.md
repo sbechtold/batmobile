@@ -1,5 +1,7 @@
 # 1989 Batmobile · motorized print project
 
+[V61 overhead alignment](cad/study61/README.md) · Exterior review only.
+
 [V60 straight fin flare](cad/study60/README.md) · Exterior review only.
 
 [V59 shark fin study](cad/study59/README.md) · Exterior review only.

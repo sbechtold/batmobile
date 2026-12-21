@@ -1,0 +1,16 @@
+CHECK V61 tire outer 47.0 stations missing 0.25 mm cover 0
+CHECK V61 tire.001 outer 47.0 stations missing 0.25 mm cover 0
+CHECK nonadjacent fin triangle intersections 0
+CHECK protected vertices 84918
+CHECK side -1 maximum crown height change 0.087
+CHECK -1 V60 45 to 105 mm edge deviation from parallel lines [1.87  1.182 1.516 1.094]
+CHECK -1 V60 center offsets at 105 through 112 mm [-0.243 -0.286 -0.331 -0.378 -0.431 -0.488 -0.547 -0.63 ]
+CHECK -1 V61 45 to 105 mm edge deviation from parallel lines [0.089 0.064 0.045 0.021]
+CHECK -1 V61 center offsets at 105 through 112 mm [-0.063 -0.065 -0.06  -0.059 -0.058 -0.057 -0.058 -0.083]
+CHECK -1 max absolute midpoint offset from parallel guide 45 to 112.5 0.0224
+CHECK side 1 maximum crown height change 0.072
+CHECK 1 V60 45 to 105 mm edge deviation from parallel lines [1.87  1.182 1.516 1.094]
+CHECK 1 V60 center offsets at 105 through 112 mm [-0.243 -0.286 -0.331 -0.378 -0.431 -0.488 -0.547 -0.63 ]
+CHECK 1 V61 45 to 105 mm edge deviation from parallel lines [0.073 0.053 0.036 0.019]
+CHECK 1 V61 center offsets at 105 through 112 mm [-0.063 -0.065 -0.06  -0.059 -0.058 -0.057 -0.058 -0.083]
+CHECK 1 max absolute midpoint offset from parallel guide 45 to 112.5 0.0224

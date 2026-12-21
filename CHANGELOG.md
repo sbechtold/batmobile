@@ -1,5 +1,9 @@
 # Change record
 
+## V61 · straight overhead fin edges
+
+Rebuilt the rolled crowns on straight guides from V60. Maximum sampled edge deviation before taper fell from 1.870 to 0.089 mm. Sampled side heights changed by at most 0.087 mm. Tire coverage and upper rear overlap checks passed. See [results](evidence/v61-profile.txt). Production files unchanged. Physical fit and printability remain unverified.
+
 ## V60 · straight fin flare
 
 Straightened both bare fins laterally. The maximum sampled upper panel offset fell from 0.902 to 0.040 mm. Side coordinates, wheel protection, tire coverage and fin overlap checks passed. See [results](evidence/v60-profile.txt). Production files unchanged. Physical fit and printability remain unverified.

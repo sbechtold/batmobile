@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V61 overhead alignment
+
+Use a single straight crest guide per side with 0.196 mm outward travel per mm rearward. Hold the sampled inner and outer edges within 0.10 mm of parallel lines before the tip taper and track the midpoint through the taper. Keep ribs off. See [study](../cad/study61/README.md).
+
 ## V60 straight outward flare
 
 Keep V59 X and Z. Target |Y| = 35.35 + 0.163(X − 80) + 0.18(Z − 42) mm for the exposed fin midplane. Blend into the quarter at the root, retain the rolled perimeter and defer ribs. See [study](../cad/study60/README.md).
