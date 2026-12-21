@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V85 · Lateral continuity
+
+Keep V84 side arcs, tip stations and crown bevel. Reduce the turn toward the center at the ends of all four outer folds. Use a gradual taper along the bottom fold into the fender. Inspect from below and above. Preserve XZ reflection. See [measurements](../evidence/v85-ribs.txt).
+
 ## V84 · One arc per spine
 
 Use a single concave-down parabola for each outer ridge in the XZ projection. Only the upper surface of the crown gets a bevel. Keep V83 plan coordinates. Compare the mesh edge crossings with each guide and preserve four distinct trailing peaks. See [measurements](../evidence/v84-ribs.txt).

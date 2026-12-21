@@ -1,5 +1,9 @@
 # Change record
 
+## V85 · Lateral spine correction
+
+Reduced the inward hook on all four sampled ridges. The lowest changed from 3.277 to 1.480 mm. X and Z remain identical to V84. Symmetry and local intersection checks passed. See [results](evidence/v85-ribs.txt) and [limitations](cad/study85/README.md). No mechanical changes.
+
 ## V84 · Continuous spine arcs
 
 Revised the height of all four outer ridges, retaining the V83 plan coordinates. Compared measured ridge traces with single-arc guides, checked reflection and local intersections. See [results](evidence/v84-ribs.txt) and [study limitations](cad/study84/README.md). No mechanical changes.
