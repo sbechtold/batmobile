@@ -1,5 +1,9 @@
 # 05 · Cockpit and roof intake
 
+## V41 exterior study
+
+Retain the V40 glass and roof profile. Sweep the cowl along the lower windshield arc, rising over the last 13 mm to meet the cone and both shoulders. Review the overhead and high three-quarter views.
+
 ## V38 exterior study
 
 Set the center windshield base at X −15.20, moving it aft 8.45 mm. Retain the split glass. Sweep the lower edge up to a rounded rear corner. Shape the roof into the scoop at X29.45 with a 51.3 mm crown at X33.5. Blend the fairing back into the existing deck by X62. Check the side silhouette against the same eight wheel-aligned photo landmarks as V37.

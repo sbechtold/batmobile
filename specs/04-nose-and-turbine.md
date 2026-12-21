@@ -1,5 +1,9 @@
 # 04 · Nose and turbine
 
+## V41 exterior study
+
+Cut the inlet with plane X = −97.55 + 0.74 (Z − 10), rolling the outside edge into the cone. Keep 40 radial vanes in a common plane X = −85.46 ahead of the backing at −84.65. The spinner extends to nominal X −97.18. Keep these features clear of the future drivetrain.
+
 ## V40 exterior study
 
 Use a rounded inlet lip with a tapered lower opening and a rotor centered at Z20.45. Rotor outer ring radius 7.62. Model 40 radial vanes and a shorter rounded spinner. Preserve the approximately 1 mm rise above the wings at the front axle.

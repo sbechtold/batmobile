@@ -1,0 +1,5 @@
+Open or nonmanifold edges 0
+Regions 1
+Stock plate vertices inside intake envelope 9
+Example X Y Z [-78.82  -4.4    9.5 ]
+Vertical hits in channels above Z18 20768 minimum Z 23.95119985765111

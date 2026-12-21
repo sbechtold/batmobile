@@ -1,5 +1,13 @@
 # Change record
 
+## V41 · tapered center and planar fan
+
+Specs 02–05. Rebuilt the upper hood as a widening circular section all the way to a wrapped cowl. Separated the wing shoulders and cut the inlet diagonally with a rolled lip. The fan faces are planar and the spinner projects forward. The V40 side silhouette changes by at most 0.226 mm at 0.25 mm sampling. The 139 mm wheelbase and 36.46 mm overhang remain. Six front landmarks average 0.248 mm absolute error against the scaled photograph.
+
+One mesh region, zero boundary or nonmanifold edges. All 20,768 channel probes hit above Z18. The lowered inner ceiling and nine stock chassis vertices inside the intake envelope require mechanical reconciliation before printing. Small vane reproduction, wall thickness and physical fit are unverified. No production files changed.
+
+[Views](evidence/Batmobile-V41-side.jpg) · [Profile](evidence/v41-profile.txt) · [Checks](evidence/v41-checks.txt) · [Build](cad/study41/README.md)
+
 ## Hex B screw-retained drive
 
 B slid through the user test. Preserve the 4.30 socket and 4.00 shaft. Recess four M2×6 wheel screws and locate the bi-cone with an M2×2 set screw. [Assembly](print/hex-b/PRINT.md). Preserved wheel and tooth exteriors, 68/78 tracks and M2 chassis. Seven valid single solids and closed connected meshes. Checked axle fit, spacer and hub clearance, driver access, screw seats and both archives. Printed pilots, tooth mesh, axial play and under-load drive remain untested.

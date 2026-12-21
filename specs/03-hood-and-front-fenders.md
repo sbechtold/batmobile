@@ -1,5 +1,9 @@
 # 03 · Hood and front fenders
 
+## V41 exterior study
+
+Use circular upper sections whose radii grow by 0.096 mm per mm of travel toward the windshield. Hold the crown at Z32.65. Keep the two broad, radiused rectangular wings independent. Compare the side envelope with V40 in 0.25 mm bins.
+
 ## V40 exterior study
 
 Continue the round center section to X −59 before easing into the hood. Remove the center groove, taper the front of the fender seams and form two independent shoulders. Keep the V39 overhang. Check upper elevation every 0.25 mm against V39 with a 0.20 mm limit.

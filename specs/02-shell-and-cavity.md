@@ -1,5 +1,9 @@
 # 02 · Shell and cavity
 
+## V41 exterior study
+
+Close both channels over the study cavity. The roof of the void drops from Z26.95 to Z20.95 between X −1 and −17. This reduces equipment headroom. Verify the revised drive layout and shell thickness before release.
+
 ## V40 exterior study
 
 Lower the study cavity ceiling by up to 5 mm beneath the two hood channels from X −33 toward X −63. The current chassis and motor are excluded. Check both channels with vertical rays before reviewing the silhouette.
