@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V70 · Crown line
+
+Keep the upper edge straight in elevation from X45 through X78, then turn smoothly to the existing point. Retain plan flare, trailing edge, central deck, inner roots and wheel coverage. No ribs. See [study](../cad/study70/README.md).
+
 ## V69 · Inner wall continuity
 
 Use one smooth surface to guide the inside of each fin and the neighboring deck panels. Reduce longitudinal undulations and blend away the abrupt panel boundary. Keep the V68 center arc, fin silhouette, plan flare, vents and rear hardware. Defer ribs and trailing-edge changes. See [study](../cad/study69/README.md).

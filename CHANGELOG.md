@@ -1,5 +1,9 @@
 # Change record
 
+## V70 · Upper fin ridge
+
+Changed only crown height and corresponding normals. Added matched comparison cameras and ten other views. Maximum departure from a straight fit on X45–78 fell from 0.4953 to 0.0081 mm or less. Verified reflection, protected tip, local overlap checks and sampled tire cover. See [evidence](evidence/v70-profile.txt). Exterior study only. No physical print or fit tests.
+
 ## V69 · Inner wall and deck
 
 Extended the shared surface across three meshes. Protected the leading lip after finding local overlaps during development. Verified lower longitudinal second differences on both test strips, unchanged center samples, side rake, reflection, tire coverage and local triangle checks. See [evidence](evidence/v69-profile.txt). Exterior study only. No physical print or fit tests.

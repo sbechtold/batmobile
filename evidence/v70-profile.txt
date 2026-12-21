@@ -1,0 +1,37 @@
+CHECK Z shift range mm -0.1887395666427949 0.7986940023127715 min vertical scale 0.9356739941192597
+CHECK V70 tire outer 47.0 stations missing 0.25 mm cover 0
+CHECK V70 tire.001 outer 47.0 stations missing 0.25 mm cover 0
+CHECK nonadjacent fin triangle intersections 0
+CHECK symmetry 34 objects 456399 456399 on plane 2445
+CHECK reflected world max delta 0.0
+CHECK max crown center error mm 0.053
+CHECK width at 0.45 mm depth X45:85 step 5 [3.002 3.006 3.021 2.658 2.432 2.251 2.135 2.106 2.08 ]
+CHECK max crown center error mm 0.053
+CHECK width at 0.45 mm depth X45:85 step 5 [3.002 3.006 3.021 2.658 2.432 2.251 2.135 2.106 2.08 ]
+CHECK tip and wheel protection verified 97591
+CHECK Batmobile-V69-study.blend max side offset from best straight line Z29-48.75 mm 0.016
+CHECK center heights X40-94 step 2 [50.7359, 50.3398, 49.8651, 49.3232, 48.7238, 48.0754, 47.3851, 46.659, 45.9023, 45.1195, 44.3143, 43.4832, 42.5035, 41.5016, 40.5677, 39.6339, 38.7003, 37.7668, 36.8333, 35.8998, 34.9663, 34.0328, 33.0993, 32.0802, 31.0091, 29.231, 27.3746, 26.3156]
+CHECK Y 17 RMS second difference mm over 0.5 mm samples 0.01682
+CHECK Y 19 RMS second difference mm over 0.5 mm samples 0.00469
+CHECK Y 21 RMS second difference mm over 0.5 mm samples 0.00237
+CHECK maximum Y reversal X70-94 mm 0.0
+CHECK V48 intake through rear arch positive side nonadjacent triangle overlaps 0
+CHECK Circle.004_Circle.012 positive side nonadjacent triangle overlaps 0
+CHECK Circle_Circle.002 positive side nonadjacent triangle overlaps 0
+CHECK S 26 36 longitudinal RMS second difference mm 0.004025
+CHECK S 36 49 longitudinal RMS second difference mm 0.001572
+CHECK rise slope and maximum height residual mm 0.31649886783284037 0.49533943547513104
+CHECK bend heights 78-106 step 2 [51.701, 52.374, 52.959, 53.473, 53.911, 54.288, 54.604, 54.865, 55.07, 55.215, 55.303, 55.343, 55.329, 55.256, 55.147]
+CHECK Batmobile-V70-study.blend max side offset from best straight line Z29-48.75 mm 0.016
+CHECK center heights X40-94 step 2 [50.7359, 50.3398, 49.8651, 49.3232, 48.7238, 48.0754, 47.3851, 46.659, 45.9023, 45.1195, 44.3143, 43.4832, 42.5035, 41.5016, 40.5677, 39.6339, 38.7003, 37.7668, 36.8333, 35.8998, 34.9663, 34.0328, 33.0993, 32.0802, 31.0091, 29.231, 27.3746, 26.3156]
+CHECK Y 17 RMS second difference mm over 0.5 mm samples 0.01682
+CHECK Y 19 RMS second difference mm over 0.5 mm samples 0.00469
+CHECK Y 21 RMS second difference mm over 0.5 mm samples 0.00237
+CHECK maximum Y reversal X70-94 mm 0.0
+CHECK V48 intake through rear arch positive side nonadjacent triangle overlaps 0
+CHECK Circle.004_Circle.012 positive side nonadjacent triangle overlaps 0
+CHECK Circle_Circle.002 positive side nonadjacent triangle overlaps 0
+CHECK S 26 36 longitudinal RMS second difference mm 0.004012
+CHECK S 36 49 longitudinal RMS second difference mm 0.001574
+CHECK rise slope and maximum height residual mm 0.3100144397077974 0.008041846616080761
+CHECK bend heights 78-106 step 2 [51.571, 52.19, 52.776, 53.318, 53.799, 54.214, 54.562, 54.842, 55.058, 55.211, 55.304, 55.343, 55.329, 55.256, 55.147]
