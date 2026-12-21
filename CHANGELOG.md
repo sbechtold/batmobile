@@ -1,5 +1,9 @@
 # Change record
 
+## V54 · rear fin study
+
+Broadened and recessed the arches below the V53 crowns. Checked protected coordinates, affected triangle normals and projected tire coverage. See [geometry checks](evidence/v54-arches.txt). No production changes. Wall thickness and physical fit unverified.
+
 ## V53 · rear study
 
 Widened both rear fenders over the 30.25 mm tires and spread the lower fin ribs. Kept the wheels, upper sweep, afterburner and lower hardware. Checked projected coverage, arch profile and triangle orientation against V52. See [results](evidence/v53-cover.txt). Inner clearance and printable thickness unverified. No production changes.

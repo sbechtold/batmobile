@@ -1,0 +1,8 @@
+CHECK V53 tire outer 47.0 stations missing 0.25 mm cover 0
+CHECK V53 tire.001 outer 47.0 stations missing 0.25 mm cover 0
+CHECK moved 3020 max mm 3.2673774
+CHECK fixed crown vertices 472
+CHECK affected triangles 6328 normal reversals 0 collapsed 0
+CHECK mesh objects 34 other objects unchanged, protected coordinates unchanged
+CHECK V54 tire outer 47.0 stations missing 0.25 mm cover 0
+CHECK V54 tire.001 outer 47.0 stations missing 0.25 mm cover 0

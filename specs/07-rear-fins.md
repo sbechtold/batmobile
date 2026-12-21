@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V54 fin arches
+
+Broaden the arches toward the deck with a deeper recess between successive ribs. Preserve the V53 crown sweep at and above 49 mm, fenders, rear hardware and tire coverage. The photo guides the curvature. See [study](../cad/study54/README.md).
+
 ## V53 rear tire cover and fin ribs
 
 Keep wheel positions and sizes unchanged. Extend the outer lip over the tread by at least 0.25 mm in plan at the sampled stations. Preserve the rounded rear return and wheel aperture in side view. Flare lower ribs toward the outside while retaining the V51 sweep at the top. Hold the mesh above 48 mm fixed. See [study](../cad/study53/README.md).
