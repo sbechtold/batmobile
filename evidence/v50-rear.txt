@@ -1,0 +1,4 @@
+EDIT Circle.004_Circle.012 267 [ 86.17729  -18.999893  13.016586]
+EDIT Circle_Circle.002 10272 [ 34.37684  -48.04446    3.633737]
+RIM radial reduction at r=12 mm 1.1960000000000004
+LIP max movement 0.0

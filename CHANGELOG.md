@@ -1,5 +1,9 @@
 # Change record
 
+## V50 · OBJ rear sweep and thin arch
+
+[Rebuild](cad/study50/README.md) · [Checks](evidence/v50-rear.txt). Specs 07 and 08. Removed the V49 overlay, restored the OBJ-based fender, softened the quarter and compressed the upper deck rim. Wheel lip unchanged against V47. Rear, oblique, profile and angled-light review show squarer outer shoulders than the photograph. No production or drivetrain change. Solid integration, fit and print checks pending.
+
 ## Coarse 5T and 9T bevels
 
 Replaced both bevels together. Retain the motor spur, reduction, split chassis, axle, locator and cover. [Validation](evidence/coarse.txt) includes STEP, STL, cover, plate, V36 shell drop and 720 synchronized mesh samples. Matched gear, split and full archives carry the revised instructions. Physical print, torque and running quality remain unverified.

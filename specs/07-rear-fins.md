@@ -1,5 +1,9 @@
 # 07 · Rear fins
 
+## V50 exterior study
+
+Use the original OBJ sweep and continuous fender-to-fin mesh. Remove the V49 replacement quarters and avoid the double flare. Protect the wheel opening and inspect the fender with angled illumination.
+
 ## V49 exterior study
 
 V36 is the intended fin reference. Use a single swept membrane per side with four tapering ribs and curved scallops. Keep the top close to the roof height. Match the flared upper corners and continuous rising shoulder of the supplied rear photograph.

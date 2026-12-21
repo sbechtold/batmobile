@@ -1,5 +1,9 @@
 # 08 · Rear deck and afterburner
 
+## V50 exterior study
+
+Thin the visible arch above the afterburner while retaining the separate nozzle, lamps, outlets and continuous intake crown. See cad/study50 for radial taper and limits.
+
 ## V49 exterior study
 
 Use a domed quarter that rolls around the lamp housings and flows into the wing. Retain the V48 center deck, louvers, afterburner, lamps and exhaust components. Recheck the rebuilt quarter against the tires before production.
