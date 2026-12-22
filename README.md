@@ -1,5 +1,9 @@
 # 1989 Batmobile · motorized print project
 
+## V105 • Keyed spring seats
+
+Print two identical 4.30 mm AF hex cups with 0.20 mm raised contact rings. Keep V104 spring space at 5.702 mm centered. V102 drivetrain unchanged. Mesh and nominal bore and axial checks passed. Physical preload, clearance and wear unverified. [Dimensions and instructions](cad/spring105/README.md)
+
 ## V104 • Spring seat trial for 6 mm OD
 
 Assume 0.5 mm wire and 7 mm cut length. Two 0.5 mm floors give 1.10–1.50 mm nominal compression. Check washer thickness and cut end. V102 drivetrain unchanged. Mesh and nominal bore and axial checks passed. Physical preload, clearance and wear unverified. [Dimensions and instructions](cad/spring104/README.md)

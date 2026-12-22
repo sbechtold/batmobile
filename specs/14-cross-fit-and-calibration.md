@@ -1,5 +1,9 @@
 # 14 · Hex fit and calibration
 
+## V105 • Keyed spring seats
+
+Print two identical 4.30 mm AF hex cups with 0.20 mm raised contact rings. Keep V104 spring space at 5.702 mm centered. V102 drivetrain unchanged. Mesh and nominal bore and axial checks passed. Physical preload, clearance and wear unverified. [Dimensions and instructions](../cad/spring105/README.md)
+
 ## V102 • Extended pair with V99 tooth widths restored
 
 Replace both V101 gears together. Keep the 0.60 mm extension, 7T/14T ratio, axle, locator, chassis and mounts. Minimum root and crest chords meet or exceed V99 on both parts. Static assembly, sweeps and sampled rotation passed. First contact reached the extension in 27/104 centered samples each way. Motor pinion modeled as an envelope. Print fit and loaded durability remain unverified. [Print and test](../cad/drive102/README.md) · [Checks](../evidence/v102-drive.txt)

@@ -1,5 +1,9 @@
 # Change record
 
+## V105 • Keyed spring seats
+
+Print two identical 4.30 mm AF hex cups with 0.20 mm raised contact rings. Keep V104 spring space at 5.702 mm centered. V102 drivetrain unchanged. Mesh and nominal bore and axial checks passed. Physical preload, clearance and wear unverified. [Dimensions and instructions](cad/spring105/README.md)
+
 [Installed and section views](cad/spring104/RENDER.md) of V104 cups and V102 gears. Revised spring close-up with approximately four turns. End geometry estimated. No part changes.
 
 [Installed and section views](cad/spring104/RENDER.md) of V104 cups and V102 gears. Illustrative spring at nominal axle position. No part changes.

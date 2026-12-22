@@ -1,0 +1,21 @@
+Geometries in cache: 4
+Geometry cache size in bytes: 272040
+CGAL Polyhedrons in cache: 1
+CGAL cache size in bytes: 3108432
+Total rendering time: 0:00:00.498
+   Top level object is a 3D object:
+   Simple:        yes
+   Vertices:     1596
+   Halfedges:    6660
+   Edges:        3330
+   Halffacets:   3478
+   Facets:       1739
+   Volumes:         2
+Closed mesh, triangles 3192 volume mm3 31.617
+SHA256 028ab76f51263b9834ca67e8171b1faf6d792fb0daabf4713a5aa1cdb836b77b
+Hex across flats 4.30, centered flat clearance per side 0.15
+Contact ring ID 5.20 OD 7.00 relief 0.20
+Axle shift, spring space, compression at 7 free -0.2 5.5016 1.4984
+Axle shift, spring space, compression at 7 free 0 5.7016 1.2984
+Axle shift, spring space, compression at 7 free 0.2 5.9016 1.0984
+Centered 5 mm spring ID to axle corner 0.1906
