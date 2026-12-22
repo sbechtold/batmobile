@@ -1,5 +1,9 @@
 # Change record
 
+## V102 • Extended pair with V99 tooth widths restored
+
+Replace both V101 gears together. Keep the 0.60 mm extension, 7T/14T ratio, axle, locator, chassis and mounts. Minimum root and crest chords meet or exceed V99 on both parts. Static assembly, sweeps and sampled rotation passed. First contact reached the extension in 27/104 centered samples each way. Motor pinion modeled as an envelope. Print fit and loaded durability remain unverified. [Print and test](cad/drive102/README.md) · [Checks](evidence/v102-drive.txt)
+
 ## V101 • Matched extended bevel trial
 
 Use the V101 7T and 14T together. Toe extends 0.60 mm toward the 86 mm axle for 3.25 mm axial span. Retain original 11T spur, hex B, M2×3 locator, chassis, cover and mounts. Static checks and sampled rotation passed. First contact reached the extension in 29/104 centered samples each way. Thinner toe requires print and load testing. [Print and test](cad/drive101/README.md) · [Checks](evidence/v101-drive.txt)
