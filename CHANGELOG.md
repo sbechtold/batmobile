@@ -1,5 +1,9 @@
 # Change record
 
+## V99 • Matched bevel repair trial
+
+Following a stripped V98 small bevel, replace both gears together with 7T compound bevel and 14T axle gear. Retain the 11T motor spur, 86 mm axle, hex B, headless M2×3 locator and snap cover. Journals Ø3.76, radial gap 0.17. Ten input turns give five axle turns. Nominal gear sweeps, assembly and sampled mesh passed. Physical loaded tests pending. [Print and test](cad/drive99/README.md) · [Checks](evidence/v99-drive.txt)
+
 ## V98 • Sloped hood cavity and paired motor straps
 
 V98 shell with V91 exterior, sloped front cavity and two full motor straps. V97 chassis and wheels, V96 riser and V95 rear drive retained. Mesh, symmetry, exterior, fit and gear sampling passed. Verify physical supports, wiring, bearings and pinion fit. [Printing](cad/cavity98/PRINT.md) · [Checks](cad/cavity98/CLEARANCE.md) · [Evidence](evidence/v98-cavity.txt)

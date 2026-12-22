@@ -1,5 +1,9 @@
 # 23 · Compound cradle and cover
 
+## V99 • Matched bevel repair trial
+
+Following a stripped V98 small bevel, replace both gears together with 7T compound bevel and 14T axle gear. Retain the 11T motor spur, 86 mm axle, hex B, headless M2×3 locator and snap cover. Journals Ø3.76, radial gap 0.17. Ten input turns give five axle turns. Nominal gear sweeps, assembly and sampled mesh passed. Physical loaded tests pending. [Print and test](../cad/drive99/README.md) · [Checks](../evidence/v99-drive.txt)
+
 ## V97 • 5 mm ride height
 
 Retain snap cover and thrust stop. Use the V97 rear-drive-test before printing chassis. [Printing](../cad/ride97/PRINT.md) · [Clearances](../cad/ride97/CLEARANCE.md) · [Evidence](../evidence/v97-ride.txt)

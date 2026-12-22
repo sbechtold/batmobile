@@ -1,5 +1,9 @@
 # 14 · Hex fit and calibration
 
+## V99 • Matched bevel repair trial
+
+Following a stripped V98 small bevel, replace both gears together with 7T compound bevel and 14T axle gear. Retain the 11T motor spur, 86 mm axle, hex B, headless M2×3 locator and snap cover. Journals Ø3.76, radial gap 0.17. Ten input turns give five axle turns. Nominal gear sweeps, assembly and sampled mesh passed. Physical loaded tests pending. [Print and test](../cad/drive99/README.md) · [Checks](../evidence/v99-drive.txt)
+
 ## V95 rear drive
 
 Use the 30 × 40 rear test section with actual driven shaft and two caps. Check both limits of axial play. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)

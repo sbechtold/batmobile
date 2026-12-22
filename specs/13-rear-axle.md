@@ -1,5 +1,9 @@
 # 13 · Rear axle
 
+## V99 • Matched bevel repair trial
+
+Following a stripped V98 small bevel, replace both gears together with 7T compound bevel and 14T axle gear. Retain the 11T motor spur, 86 mm axle, hex B, headless M2×3 locator and snap cover. Journals Ø3.76, radial gap 0.17. Ten input turns give five axle turns. Nominal gear sweeps, assembly and sampled mesh passed. Physical loaded tests pending. [Print and test](../cad/drive99/README.md) · [Checks](../evidence/v99-drive.txt)
+
 ## V95 rear drive
 
 Driven B shaft length 86 with Ø2.25 × 1.10 deep locator pocket Y −3.848. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)
