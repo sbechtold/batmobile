@@ -1,5 +1,7 @@
 # Change record
 
+[H2D PETG plate](cad/plate105/h2d/README.md) tested with Bambu Studio 02.09.02.65. All four objects present. Support toolpaths only on V102 compound. Check plate and filament before printing. Physical testing pending.
+
 [Four-part print plate](cad/plate105/plate.py) from 14e22dc. Reopened STL and 3MF with four separate closed parts. Use supports under the V102 compound spur, keep both V105 cups support free. No geometry changes or physical tests.
 
 ## V105 • Keyed spring seats
