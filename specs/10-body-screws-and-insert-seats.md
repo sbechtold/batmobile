@@ -1,5 +1,11 @@
 # 10 · Body screws and insert seats
 
+## V108 • Lightweight shell trial
+
+[H2D setup and build instructions](../tools108/README.md) · [Checks](../tools108/results.txt)
+
+Reprint only the shell. Sloped underside cuts reduce solid volume from 282.81 to 242.62 cm³. V107 chassis, hatch and six insert seats retained. Closed single mesh, mirror and static fit checks passed. Estimated model filament reduction of 4.6% at three walls and 12% infill, or 11.7% with V108 at 8% instead. Slice, inspect supports and test physical strength before use. The complete build is generated with tools108/package.py after the V107 build.
+
 ## V107 • Underside battery access prototype
 
 [Build, fit and service guide](../tools107/README.md) · [Digital checks](../tools107/results.txt)

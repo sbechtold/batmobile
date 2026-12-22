@@ -1,0 +1,32 @@
+removed cc 40.190246718252425 areas 77326.05909138716 77869.9878117051
+V108-shell 699700 True 1 4.374882678348513e-10 242623.68
+Mirror residual mm 1.4238583238573986e-14
+Changed V107 vertex bounds 3072 [-80.05000305 -28.           3.5       ] [80.91796112 28.         36.57500076]
+All six seat vertex regions retained
+chassis intersection mm3 0.0
+hatch intersection mm3 0.0
+Old/new solid volumes cc 282.813924440911 242.62367736409178
+Changed vertices at shoulder reference locations
+-85 16.8 13.7
+-75 16.8 24.1
+-55 21.35 24.1
+-45 22.0 23.0
+5 17.87 36.58
+25 17.87 34.9
+35 28.0 34.9
+45 20.88 15.54
+55 25.17 29.1
+65 23.25 15.55
+75 12.81 19.26
+out/V107-shell.stl
+3 0.12 96.6
+3 0.08 88.13
+2 0.08 72.96
+[12664, 15011, 16025, 16381]
+out/V108-shell.stl
+3 0.12 92.14
+3 0.08 85.3
+2 0.08 69.89
+[10230, 13533, 14523, 14797]
+3MF mesh matches STL. ZIP integrity and project settings passed.
+35427ba3572ec1e9d46cf89ad47b215182943f677bf38ae3fdbd9636181ab6c9  out/V108-shell.stl
