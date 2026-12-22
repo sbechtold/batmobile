@@ -1,5 +1,9 @@
 # Change record
 
+## V100 · Compound toe feasibility only
+
+[0.40 mm extension study](evidence/v100-toe-study.txt) against V99 14T. Continuing the taper adds no nominal contact. A 2.50 mm toe radius interferes at inward axle travel. Keep V99 unchanged. No physical testing.
+
 ## V99 • Matched bevel repair trial
 
 Following a stripped V98 small bevel, replace both gears together with 7T compound bevel and 14T axle gear. Retain the 11T motor spur, 86 mm axle, hex B, headless M2×3 locator and snap cover. Journals Ø3.76, radial gap 0.17. Ten input turns give five axle turns. Nominal gear sweeps, assembly and sampled mesh passed. Physical loaded tests pending. [Print and test](cad/drive99/README.md) · [Checks](evidence/v99-drive.txt)
