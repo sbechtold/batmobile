@@ -1,5 +1,11 @@
 # 1989 Batmobile · motorized print project
 
+## V107 • Underside battery access prototype
+
+[Build, fit and service guide](tools107/README.md) · [Digital checks](tools107/results.txt)
+
+Reprint shell, chassis and flush two-screw hatch together. Six shell screws replace four. New insert seats at X21 Y±21 and hatch inserts at X−27.24 Y±16.8. Battery center moves from −27.24 to −28.5. Existing ceiling straps remain fixed. Two cable channels and a local 56 mm cavity replace the 42.7 mm battery bay width. Same exterior, 5 mm chassis clearance and V106 drive. Modeled swap path passed with a 6 mm connector. Verify real leads, pack fit and strength on the bench before use. Run the tools107 build sequence separately from the V106 baseline.
+
 ## Complete V106 print kit
 
 [Parts and build instructions](release/README.md) · [Release assets](https://github.com/sbechtold/batmobile/releases). Run python3 tools106/package.py for the verified ZIP. Includes 16 primary STLs, aligned wheel alternatives, H2D projects, CAD and updated spring and calibration guides. File hashes and quantities checked against the build. Physical testing remains outstanding.

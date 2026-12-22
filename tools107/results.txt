@@ -1,0 +1,35 @@
+V107-chassis 30406 True 1 8.76691410667263e-06 36461.61
+V107-hatch 1656 True 1 0.001117739055189304 5521.37
+hatch clash 0.0
+net cc saved 14.074419289572862 added outside cavity -6.410632909855263e-08
+shell vs chassis 0.0
+V107-shell 704600 True 1 4.374882678348513e-10 282813.92
+Prior vertices outside interior edit box
+13 nonmatching samples, maximum distance to surface mm 0.0
+Mirror check
+1 nonmatching samples, maximum distance to surface mm 0.0
+Volume removed mm3 14074.419284273055
+Battery sweep X -54 to -3, Y +/-13; snap X -3 to 3 Y +/-10 Z max 24. Road Z0. Units mm.
+Other objects 58
+Overlap mm3 chassis M2-bat38--1 2.950561127400002
+Overlap mm3 chassis M2-bat38-1 2.9505611274000016
+Overlap mm3 chassis M2-bat6--1 2.9505783120000024
+Overlap mm3 chassis M2-bat6-1 2.9505783120000038
+Overlap mm3 chassis M2-capfront-1-4.1 3.9341014759999706
+Overlap mm3 chassis M2-capfront-14.1 3.9340982687999997
+Overlap mm3 chassis M2-capfront1-4.1 3.9341014759999684
+Overlap mm3 chassis M2-capfront14.1 3.9340982688
+Overlap mm3 chassis M2-caprear-1-4.1 3.9340856767999903
+Overlap mm3 chassis M2-caprear-14.1 3.9340943732000038
+Overlap mm3 chassis M2-caprear1-4.1 3.934085676799992
+Overlap mm3 chassis M2-caprear14.1 3.9340943732000047
+Overlap mm3 chassis M2-cover-52.15 3.3439937704700005
+Overlap mm3 chassis M2-cover-62.85 3.3439749433100014
+Overlap mm3 chassis M2-motor-15--1 2.9505879999
+Overlap mm3 chassis M2-motor-15-1 2.9505909218999986
+Overlap mm3 chassis M2-motor-39--1 2.9505708153000025
+Overlap mm3 chassis M2-motor-39-1 2.9505737373000014
+End of intersection report. Original body screws excluded from shell test. Inserts, wiring, solder and real connector unmodeled.
+9bb5b398e71f98d7ee31ca481d59cf2553ff245287016f4021c18145b9c40fd8  out/V107-chassis.stl
+8229fb9809a02cb7eb129400354188c4a22f4688a26310104082ad569fc797ec  out/V107-hatch.stl
+636cbc70b93e52f26d0d62e26ac433abfca15bb0335823d8cfaf2e0571806073  out/V107-shell.stl
