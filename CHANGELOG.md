@@ -1,5 +1,7 @@
 # Change record
 
+[Installed and section views](cad/spring104/RENDER.md) of V104 cups and V102 gears. Illustrative spring at nominal axle position. No part changes.
+
 ## V104 • Spring seat trial for 6 mm OD
 
 Assume 0.5 mm wire and 7 mm cut length. Two 0.5 mm floors give 1.10–1.50 mm nominal compression. Check washer thickness and cut end. V102 drivetrain unchanged. Mesh and nominal bore and axial checks passed. Physical preload, clearance and wear unverified. [Dimensions and instructions](cad/spring104/README.md)
