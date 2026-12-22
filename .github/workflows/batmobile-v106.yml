@@ -1,0 +1,24 @@
+name: Publish Batmobile V106
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/batmobile-v106.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check packaged files and publish once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          python3 tools106/package.py
+          sha256sum Batmobile-V106-Complete.zip > Batmobile-V106-Complete.zip.sha256
+          gh release create v106 Batmobile-V106-Complete.zip Batmobile-V106-Complete.zip.sha256 --target "$GITHUB_SHA" --title 'Batmobile V106 · Complete print kit' --notes 'Download Batmobile-V106-Complete.zip under Assets. Start with README.md for quantities and wheel options. Includes the V98 shell, V97 chassis, V102 compound, V106 rear gear, V105 spring seats, H2D projects, CAD and offline instructions. Digital checks passed. Verify fit and loaded operation on the physical build.'

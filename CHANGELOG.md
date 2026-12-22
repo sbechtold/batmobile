@@ -1,5 +1,9 @@
 # Change record
 
+## Complete V106 print kit
+
+[Parts and build instructions](release/README.md) · [Release assets](https://github.com/sbechtold/batmobile/releases). Run python3 tools106/package.py for the verified ZIP. Includes 16 primary STLs, aligned wheel alternatives, H2D projects, CAD and updated spring and calibration guides. File hashes and quantities checked against the build. Physical testing remains outstanding.
+
 ## V106 • Reinforced 14T axle bevel
 
 Use V106 with the unchanged V102 compound and two V105 cups. Small-end root diameter 6.20 mm. Assembly and sampled rotation passed. H2D PETG slice showed two mid-tooth path crossings at all 462 sections. Physical durability untested. [Build and checks](cad/drive106/README.md) · [Evidence](cad/drive106/evidence.txt)
