@@ -1,5 +1,9 @@
 # 1989 Batmobile · motorized print project
 
+## V103 • Optional spring seat fit trial
+
+Use two cups in place of washers only after checking spring size and installed length. V102 drivetrain unchanged. Mesh and nominal bore and axial checks passed. Physical preload, clearance and wear unverified. [Dimensions and instructions](cad/spring103/README.md)
+
 ## V102 • Extended pair with V99 tooth widths restored
 
 Replace both V101 gears together. Keep the 0.60 mm extension, 7T/14T ratio, axle, locator, chassis and mounts. Minimum root and crest chords meet or exceed V99 on both parts. Static assembly, sweeps and sampled rotation passed. First contact reached the extension in 27/104 centered samples each way. Motor pinion modeled as an envelope. Print fit and loaded durability remain unverified. [Print and test](cad/drive102/README.md) · [Checks](evidence/v102-drive.txt)

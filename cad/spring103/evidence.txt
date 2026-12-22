@@ -1,0 +1,13 @@
+ECHO: "Pocket ID, OD, floor, nominal installed spring height", 7.6, 9.3, 0.6, 5.50161
+Geometries in cache: 2
+Geometry cache size in bytes: 228504
+CGAL Polyhedrons in cache: 0
+CGAL cache size in bytes: 0
+Total rendering time: 0:00:00.001
+   Top level object is a 3D object:
+   Facets:       3168
+Closed mesh, triangles 3168 volume mm3 47.26
+SHA256 84899a7ebf3fc701d545a64d75cf7fb7dfca2b7f1395e6829a72233743db96ba
+Centered radial bore margin over rear hex corners 0.29
+V102 centered gap 6.702 minimum lip separation at inward stop 3.502
+Spring height range 5.302 5.702
