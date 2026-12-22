@@ -1,0 +1,15 @@
+ECHO: "Pocket ID, OD, floor, nominal installed spring height", 6.4, 8.1, 0.5, 5.70161
+Geometries in cache: 2
+Geometry cache size in bytes: 207752
+CGAL Polyhedrons in cache: 0
+CGAL cache size in bytes: 0
+Total rendering time: 0:00:00.000
+   Top level object is a 3D object:
+   Facets:       2880
+Closed mesh, triangles 2880 volume mm3 32.506
+SHA256 72e8ad67bb77c7ddb001bf56ce3331667bcc11553dcad5cd56efe19fb00eb3ed
+Centered radial bore margin over rear hex corners 0.19
+V102 centered gap 6.702 minimum lip separation at inward stop 3.702
+Spring height range 5.502 5.902
+Centered spring radial clearance to shaft 0.19059892324149663 minimum pocket diameter 6.39847065264912
+Compression for 7 mm free length 1.0983902432949997 1.4983902432949996

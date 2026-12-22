@@ -1,5 +1,9 @@
 # 1989 Batmobile · motorized print project
 
+## V104 • Spring seat trial for 6 mm OD
+
+Assume 0.5 mm wire and 7 mm cut length. Two 0.5 mm floors give 1.10–1.50 mm nominal compression. Check washer thickness and cut end. V102 drivetrain unchanged. Mesh and nominal bore and axial checks passed. Physical preload, clearance and wear unverified. [Dimensions and instructions](cad/spring104/README.md)
+
 ## V103 • Optional spring seat fit trial
 
 Use two cups in place of washers only after checking spring size and installed length. V102 drivetrain unchanged. Mesh and nominal bore and axial checks passed. Physical preload, clearance and wear unverified. [Dimensions and instructions](cad/spring103/README.md)
