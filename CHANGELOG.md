@@ -1,5 +1,7 @@
 # Change record
 
+[Four-part print plate](cad/plate105/plate.py) from 14e22dc. Reopened STL and 3MF with four separate closed parts. Use supports under the V102 compound spur, keep both V105 cups support free. No geometry changes or physical tests.
+
 ## V105 • Keyed spring seats
 
 Print two identical 4.30 mm AF hex cups with 0.20 mm raised contact rings. Keep V104 spring space at 5.702 mm centered. V102 drivetrain unchanged. Mesh and nominal bore and axial checks passed. Physical preload, clearance and wear unverified. [Dimensions and instructions](cad/spring105/README.md)
