@@ -54,7 +54,7 @@ p=c.splines.new('POLY')
 p.points.add(800)
 for i,q in enumerate(p.points):
  u=i/800
- a=2*pi*(7*u+.25)
+ a=2*pi*(.14-4*u)
  q.co=(X+2.75*cos(a),-11.65+(y-.75+11.65)*u,Z+2.75*sin(a),1)
 spring=bpy.data.objects.new('Spring',c)
 s.collection.objects.link(spring)
@@ -75,7 +75,7 @@ def view(name,target,v,span):
  s.render.resolution_y=int(s.render.resolution_x*.625)
  s.render.filepath=os.path.abspath('V104-'+name+'.png')
  bpy.ops.render.render(write_still=True)
-view('installed',(61,0,15.5),(48,-8,87),46)
+if not os.getenv('SECTION_ONLY'):view('installed',(61,0,15.5),(48,-8,87),46)
 bpy.ops.mesh.primitive_cube_add(size=20,location=(X+10,-9,Z))
 cutter=bpy.context.object
 cutter.hide_render=True
@@ -83,4 +83,4 @@ for o in cups:
  m=o.modifiers.new('section','BOOLEAN')
  m.operation='DIFFERENCE'
  m.object=cutter
-view('section',(X,-8.5,Z),(95,0,0),16)
+view('spring-detail',(X,-8.55,Z),(95,0,0),16)
