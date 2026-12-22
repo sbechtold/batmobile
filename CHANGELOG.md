@@ -1,5 +1,9 @@
 # Change record
 
+## V101 • Matched extended bevel trial
+
+Use the V101 7T and 14T together. Toe extends 0.60 mm toward the 86 mm axle for 3.25 mm axial span. Retain original 11T spur, hex B, M2×3 locator, chassis, cover and mounts. Static checks and sampled rotation passed. First contact reached the extension in 29/104 centered samples each way. Thinner toe requires print and load testing. [Print and test](cad/drive101/README.md) · [Checks](evidence/v101-drive.txt)
+
 ## V100 · Compound toe feasibility only
 
 [0.40 mm extension study](evidence/v100-toe-study.txt) against V99 14T. Continuing the taper adds no nominal contact. A 2.50 mm toe radius interferes at inward axle travel. Keep V99 unchanged. No physical testing.
