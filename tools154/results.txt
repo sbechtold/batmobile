@@ -1,0 +1,24 @@
+47206 [-1.1276088e+02 -3.8714897e+01  4.1038301e-02] [-88.95      38.714897  32.481853]
+394186 [-1.1267952e+02 -3.8714897e+01  4.1038301e-02] [-88.95      38.714897  32.481853]
+1337426 unchanged oriented V153 triangles
+min radial reach 5.369854 max x -88.95 min z 0.0410383
+min radial reach 5.369854 max x -88.95 min z 0.0410383
+Single watertight solid 1731612 triangles
+Full V124 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+removed faces touching radius 5.6 36 [-92.8       -5.229158  14.309334] [-92.48       5.229158  23.559853]
+removed faces touching radius 8.8 74 [-92.8       -5.229158  14.309334] [-88.95       5.229158  23.559853]
+removed faces touching radius 9.0 74 [-92.8       -5.229158  14.309334] [-88.95       5.229158  23.559853]
+removed faces touching radius 10.5 160 [-92.8       -9.546127  11.990663] [-88.95       9.546127  28.459852]
+mirrored vertex proximity [0.         0.         0.         0.00130131 0.11426163]
+most discrepant [-90.68         0.64230937  27.364197  ]
+max reflected vertex to surface distance mm 0.0011000806383908168
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]
+324fbc061049a2878ab002754723281d0c4e58d986edbd88f6ef5870d0529808  out/V153-shell.stl
+289520ed659a7e11b0918b39059d2d56116c10d3eb4fb669302e8b45b1ed77fc  out/V154-shell.stl
+c7037fb966260e321a094e6d8c98b7dcd8faba7008f0987c83e421e239564777  out/V154-shell.blend
+fd8f4574e103cc9bb3b76b09d6e0e4dc8e427f4e419f8566853664614e0acabf  out/V154-comparison.png
+0373f5311a85148a1f96439929037565e0401bb73d9df9e049297dc243d9d002  out/V154-intake.png

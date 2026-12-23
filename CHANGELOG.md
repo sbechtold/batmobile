@@ -1,5 +1,13 @@
 # Change record
 
+## V154 • Front fascia and turbine surround
+
+[Shell notes](tools154/README.md) · [Checks and hashes](tools154/results.txt)
+
+Watertightness, V124 chassis fit and all four 0.5 mm padded tire sweeps passed. No new intersections found. Physical print pending.
+
+Replace only the shell. Keep the V153 rotor, spinner, hood panels and wheel openings. Use one upper and two lower stays, a rolled intake narrowing at its base, recessed lamps and a continuous lower return into each side. Check the intake supports, lamp recesses and the inherited rear underside overlap in layer preview before printing.
+
 ## V153 • Front wheel openings and lower fender join
 
 [Shell notes](tools153/README.md) · [Checks and hashes](tools153/results.txt) · [Wheel sections](tools153/sections.txt)
