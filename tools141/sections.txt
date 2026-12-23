@@ -1,0 +1,20 @@
+V140 samples 205 max Y error from design in mm 0.4804446666727529
+Peak height 33.438225555442706 at X 64.25
+RMS second difference of Z over 0.25 mm steps 0.0027937387333838177
+X 42 55 turn across crease (degrees) min, mean, max [55.11 66.43 70.86]
+X 55 75 turn across crease (degrees) min, mean, max [59.32 64.28 69.47]
+X 75 85 turn across crease (degrees) min, mean, max [45.66 53.46 59.32]
+X 85 93 turn across crease (degrees) min, mean, max [33.46 39.01 45.66]
+V141 samples 205 max Y error from design in mm 0.01764122348741637
+Peak height 32.958794403098956 at X 64.25
+RMS second difference of Z over 0.25 mm steps 0.002699029626010343
+X 42 55 turn across crease (degrees) min, mean, max [39.94 51.96 59.65]
+X 55 75 turn across crease (degrees) min, mean, max [30.48 35.06 39.94]
+X 75 85 turn across crease (degrees) min, mean, max [22.82 29.1  35.34]
+X 85 93 turn across crease (degrees) min, mean, max [19.   23.98 25.88]
+V 140 upper RMS Y change from V139 in mm 0.2059 maximum 0.5076
+V 140 lower RMS Y change from V139 in mm 0.189 maximum 0.3787
+V 140 tail X85+ RMS Y change from V139 in mm 0.2014 maximum 0.3648
+V 141 upper RMS Y change from V139 in mm 0.0465 maximum 0.1578
+V 141 lower RMS Y change from V139 in mm 0.0633 maximum 0.273
+V 141 tail X85+ RMS Y change from V139 in mm 0.0312 maximum 0.1347

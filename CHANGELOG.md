@@ -1,5 +1,11 @@
 # Change record
 
+## V141 • Upper and lower quarter curves
+
+[Shell notes](tools141/README.md) · [Checks and hashes](tools141/results.txt) · [Sections](tools141/sections.txt)
+
+Replace shell only. Refit the upper and lower quarter curves against V139, keeping the crease and easing it into the tail. Preserve wheel openings, vents, trunk and fins. Watertight mesh, chassis fit and four padded wheel sweeps passed. Inspect the inherited underside intersection in layer preview. Physical print untested.
+
 ## V140 • Rear quarter crease
 
 [Shell notes](tools140/README.md) · [Checks and hashes](tools140/results.txt) · [Sections](tools140/sections.txt)
