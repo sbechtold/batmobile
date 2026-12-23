@@ -1,0 +1,32 @@
+V138 outer width from centerline every mm at X36 to X91 [47.387 47.782 47.62  47.577 47.505 47.504 47.534 47.617 47.705 47.761
+ 47.767 47.79  47.825 47.871 47.95  48.033 48.13  48.242 48.351 48.397
+ 48.386 48.355 48.338 48.373 48.347 48.331 48.337 48.326 48.314 48.325
+ 48.313 48.287 48.298 48.298 48.278 48.293 48.289 48.26  48.261 48.24
+ 48.254 48.248 48.236 48.206 48.188 48.16  47.961 47.796 47.657 47.554
+ 47.473 47.4   47.346 47.275 47.207 47.168]
+Largest reversal before crest 0.277618408203125
+Largest reversal after crest 0.014801025390625
+Y 45.85 sidewall X variation from Z3 to 11 (front, rear) 0.0 0.0
+Y 46.15 sidewall X variation from Z3 to 11 (front, rear) 0.36703 0.47929
+Y 46.45 sidewall X variation from Z3 to 11 (front, rear) 0.37051 0.5425
+Y 46.75 sidewall X variation from Z3 to 11 (front, rear) 0.50498 0.88927
+Y -45.85 sidewall X variation from Z3 to 11 (front, rear) 0.0 0.0
+Y -46.15 sidewall X variation from Z3 to 11 (front, rear) 0.36703 0.47929
+Y -46.45 sidewall X variation from Z3 to 11 (front, rear) 0.37051 0.5425
+Y -46.75 sidewall X variation from Z3 to 11 (front, rear) 0.50498 0.88927
+V139 outer width from centerline every mm at X36 to X91 [46.999 47.244 47.281 47.32  47.36  47.402 47.445 47.489 47.534 47.579
+ 47.626 47.673 47.722 47.771 47.82  47.869 47.917 47.951 47.983 48.015
+ 48.046 48.081 48.118 48.153 48.184 48.211 48.232 48.25  48.264 48.275
+ 48.279 48.28  48.274 48.263 48.248 48.225 48.197 48.164 48.125 48.082
+ 48.035 47.986 47.938 47.888 47.844 47.804 47.773 47.731 47.656 47.58
+ 47.504 47.43  47.352 47.274 47.203 47.165]
+Largest reversal before crest 0.0
+Largest reversal after crest 0.0
+Y 45.85 sidewall X variation from Z3 to 11 (front, rear) 0.0 0.0
+Y 46.15 sidewall X variation from Z3 to 11 (front, rear) 0.0 0.0
+Y 46.45 sidewall X variation from Z3 to 11 (front, rear) 0.0 0.0
+Y 46.75 sidewall X variation from Z3 to 11 (front, rear) 0.0 0.0
+Y -45.85 sidewall X variation from Z3 to 11 (front, rear) 0.0 0.0
+Y -46.15 sidewall X variation from Z3 to 11 (front, rear) 0.0 0.0
+Y -46.45 sidewall X variation from Z3 to 11 (front, rear) 0.0 0.0
+Y -46.75 sidewall X variation from Z3 to 11 (front, rear) 0.0 0.0

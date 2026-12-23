@@ -1,5 +1,11 @@
 # Component specifications
 
+## V139 • Rear quarter and wheel opening
+
+[Shell notes](../tools139/README.md) · [Checks and hashes](../tools139/results.txt) · [Sections](../tools139/sections.txt)
+
+Shell study only. Both quarters now have a continuous width curve and matching outer wheel well walls. The six V138 slots, fins and trunk stay fixed. Watertight mesh, chassis and padded wheel clearances passed. Check the arch bases and existing underside intersection in layer preview. Physical fit and finish untested.
+
 ## V138 • Side louvers
 
 [Shell notes](../tools138/README.md) · [Checks and hashes](../tools138/results.txt)
