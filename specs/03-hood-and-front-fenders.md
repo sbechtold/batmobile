@@ -1,5 +1,11 @@
 # 03 · Hood and front fenders
 
+## V151 • Front fenders and side details
+
+[Shell notes](../tools151/README.md) · [Checks and hashes](../tools151/results.txt) · [Wheel sections](../tools151/sections.txt)
+
+Replace only the shell. Follow the original shell and overhead reference for the fender shoulder, three angled slots and mechanical recess. The straight legs measure 30.724 mm across at all nine sampled depths. Both outer patches mirror exactly. A small difference in underside triangulation stays below Z 0.031 mm. Keep the hood, cockpit, tail, rear quarters and nose beyond the wrap on V150. The shell passed watertightness, V124 fit and four padded wheel sweeps. Check the inherited underside overlap, thin relief and arch supports in layer preview. No physical print yet.
+
 ## V47 exterior study
 
 Front shape accepted for this pass. Preserve the V47 silhouette and cowl while removing choppy surface texture. Keep panel edges, slots and latches distinct. Inspect the exported mesh in a slicer before final approval.

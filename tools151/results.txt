@@ -1,0 +1,18 @@
+SHA256 3746abdab0ae7f10c1a8e94adb240c9e7ee7b1ab41aeb891af82fd638d77aef3
+136551 [-107.11725   -42.665977    0.      ] [13.361329 42.665977 30.42365 ]
+276611 [-107.11725  -42.68492    0.     ] [13.361329 42.68492  30.42365 ]
+Changed bounds -107.11725 13.361329 23.511309 42.665977 0.0 30.42365
+Changed bounds -107.11725 13.361329 23.511309 42.68492 0.0 30.42365
+895665 retained V150 triangles
+unpaired faces 25
+Single watertight solid 1172276 triangles
+Full V124 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]
+3746abdab0ae7f10c1a8e94adb240c9e7ee7b1ab41aeb891af82fd638d77aef3  out/V151-shell.stl
+e6697ede5c4c635ad69d9a1f3b15a7ebd2816eda71e717f40d82ea0c96624baa  out/V151-shell.blend
+14cc8379639ce9b8025fc3f1aa4e0c1b81e2079f3193fe629ed30b3ff1a629d5  out/V151-both-sides.png
+355c7c27d38cdb001e0127cc6eda4a6161655c56b47858df80579bd610478b88  out/V151-comparison.png
