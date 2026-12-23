@@ -1,0 +1,18 @@
+X -8.0 max upturn mm 0.1261 total slope variation 1.988
+X -6.0 max upturn mm 0.1233 total slope variation 2.132
+X 0.0 max upturn mm 0.0 total slope variation 0.814
+X 6.0 max upturn mm 0.1198 total slope variation 2.399
+X 10.0 max upturn mm 0.1286 total slope variation 1.655
+X 16.0 max upturn mm 0.2481 total slope variation 5.09
+X 20.0 max upturn mm 0.0 total slope variation 0.317
+X 24.0 max upturn mm 0.0 total slope variation 1.26
+V147 133 sections, maximum upturn mm 0.253 average total slope variation 1.9513
+X -8.0 max upturn mm 0.0 total slope variation 0.367
+X -6.0 max upturn mm 0.0 total slope variation 0.215
+X 0.0 max upturn mm 0.0 total slope variation 0.266
+X 6.0 max upturn mm 0.0 total slope variation 0.192
+X 10.0 max upturn mm 0.0 total slope variation 0.202
+X 16.0 max upturn mm 0.0 total slope variation 0.307
+X 20.0 max upturn mm 0.0 total slope variation 0.146
+X 24.0 max upturn mm 0.0 total slope variation 0.48
+V148 133 sections, maximum upturn mm 0.0 average total slope variation 0.2434

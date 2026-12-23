@@ -1,0 +1,24 @@
+faces 23638 boundary 886 unique 886
+loops 1 886 [-12.767394  18.8       27.432714] [34.846783 28.27065  39.64862 ] Valid Geometry
+faces 23638 boundary 886 unique 886
+loops 1 886 [-12.767394  18.8       27.432714] [34.846783 28.27065  39.64862 ] Valid Geometry
+sym True
+Boundary edges requiring local retriangulation 1
+80184 new faces, min area 0.00033768178439983214
+813d9276064993e5b962873165fa026ebd0487d434980b889096c907a306d235
+SHA256 813d9276064993e5b962873165fa026ebd0487d434980b889096c907a306d235
+926476 unaltered V147 records in sequence
+Single watertight solid 1006660 triangles
+Full V124 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Minimum vertex distance to retained interior under footprint in mm 2.622835303068117 [ 16.685957 -22.031805  31.32386 ]
+Exact XZ reflection 40092 triangles per side
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]
+Independent rebuild matched byte for byte
+813d9276064993e5b962873165fa026ebd0487d434980b889096c907a306d235  out/V148-shell.stl
+f729bc9b99ab3cc2b15d32ace218e21ee50911fea55a9c9a1d6f68e793e5e366  out/V148-shell.blend
+ce1301a542a32bcdecb889956c8f2598b88823d9569d3af5bf7347964079de6e  out/V148-both-sides.png
+15941a8577b7e912f2163fbef5892289642cf54c0b71719311aa00e03035ff7b  out/V148-comparison.png

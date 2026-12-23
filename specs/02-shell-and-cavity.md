@@ -1,5 +1,11 @@
 # 02 · Shell and cavity
 
+## V148 • Body surface below the canopy
+
+[Shell notes](../tools148/README.md) · [Checks and hashes](../tools148/results.txt) · [Sections](../tools148/sections.txt)
+
+Replace only the shell. Smooth the two body strips beside the canopy while keeping the seam path and V147 glazing. Across 133 measured sections the largest unwanted rise fell from 0.253 mm to zero. Exact reflected patches, single watertight solid, V124 chassis fit and four padded wheel sweeps passed. Check the existing underside warning and finish in layer preview. No physical test print.
+
 ## V147 • Cockpit
 
 [Shell notes](../tools147/README.md) · [Checks and hashes](../tools147/results.txt) · [Roof sections](../tools147/sections.txt)
