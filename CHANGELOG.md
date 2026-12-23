@@ -1,5 +1,11 @@
 # Change record
 
+## V130 • Lower rear panel
+
+[Shell notes](tools130/README.md) · [Checks](tools130/results.txt)
+
+Replace the shell only. A flat inset panel and concentric opening replace the uneven surface below the rear lip. Afterburner and four tailpipes unchanged. Single solid, protected geometry and static fit checks passed. Inspect the first layer, nozzle gap and inherited underside warning before printing.
+
 ## V129 • Rear deck profile below the vents
 
 [Shell notes](tools129/README.md) · [Checks](tools129/results.txt)

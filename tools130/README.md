@@ -1,0 +1,7 @@
+# V130 • Lower rear panel
+
+Replace the shell only. This revision adds a flat panel to the V129 shell between the tail lamp pods. Its face is at X97.05, 0.36 mm behind the two exhaust mounting plates. The bottom starts at Z0.04 with a 0.58 mm bevel. The opening follows a 9.67 mm radius about the afterburner axis with a 0.43 mm face chamfer. The existing flutes, nozzle, exhaust tips, lights, fins, deck and upper lip retain their geometry.
+
+Print underside down with the V116 hardware and settings. In layer preview check first-layer continuity at the rear, clearance around the nozzle and support access above the outlet plates. One inherited underside intersection warning remains near (80.67, −23.92, 2.34). No new intersections detected. Static full chassis tolerance 0.0001 cubic mm. Physical fit and print finish untested.
+
+Source cfe7b4a56ed540f1dcf89fd633995f3e6852f5de. Run python tools130/apply.py from the repository root with out/V129-shell.stl for an exact rebuild. To edit and regenerate run python tools130/body.py then python tools130/check.py with out/V124-chassis.stl, out/V123-hatch.stl and out/V113-box.stl. The check restores the original binary records for unaffected triangles. Run blender -b -P tools130/model.py to export the editable shell and report intersections, bash tools130/preview.sh for render comparisons, and bash tools130/inspect.sh for face shading. Uses the V128 dependencies plus manifold3d 4.0.

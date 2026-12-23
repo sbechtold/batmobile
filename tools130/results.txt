@@ -1,0 +1,16 @@
+Added volume 319.28661603780347 No error 693172
+True 1 693172 4.374882678348513e-10 [[-112.76087952  -48.46433258    0.        ]
+Intermediate mesh before record ordering  [ 113.76753998   48.46433258   52.42011261]]
+8a3aef5ea31a0529556153fad20285556d05ea1966bc9f65c6ef14a64aadd093
+6478 [ 91.633316 -33.235977   0.      ] [98.65654  33.235977  9.683519]
+outside 0 0
+3650 [ 91.633316 -33.235977   0.      ] [98.65654  33.235977  9.683519]
+outside 0 0
+Afterburner, four tips, lights, trunk, vents, wings unchanged
+V124-chassis new panel overlap 0.0
+V123-hatch new panel overlap 0.0
+V113-box new panel overlap 0.0
+Final SHA256 7a690ea878a42d884d7d0fc6d8e39429b882ac3040d916dc2e7588a3b8559ce2
+Single watertight solid 693172 triangles
+Full V124 fit passed
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]
