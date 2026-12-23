@@ -1,5 +1,11 @@
 # 25 · Battery tray and straps
 
+## V110 • One-piece battery bucket
+
+[Build and install](../tools110/README.md) · [Checks](../tools110/results.txt)
+
+Replace both upper straps with one bucket on the same four posts. Each motor-side wire opening is 7.6 mm wide. Retain the four M2×6 fasteners, V109 chassis and shell, two-screw V107 hatch and V106 drive. Battery travel, hardware and static envelope checks passed. Verify physical wire routing, slicing and fit before power. Build after tools109.
+
 ## V107 • Underside battery access prototype
 
 [Build, fit and service guide](../tools107/README.md) · [Digital checks](../tools107/results.txt)

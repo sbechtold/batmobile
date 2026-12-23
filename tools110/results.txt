@@ -1,0 +1,5 @@
+V110-battery-bucket 4054 True 1 0.000804254064860288 7516.67
+Bucket in road coordinates (-55.95, -20.5, 9.0, 4.949999999999999, 20.5, 28.0)
+Overlaps 0.0
+Battery clearance each side 0.55 mm, roof 0.60 mm. Slot width 7.6 mm, straight portion 11.5 mm.
+56 existing mesh objects tested, plus chassis, shell, hatch, screw access, two wire corridors and battery sweep.

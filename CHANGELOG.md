@@ -1,5 +1,11 @@
 # Change record
 
+## V110 • One-piece battery bucket
+
+[Build and install](tools110/README.md) · [Checks](tools110/results.txt)
+
+Replace both upper straps with one bucket on the same four posts. Each motor-side wire opening is 7.6 mm wide. Retain the four M2×6 fasteners, V109 chassis and shell, two-screw V107 hatch and V106 drive. Battery travel, hardware and static envelope checks passed. Verify physical wire routing, slicing and fit before power. Build after tools109.
+
 ## V109 • Wider removable floor
 
 [Build and print guide](tools109/README.md) · [Checks](tools109/results.txt)
