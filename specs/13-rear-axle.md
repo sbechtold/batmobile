@@ -1,5 +1,11 @@
 # 13 · Rear axle
 
+## V118 • Concave ten-spoke rims
+
+[Print and build notes](../tools118/README.md) · [Checks](../tools118/results.txt)
+
+Replace four rims only. Keep the V116 shell, V113 chassis, V95 axles, V102 compound and V106 rear gear. Ten spokes curve into a bowl 3.36 mm below the center boss. Both tire sizes and aligned layouts passed nominal mesh checks. Hex B and M2 seats unchanged. Verify slicing and fit physically.
+
 ## V117 • Domed ten-spoke rims
 
 [Print and build notes](../tools117/README.md) · [Checks](../tools117/results.txt)
