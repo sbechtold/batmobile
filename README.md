@@ -1,5 +1,11 @@
 # 1989 Batmobile · motorized print project
 
+## V126 • Rounded rear deck shoulders
+
+[Shell notes](tools126/README.md) · [Checks](tools126/results.txt)
+
+Shell only. Rounded the flat regions alongside the exhaust and smoothed the transition below the V125 louvers. Locked both fins and roots. The protected triangles match V125 byte for byte. Single solid and static fit checks passed with V124 chassis, V123 hatch and V113 box. One inherited underside intersection warning remains. Inspect slicing and fit on the print.
+
 ## V125 • Higher rear deck louvers
 
 [Shell notes](tools125/README.md) · [Checks](tools125/results.txt)

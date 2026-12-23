@@ -1,0 +1,5 @@
+# V126 shell • rear deck only
+
+Mecum Indy 2025 S341 exterior photo 5 at https://www.mecum.com/lots/1144589/1989-batmobile/ informed the rounded shoulders beside the nozzle. Curvature is a visual approximation. Keep the V125 vent banks and freeze every triangle that touches or extends beyond absolute Y22.5, including the fin roots. The 512,519 protected binary STL records match V125 exactly. Check the underside near (80.67, −23.92, 2.34) in the slicer for an inherited triangle warning. No new intersections detected. Use the V116 print orientation and mounting hardware. Static overlap tolerance 0.0001 cubic mm. Physical fit and print quality remain unverified.
+
+Source 46bcb5c9beae3a162c8f377ac3b7a02aa17efd00. Run python tools126/apply.py from the repository root with out/V125-shell.stl to reproduce the exact STL. For design changes run python tools126/deck.py then python tools126/check.py with out/V124-chassis.stl, out/V123-hatch.stl and out/V113-box.stl. Run blender -b -P tools126/model.py for the Blender file and intersection report and bash tools126/preview.sh to compare both revisions. Use the V125 dependencies.
