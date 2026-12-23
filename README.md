@@ -1,5 +1,11 @@
 # 1989 Batmobile · motorized print project
 
+## V111 • Exposed battery bucket ears
+
+[Build and install](tools111/README.md) · [Checks](tools111/results.txt)
+
+Reprint just the bucket. Four 3 mm tabs replace the 8 mm deep counterbores at the original M2×6 locations. Keep the V109 chassis and shell and V107 hatch. All four vertical tool paths passed with an 8 mm shaft with the battery removed and a 7.4 mm shaft with a centered pack. Support the ears during printing. Verify actual driver fit, wiring and strength on the bench.
+
 ## V110 • One-piece battery bucket
 
 [Build and install](tools110/README.md) · [Checks](tools110/results.txt)

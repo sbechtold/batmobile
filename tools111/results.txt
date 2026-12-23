@@ -1,0 +1,21 @@
+Bucket in road coordinates (-55.95, -20.5, 9.0, 4.949999999999999, 20.5, 28.0)
+Overlaps 0.0
+Battery clearance each side 0.55 mm, roof 0.60 mm. Slot width 7.6 mm, straight portion 11.5 mm.
+56 existing mesh objects tested, plus chassis, shell, hatch, screw access, two wire corridors and battery sweep.
+Screw -43.24 -17.1
+Z 22.001 tool diameter 7.4 nearest radial distances [(4.100000000000001, 'battery'), (4.446566231149568, 'bucket'), (21.802417827746766, 'Tire-TPUfront-1')]
+Z 22.001 tool diameter 8 nearest radial distances [(4.446566231149568, 'bucket'), (21.802417827746766, 'Tire-TPUfront-1'), (26.852641316966626, 'Rim-PETGfront-1')]
+Z 30 tool diameter 12 nearest radial distances []
+Screw -43.24 17.1
+Z 22.001 tool diameter 7.4 nearest radial distances [(4.100000000000001, 'battery'), (4.446566231149568, 'bucket'), (21.802417827746766, 'Tire-TPUfront1')]
+Z 22.001 tool diameter 8 nearest radial distances [(4.446566231149568, 'bucket'), (21.802417827746766, 'Tire-TPUfront1'), (26.852641316966626, 'Rim-PETGfront1')]
+Z 30 tool diameter 12 nearest radial distances []
+Screw -11.24 -17.1
+Z 22.001 tool diameter 7.4 nearest radial distances [(4.100000000000001, 'battery'), (4.446566231149569, 'bucket'), (17.0, 'strap-motor1')]
+Z 22.001 tool diameter 8 nearest radial distances [(4.446566231149569, 'bucket'), (17.0, 'strap-motor1'), (17.500000000000004, 'chassis')]
+Z 30 tool diameter 12 nearest radial distances [(17.00791122967227, 'strap-motor1'), (17.87395590142509, 'motor-can')]
+Screw -11.24 17.1
+Z 22.001 tool diameter 7.4 nearest radial distances [(4.100000000000001, 'battery'), (4.446566231149569, 'bucket'), (17.010584939971935, 'strap-motor1')]
+Z 22.001 tool diameter 8 nearest radial distances [(4.446566231149569, 'bucket'), (17.010584939971935, 'strap-motor1'), (17.5, 'chassis')]
+Z 30 tool diameter 12 nearest radial distances [(18.20696275653633, 'strap-motor1'), (19.978067344920643, 'motor-can')]
+Tool path checks passed
