@@ -1,5 +1,11 @@
 # 1989 Batmobile · motorized print project
 
+## V155 • Headlight corners
+
+[Shell notes](tools155/README.md) · [Checks and hashes](tools155/results.txt)
+
+Use the V153 wrap as the reference on both sides. Carry the curved lamp recess into the side with a rounded edge, restore the inside return and remove the projecting lower ledge. Keep the V154 intake, turbine supports, hood and side slots. Replace only the shell. Mirror, mesh, chassis and four tire clearance checks are recorded with the generator. The inherited rear underside overlap still needs slicer review. Physical print pending.
+
 ## V154 • Front fascia and turbine surround
 
 [Shell notes](tools154/README.md) · [Checks and hashes](tools154/results.txt)

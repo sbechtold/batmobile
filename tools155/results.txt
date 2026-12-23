@@ -1,0 +1,25 @@
+201860 [-112.67952     -37.049053      0.32997894] [-104.02       37.049053   14.986905]
+232232 [-112.76088     -37.049053      0.32997894] [-104.02       37.049053   14.986905]
+1529752 unchanged oriented V154 triangles
+min radial reach 19.485958 max x -104.02 min z 0.32997894
+min radial reach 19.460192 max x -104.02 min z 0.32997894
+Exact XZ mirror 116116 triangles per lamp
+Single watertight solid 1761984 triangles
+Full V124 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+V154 outer wrap compared with V153 over Y30 to 35 at Z5 through 11
+Mean absolute X distance and maximum (mm) 0.050461236287377344 0.3916473388671875
+Reversals against sweep in 700 intervals 0
+V155 outer wrap compared with V153 over Y30 to 35 at Z5 through 11
+Mean absolute X distance and maximum (mm) 0.012008246134497658 0.06688690185546875
+Reversals against sweep in 700 intervals 0
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]
+324fbc061049a2878ab002754723281d0c4e58d986edbd88f6ef5870d0529808  out/V153-shell.stl
+289520ed659a7e11b0918b39059d2d56116c10d3eb4fb669302e8b45b1ed77fc  out/V154-shell.stl
+884f9819c4fe37c40763c1c34a06f1b765986de4233a2ee18ab6de9c03b4bc64  out/V155-shell.stl
+4d8fd86ab9932b99bfd56e739210f34ea0673a8b1ee769dd911423427e42afea  out/V155-shell.blend
+f24735ce559fe9afaee6067f7ea900a40f99c39d6ae58a66a4b04c2e35060569  out/V155-comparison.png
+f59c4ddf6e959422b75986966d34ebe8711ad0adc11de33ff5f204ac54c622d8  out/V155-front.png
