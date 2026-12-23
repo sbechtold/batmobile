@@ -1,0 +1,35 @@
+name: Publish Batmobile V174
+on:
+  push:
+    branches: [release/v174-assets]
+    paths: ['.github/workflows/batmobile-v174.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/release/v174-assets'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - name: Validate the staged archive
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = "19968ed37ab30472f077230894653054c74e2899"
+          cat .release-v174/part-* > Batmobile-V174-Complete.zip
+          cp kit174/Batmobile-V174-Complete.zip.sha256 .
+          sha256sum -c Batmobile-V174-Complete.zip.sha256
+          python3 kit174/verify.py
+      - name: Publish the verified kit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v174 Batmobile-V174-Complete.zip Batmobile-V174-Complete.zip.sha256 --target 19968ed37ab30472f077230894653054c74e2899 --title 'Batmobile V174 · Complete print kit' --notes-file kit174/release.md
+          gh release view v174 --json url,assets,tagName
+          gh release download v174 --dir downloaded
+          cd downloaded
+          sha256sum -c Batmobile-V174-Complete.zip.sha256
+          cmp Batmobile-V174-Complete.zip ../Batmobile-V174-Complete.zip
