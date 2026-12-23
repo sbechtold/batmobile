@@ -1,0 +1,18 @@
+103520 [-110.03      -18.553713    0.      ] [-88.70728   18.553713  32.547108]
+344192 [-1.10159325e+02 -1.85537128e+01  1.06201321e-03] [-88.70728   18.553713  32.547108]
+1921420 unchanged oriented V157 triangles
+min radial reach 12.350098 max x -88.70728 min z 0.0
+min radial reach 12.350098 max x -88.70728 min z 0.0010620132
+maximum mirrored vertex distance 1.101045168531772e-14
+Single watertight solid 2265612 triangles
+Full V124 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]
+af89d0926b9ed9265719cf2eee487b960086906fc21358973fc91f126e949fae  out/V157-shell.stl
+b2695763a5350c912f1e203035865b562e37b40dfc018196c1daa36289289dbb  out/V158-shell.stl
+05614902ad44a1d31beba36c9054e6720e68a605aa12df94910036eea003fc8c  out/V158-shell.blend
+9398e4702fd3078fe9e356858ef7060fb41186dd75209a6214d9fcb4369c5812  out/V158-comparison.png
+7b3545cd1f5634211eaa8b6bdfe62a6d9029d2ffbe0c7c6c7a24a7ef37377b48  out/V158-front.png

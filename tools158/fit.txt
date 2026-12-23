@@ -1,0 +1,8 @@
+1921418 retained byte-identical triangles
+Reflected vertex deviation 1.101045168531772e-14
+Distance to front mounting axis in XY 1 5.5336843
+lower patch 1 minimum sampled vertex to chassis distance mm 0.27999979275798653 at [-9.1809135e+01  1.6511406e+01  2.8068488e-02]
+channel 1 minimum sampled vertex to chassis distance mm 3.580643503515555 at [-98.41124     14.965        0.52140313]
+Distance to front mounting axis in XY -1 5.5336843
+lower patch -1 minimum sampled vertex to chassis distance mm 0.27999979275798653 at [-9.1809135e+01 -1.6511406e+01  2.8068488e-02]
+channel -1 minimum sampled vertex to chassis distance mm 3.580643503515555 at [-98.41124    -14.965        0.52140313]

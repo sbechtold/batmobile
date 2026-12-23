@@ -1,5 +1,11 @@
 # 09 · Chassis perimeter and floor
 
+## V158 • Turbine enclosure and inner fender channels
+
+[Shell notes](../tools158/README.md) · [Checks and hashes](../tools158/results.txt) · [Chassis fit](../tools158/fit.txt)
+
+Replace only the shell. Use the supplied bare body photo to guide the outer intake lip, lower enclosure wall, paired channels and hood transition. Preserve the V157 turbine assembly, lamp openings and bumper ends. Keep the V124 chassis perimeter and front mount axes at X −95, Y ±23 mm. Check the revised underside, intake supports and inherited rear overlap in layer preview. Physical print pending.
+
 ## V124 • Continuous battery hatch insert supports
 
 [Chassis and print notes](../tools124/README.md) · [Checks](../tools124/results.txt)
