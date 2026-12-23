@@ -1,5 +1,11 @@
 # 1989 Batmobile · motorized print project
 
+## V161 • Hood vents, cover seams and intake transition
+
+[Build notes](tools161/README.md) · [Checks and hashes](tools161/results.txt)
+
+Use the V161 shell with the V160 chassis. Renew the central crown, taper the center bead into the enclosure and define two curved slots per side. Both inset covers have six louvers and a rounded end with latch relief. Preserve the V160 rotor, stays, headlights, fender contours, cowl vents, canopy and mount geometry. Check the fine blind recesses and the pre-existing bed contact flags in layer preview. Physical print pending.
+
 ## V160 • Recessed fender returns and relocated front fasteners
 
 [Build notes](tools160/README.md) · [Checks and hashes](tools160/results.txt) · [Sections](tools160/sections.txt)
