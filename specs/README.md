@@ -1,5 +1,11 @@
 # Component specifications
 
+## V140 • Rear quarter crease
+
+[Shell notes](../tools140/README.md) · [Checks and hashes](../tools140/results.txt) · [Sections](../tools140/sections.txt)
+
+Replace shell only. A mirrored crease continues over the rear wheel toward the lamps. V139 wheel openings, vents, fins and trunk stay fixed. Watertight mesh, chassis fit and four padded wheel sweeps passed. Inspect the inherited underside intersection in layer preview. Physical print untested.
+
 ## V139 • Rear quarter and wheel opening
 
 [Shell notes](../tools139/README.md) · [Checks and hashes](../tools139/results.txt) · [Sections](../tools139/sections.txt)
