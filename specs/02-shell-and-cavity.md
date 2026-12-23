@@ -1,5 +1,11 @@
 # 02 · Shell and cavity
 
+## V143 • Lower quarter bevel
+
+[Shell notes](../tools143/README.md) · [Checks and hashes](../tools143/results.txt) · [Sections](../tools143/sections.txt)
+
+Replace shell only. Continue the wheel opening bevel along both lower quarter edges into the vent corner and lower taillight surround. Retain the wheel openings and upper body. Watertight mesh, V124 fit and all four padded tire sweeps passed. Inspect first layers and the inherited underside intersection in layer preview. Physical print untested.
+
 ## V142 • Single rear quarter crease
 
 [Shell notes](../tools142/README.md) · [Checks and hashes](../tools142/results.txt) · [Sections](../tools142/sections.txt)
