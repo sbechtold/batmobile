@@ -1,5 +1,11 @@
 # Component specifications
 
+## V144 • Taillight surrounds
+
+[Shell notes](../tools144/README.md) · [Checks and hashes](../tools144/results.txt) · [Sections](../tools144/sections.txt)
+
+Replace the shell only. Both stacked lamps now share a rounded surround that flows into the quarter and the edge of the exhaust recess. Depths estimated from Mecum exterior views 3 and 5. Exact mirrored patches, unchanged sampled optics, V124 chassis fit and four padded wheel sweeps verified. No new Blender intersections. Inspect the existing underside warning and lamp overhangs in the slicer. No physical print test.
+
 ## V143 • Lower quarter bevel
 
 [Shell notes](../tools143/README.md) · [Checks and hashes](../tools143/results.txt) · [Sections](../tools143/sections.txt)
