@@ -1,5 +1,11 @@
 # 04 · Nose and turbine
 
+## V167 • Swept inlet rim and inner wing surfaces
+
+[Build notes](../tools167/README.md) · [Checks and hashes](../tools167/results.txt)
+
+Use V167 with the V160 chassis. Form one continuous inlet rim with a gradual flare from the throat. Use a common spline surface on the two recessed wing walls. Preserve the turbine, spokes, lamps and mounting interfaces. See the linked measurements for wall variation, reflection, watertightness, chassis and wheel tests. Inspect the intake and inherited bed flags in layer preview. Physical testing remains outstanding.
+
 ## V166 • Intake proportions and inner fender walls
 
 [Build notes](../tools166/README.md) · [Checks and hashes](../tools166/results.txt)
