@@ -1,5 +1,11 @@
 # 1989 Batmobile · motorized print project
 
+## H2D dual-material wheels · components 15–18
+
+[Four-wheel 3MF](h2d-wheels/H2D-Wheels.3mf) · [Aligned STL pair](h2d-wheels/H2D-Aligned-STLs.zip) · [Print guide](h2d-wheels/PRINT.md)
+
+V118 PETG rims and V122 aligned TPU tires share a 40 mm center spacing. No geometry or axle changes. Two 26 mm fronts and two 30.25 mm rears.
+
 ## V162 • Inner shoulder bevel and front cone seam
 
 [Build notes](tools162/README.md) · [Checks and hashes](tools162/results.txt)
