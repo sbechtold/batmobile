@@ -1,0 +1,36 @@
+248245 [-1.0816850e+02 -1.6518711e+01  9.7179592e-02] [-93.07627   16.518711  25.601864]
+248245 [-1.0816850e+02 -1.6518711e+01  9.7179592e-02] [-93.07627   16.518711  25.601864]
+2731727 unchanged oriented V163 triangles
+Unchanged source triangle records outside the patch 2731727
+minimum intake radius near nose 11.580371
+Lower bumper candidate vertices including floor, and rotor vertices 0 0
+minimum intake radius near nose 11.580371
+Lower bumper candidate vertices including floor, and rotor vertices 0 0
+rotor 0 0
+lamps 0 0
+outside 0 0
+slots 0 0
+Single watertight solid 2979972 triangles
+Shell and chassis interference 7.420635527544623e-06
+Full V160 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Maximum reflected vertex to full surface distance mm 0.007459776238507307 at [-99.97110748 -14.27807999  13.55787468]
+Headlamp and turbine triangle sets unchanged True True 83852 7413
+163 -1 plan reach at 1 mm stations [108.168 108.095 107.865 107.471 106.91  106.196 105.244 104.187 103.217
+ 102.308 101.4   100.597  99.959  99.544  99.233  98.584]
+163 1 plan reach at 1 mm stations [108.168 108.095 107.865 107.471 106.91  106.196 105.244 104.187 103.217
+ 102.308 101.4   100.597  99.959  99.544  99.238  98.586]
+164 -1 plan reach at 1 mm stations [108.168 108.094 107.867 107.498 107.077 106.634 106.103 105.536 104.999
+ 104.479 103.937 103.426 102.754 101.92  100.798  98.753]
+164 1 plan reach at 1 mm stations [108.168 108.094 107.867 107.498 107.077 106.634 106.103 105.536 104.999
+ 104.479 103.937 103.426 102.754 101.92  100.824  98.755]
+Nonadjacent intersections 3 [(-55.64253234863281, 41.98316955566406, 0.0), (-55.71905517578125, 41.88410949707031, 0.0), (-55.808990478515625, 41.8720588684082, 0.0)]
+72b93381e673575d08ad7543a51a82b9fa6ad7969b01b735d3c1ac831184a202  out/V163-shell.stl
+59c8e23b6142a6f8a0ce690ba377b2b5000d05c818edaa2fa4fbb3bcc24f0cb5  out/V160-chassis.stl
+c0cd11d944f2ca07ef1e23f8c07e48d33e83847b2b37b69e2fea2d217d3e84cd  out/V164-shell.stl
+7b1d657a51c7530c20ca12b9f9d777fe02bcd7e58bd9ff11e41cbcc489dcbafe  out/V164-shell.blend
+858fab00e22e08513b3e24af06f0650bf5ebd87b6f1fdf6766fb30ab1d1541c7  out/V164-comparison.png
+49e78d89e3d56f45ed18eba284100b89b3d2ff2de157978b1493f0a7ff04220b  out/V164-nose.png

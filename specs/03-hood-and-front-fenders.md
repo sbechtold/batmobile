@@ -1,5 +1,11 @@
 # 03 · Hood and front fenders
 
+## V164 • Continuous intake side profile
+
+[Build notes](../tools164/README.md) · [Checks and hashes](../tools164/results.txt)
+
+Pair the V164 shell with the V160 chassis. Use the overhead outline and bare body photograph as shape guides. Carry each intake side smoothly from the arch to the existing center tip. Retain the turbine, headlights and fender lines. Check watertightness, reflection across the XZ plane, chassis fit and four wheel envelopes. Review the lower rim and inherited underside flags in layer preview before printing. No physical print test.
+
 ## V163 • Single inner shoulder and tapered intake surround
 
 [Build notes](../tools163/README.md) · [Checks and hashes](../tools163/results.txt)
