@@ -1,5 +1,11 @@
 # 17 · Front tire
 
+## V121 • Rounded sidewalls and larger lettering
+
+[Print and build notes](../tools121/README.md) · [Checks](../tools121/results.txt)
+
+Replace only the tires on the V118 ten-spoke rims. V116 shell, V113 chassis and drivetrain unchanged. Try the front sidewall test ring first. All glyphs passed the 0.42 mm geometric line check. The wheel envelopes cleared the shell with 0.5 mm margin. Slicer paths, printed detail, fit and grip still require testing.
+
 ## V120 • GOTHAM GT 89 tires
 
 [Print and build notes](../tools120/README.md) · [Checks](../tools120/results.txt)

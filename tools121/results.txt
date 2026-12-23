@@ -1,0 +1,80 @@
+skin front
+front STEP volume 3913.9350393586565
+skin rear
+rear STEP volume 6722.241919777612
+skin True [[-12.9987421  -12.99900532   0.        ]
+ [ 13.          12.99900532  16.        ]]
+front snap True 1 1.0504874888299384e-06 3912.1615977002875 [[-12.9987421  -12.99900532   0.        ]
+ [ 13.          12.99900532  16.        ]]
+front aligned True 1 1.0504874888299384e-06 3890.154481930746 [[-12.9987421  -12.99900532   0.        ]
+ [ 13.          12.99900532  16.        ]]
+skin True [[-15.12499714 -15.12400627   0.        ]
+ [ 15.125       15.12405491  16.        ]]
+rear snap True 1 1.928860707706266e-06 6720.283904380402 [[-15.12499714 -15.12400627   0.        ]
+ [ 15.125       15.12405491  16.        ]]
+rear aligned True 1 1.928860707706266e-06 6698.276788610863 [[-15.12499714 -15.12400627   0.        ]
+ [ 15.125       15.12405491  16.        ]]
+front -1 extra mm 0 shell intersection 0.0
+actual tire vs chassis 0.0
+front -1 extra mm 0.1 shell intersection 0.0
+front -1 extra mm 0.2 shell intersection 0.0
+front -1 extra mm 0.3 shell intersection 0.0
+front -1 extra mm 0.4 shell intersection 0.0
+front -1 extra mm 0.5 shell intersection 0.0
+front 1 extra mm 0 shell intersection 0.0
+actual tire vs chassis 0.0
+front 1 extra mm 0.1 shell intersection 0.0
+front 1 extra mm 0.2 shell intersection 0.0
+front 1 extra mm 0.3 shell intersection 0.0
+front 1 extra mm 0.4 shell intersection 0.0
+front 1 extra mm 0.5 shell intersection 0.0
+rear -1 extra mm 0 shell intersection 0.0
+actual tire vs chassis 0.0
+rear -1 extra mm 0.1 shell intersection 0.0
+rear -1 extra mm 0.2 shell intersection 0.0
+rear -1 extra mm 0.3 shell intersection 0.0
+rear -1 extra mm 0.4 shell intersection 0.0
+rear -1 extra mm 0.5 shell intersection 0.0
+rear 1 extra mm 0 shell intersection 0.0
+actual tire vs chassis 0.0
+rear 1 extra mm 0.1 shell intersection 0.0
+rear 1 extra mm 0.2 shell intersection 0.0
+rear 1 extra mm 0.3 shell intersection 0.0
+rear 1 extra mm 0.4 shell intersection 0.0
+rear 1 extra mm 0.5 shell intersection 0.0
+Front-26mm True 1 overlap mm3 0.0
+3MF mesh volumes and triangle counts verified
+Rear-30.25mm True 1 overlap mm3 0.0
+3MF mesh volumes and triangle counts verified
+All-4-Wheels True 4 overlap mm3 0.0006173996833829103
+3MF mesh volumes and triangle counts verified
+2162c9c5028ec55816712be1aba7342c72d61c47c2c9269b81cd7753ae03a980  out121/V121-front-aligned.stl
+550dcebf58b5ab95d370fde9ca93bd73c7812dd397efb020b70476b10c6b3a6c  out121/V121-front-snap.stl
+1996e74b463698ef3bd7c470bd7418f42955b3cf9c37d756313670f41a00ce6f  out121/V121-letter-test.stl
+46878e3f3dbd5c7b1c972b8b29ca2832dcc2587c49e6c6a6cc22ce4bef38bde5  out121/V121-rear-aligned.stl
+1c3b824e5989646e3b6818022658271d41a62ca4b2831310a01cc5ee0c4239f4  out121/V121-rear-snap.stl
+32782984db4bae966fab7b10febe0f90af910e27223a403751c7e5f98f9d0d55  out121/front-tire.step
+93a9ebe54744ce8a4280270eca4f789e6e2e222a2b92e83859eaa0ce66dc6912  out121/rear-tire.step
+078261f294dfb676d0275a53fb8c1473d9ea0353b5a98b02501c53a7717fe9f1  out121/Wheel-options/Aligned-STLs.zip
+33337d423dfbe3926f401136d5c1b37b71c0ae045cd59dc380123f50f139e632  out121/Wheel-options/All-4-Wheels.3mf
+3e9ab8203807f5fe13e6af167c720812374fdbd5bef4fab7745d9441a493edad  out121/Wheel-options/Front-26mm.3mf
+505455837c64a86eb015938eb96b659f319a237c7555e105b6356f196ce1f1eb  out121/Wheel-options/Rear-30.25mm.3mf
+release/STL/front-tire.stl outer tread land mm2 710.1
+out121/V121-front-snap.stl outer tread land mm2 789.4
+release/STL/rear-tire.stl outer tread land mm2 850.3
+out121/V121-rear-snap.stl outer tread land mm2 907.5
+Test ring [25.99790668 25.99442291  1.63999999] 267.41428053679175 True 1
+120 front 15.74 islands 16 enclosed gaps 7 smallest mm 0.212 continuous 0.42 mm cores 16
+120 front 15.86 islands 16 enclosed gaps 7 smallest mm 0.212 continuous 0.42 mm cores 16
+120 front 15.96 islands 16 enclosed gaps 7 smallest mm 0.212 continuous 0.42 mm cores 16
+120 rear 15.74 islands 16 enclosed gaps 7 smallest mm 0.426 continuous 0.42 mm cores 16
+120 rear 15.86 islands 16 enclosed gaps 7 smallest mm 0.426 continuous 0.42 mm cores 16
+120 rear 15.96 islands 16 enclosed gaps 7 smallest mm 0.426 continuous 0.42 mm cores 16
+121 front 15.62 islands 8 enclosed gaps 2 smallest mm 0.453 continuous 0.42 mm cores 8
+121 front 15.74 islands 8 enclosed gaps 2 smallest mm 0.453 continuous 0.42 mm cores 8
+121 front 15.86 islands 8 enclosed gaps 2 smallest mm 0.453 continuous 0.42 mm cores 8
+121 front 15.96 islands 8 enclosed gaps 2 smallest mm 0.453 continuous 0.42 mm cores 8
+121 rear 15.62 islands 10 enclosed gaps 5 smallest mm 0.706 continuous 0.42 mm cores 10
+121 rear 15.74 islands 10 enclosed gaps 5 smallest mm 0.706 continuous 0.42 mm cores 10
+121 rear 15.86 islands 10 enclosed gaps 5 smallest mm 0.706 continuous 0.42 mm cores 10
+121 rear 15.96 islands 10 enclosed gaps 5 smallest mm 0.706 continuous 0.42 mm cores 10
