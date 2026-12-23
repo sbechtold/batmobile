@@ -1,5 +1,11 @@
 # Change record
 
+## V119 • Concave five-spoke rims
+
+[Print and build notes](tools119/README.md) · [Checks](tools119/results.txt)
+
+Replace four rims only. Keep the V116 shell, V113 chassis, V95 axles, V102 compound and V106 rear gear. Five broad spokes with 0.78 × 0.42 mm channels surround the raised boss. Triangular pockets have closed backs. Both tire sizes and aligned layouts passed nominal mesh checks. Hex B and M2 seats unchanged. Verify slicing and fit physically.
+
 ## V118 • Concave ten-spoke rims
 
 [Print and build notes](tools118/README.md) · [Checks](tools118/results.txt)
