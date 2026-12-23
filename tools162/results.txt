@@ -1,0 +1,22 @@
+114708 [-111.01736   -23.475      10.522455] [-57.16126   23.475     32.554585]
+259870 [-111.01736   -23.475      10.522455] [-57.16126   23.475     32.554585]
+2740910 unchanged oriented V161 triangles
+Unchanged source triangle records outside the patch 2740884
+minimum intake radius near nose 12.442932
+minimum intake radius near nose 12.442932
+Single watertight solid 3000780 triangles
+Shell and chassis interference 7.420635527544623e-06
+Full V160 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Maximum reflected vertex to full surface distance mm 0.021408227728506802 at [-108.18173218   19.30796432   12.15330887]
+Minimum sampled material under seam along projection 2.158990000000003
+Nonadjacent intersections 3 [(-55.808990478515625, 41.8720588684082, 0.0), (-55.71905517578125, 41.88410949707031, 0.0), (-55.64253234863281, 41.98316955566406, 0.0)]
+59db1452caa6a5015c8cd0af3a953c70c89d11fa48c7ceeb10b70318c8cc3e4b  out/V161-shell.stl
+59c8e23b6142a6f8a0ce690ba377b2b5000d05c818edaa2fa4fbb3bcc24f0cb5  out/V160-chassis.stl
+c6597e05a867e90cce48f72af48040e15243c03d291102ecfbafd0bdf74e2980  out/V162-shell.stl
+7aefdb3e5592b9026f9fc1d5b33e8d3df841c4e9fa480d4b8751e651bc6fca00  out/V162-shell.blend
+e1aace0ceaeedc6d2e9a4fd83440c744f5e95ba00aaf102e4a990146bcbb541d  out/V162-comparison.png
+1470500c4212d13469f2464fa962aba917ac49fc71b8153dc3934adba4e0c0ca  out/V162-nose.png

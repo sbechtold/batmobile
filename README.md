@@ -1,5 +1,11 @@
 # 1989 Batmobile · motorized print project
 
+## V162 • Inner shoulder bevel and front cone seam
+
+[Build notes](tools162/README.md) · [Checks and hashes](tools162/results.txt)
+
+Use the V162 shell with the V160 chassis. Carry a shared rounded bevel along the inner shoulders toward the lamps. Reduce the broad roll above the intake and define the upper cone seam below the swept vents. Retain the turbine, lamp faces, cockpit, outer fenders and mounting layout. Check seam resolution and bed contact in the slicer. No physical print test.
+
 ## V161 • Hood vents, cover seams and intake transition
 
 [Build notes](tools161/README.md) · [Checks and hashes](tools161/results.txt)
