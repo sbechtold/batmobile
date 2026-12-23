@@ -1,0 +1,6 @@
+V124-chassis 27974 True 1 8.76691410667263e-06 40165.79
+Added mm^3 991.59
+Removed from post bores mm^3 3.708
+Pass box, battery sweep, hatch drop, screws, insert pilots, driver, box post bores, wire routes
+Pass added webs vs shell
+6ddbcd458cecdf3bb432f1fb946143fe5c44a6a99d43b83922004b5907bdb0e6 out/V124-chassis.stl

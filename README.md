@@ -1,5 +1,11 @@
 # 1989 Batmobile · motorized print project
 
+## V124 • Continuous battery hatch insert supports
+
+[Chassis and print notes](tools124/README.md) · [Checks](tools124/results.txt)
+
+Replace only the chassis. Keep the V123 hatch and V113 box. Filled four 7.5 mm gaps between insert bosses and posts and restored the Ø1.64 mm post pilots through the rail. Single solid, shell clearance at additions, wire routes, box, battery travel, hatch removal and fastener checks passed. Verify bridges, fit and screw grip on the print.
+
 ## V123 • Wider battery hatch tabs
 
 [Print and build notes](tools123/README.md) · [Checks](tools123/results.txt)
