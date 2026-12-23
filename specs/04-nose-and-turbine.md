@@ -1,5 +1,11 @@
 # 04 · Nose and turbine
 
+## V172 • Outer rim and rearward cap seam
+
+[Build notes](../tools172/README.md) · [Checks and hashes](../tools172/results.txt)
+
+Set the crown seam 4.65 mm behind the leading face and use a 0.46 mm round through the outer edge. Rebuild the band between them on both sides. Keep the sloping cut, turbine, lamps and V160 chassis interfaces unchanged. See the linked section, mesh, fit and clearance results. Inspect the lower groove and the inherited bed warnings before printing. Physical testing pending.
+
 ## V171 • Cap joint placement
 
 [Build notes](../tools171/README.md) · [Checks and hashes](../tools171/results.txt)

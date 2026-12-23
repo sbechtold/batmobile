@@ -1,0 +1,39 @@
+329729 [-1.10680000e+02 -1.71940346e+01  2.19999999e-02] [-87.69857788  17.19403458  32.88355637]
+loops 1
+3460 [-1.05530000e+02 -1.71675946e+01  2.19999999e-02] [-87.74        17.16759456  32.88285145] 14.978586751227125 18.78172998390798 -6.283185307179585 -0.006637701490503023 -3.5908188502631333e-06 0
+seam to boundary 0.3883725661606352 seam offsets [4.65 2.39 3.78 2.39]
+bottom Z 0.022063396264503154
+329729 [-1.1068000e+02 -1.7194035e+01  2.2000000e-02] [-87.69858   17.194035  32.883556]
+355783 [-1.1068000e+02 -1.7194035e+01  2.2000000e-02] [-87.69858   17.194035  32.883556]
+3078593 unchanged oriented V171 triangles
+Verified all 378880 face and inlet triangles unchanged
+minimum intake radius near nose 14.180002
+Lower bumper candidate vertices including floor, and rotor vertices 0 0
+minimum intake radius near nose 14.180002
+Lower bumper candidate vertices including floor, and rotor vertices 0 0
+rotor 0 0
+lamps 0 0
+outside 0 0
+slots 0 0
+Single watertight solid 3434376 triangles
+Shell and chassis interference 7.420635527544623e-06
+Full V160 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Maximum reflected vertex to full surface distance mm 0.0028244846437285526 at [-104.53797913   -6.20112514    0.35859355]
+Cross-section edge radius across all 1024 sections 0.45999366572902617 0.4600072709444478
+Seam setbacks at crown, sides and bottom [4.6499939  2.38999939 3.77999878 2.38999939]
+Minimum rearward change vs V171 design 0.6537804595449976
+Smallest outward step before groove 6.519191875042907e-05
+Maximum radial mismatch across reflected cap sections 0.0
+Headlamp and turbine triangle sets unchanged True True 83852 7413
+Nonadjacent intersections 3 [(-55.808990478515625, 41.8720588684082, 0.0), (-55.64253234863281, 41.98316955566406, 0.0), (-55.71905517578125, 41.88410949707031, 0.0)]
+2f8b6eb9ed9696fa0c4faaa03a04a3089ad1ea7979e3985f6600824fe0853397  out/V170-shell.stl
+388812c430677000be32c6bfa4411ce5f1e1ca868d2bac7f027e70550f6585fb  out/V171-shell.stl
+59c8e23b6142a6f8a0ce690ba377b2b5000d05c818edaa2fa4fbb3bcc24f0cb5  out/V160-chassis.stl
+d7e558f27d06b6d67a7452815d7ce74de3a511c45da6ecdd0be7ec9926d6a5de  out/V172-shell.stl
+a81a3becc2a8d150f6cfb6b856627935173bf91af5bb550e9eb1b30f39609c8b  out/V172-shell.blend
+30fa06d2ae51eb8e64a460a459048f2e75829b119b0f009409f93d88f7896b9e  out/V172-comparison.png
+8061644b5da588b64c37a2681128e69e4b1605abf827d87348e0f78ef1c19d7c  out/V172-nose.png
