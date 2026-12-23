@@ -1,0 +1,40 @@
+Patch 93100 [-104.79627228  -20.48176956    7.0000124 ] [-85.25409698  20.48176956  32.91581345]
+vertices 93100 peak displacement 0.21632075038930654
+Changed orientation vs input 4 maximum neighboring angle 30.87257669636044
+V172 intact records 3245830 including 278528 outer rim and groove triangles
+Verified all 378880 face and inlet triangles unchanged
+minimum intake radius near nose 14.948477
+Lower bumper candidate vertices including floor, and rotor vertices 0 0
+minimum intake radius near nose 14.948477
+Lower bumper candidate vertices including floor, and rotor vertices 0 0
+rotor 0 0
+lamps 0 0
+outside 0 0
+slots 0 0
+Single watertight solid 3434376 triangles
+Shell and chassis interference 7.420635527544623e-06
+Full V160 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Maximum reflected vertex to full surface distance mm 0.0037375594698357655 at [-91.35012817 -15.05203152  28.11696243]
+Headlamp and turbine triangle sets unchanged True True 83852 7413
+V172 -1 hood 48341 shared edge angles, RMS, p95, p99 and max in degrees 1.3065 [ 1.1488  2.5304 26.7069]
+V172 -1 inner wing 92360 shared edge angles, RMS, p95, p99 and max in degrees 2.4935 [  3.6253   7.9805 179.696 ]
+V172 1 hood 48431 shared edge angles, RMS, p95, p99 and max in degrees 1.3034 [ 1.1627  2.6573 26.6608]
+V172 1 inner wing 92359 shared edge angles, RMS, p95, p99 and max in degrees 2.0196 [  3.6432   7.9298 123.5855]
+V173 -1 hood 48341 shared edge angles, RMS, p95, p99 and max in degrees 0.2808 [0.5608 1.0652 9.8739]
+V173 -1 inner wing 92360 shared edge angles, RMS, p95, p99 and max in degrees 1.2374 [ 3.0744  3.9472 30.8726]
+V173 1 hood 48431 shared edge angles, RMS, p95, p99 and max in degrees 0.2872 [0.6054 1.0608 4.4291]
+V173 1 inner wing 92359 shared edge angles, RMS, p95, p99 and max in degrees 1.2504 [ 3.1627  3.9702 29.6178]
+Max displacement mm 0.21625525
+Nonadjacent intersections 3 [(-55.71905517578125, 41.88410949707031, 0.0), (-55.808990478515625, 41.8720588684082, 0.0), (-55.64253234863281, 41.98316955566406, 0.0)]
+2f8b6eb9ed9696fa0c4faaa03a04a3089ad1ea7979e3985f6600824fe0853397  out/V170-shell.stl
+d7e558f27d06b6d67a7452815d7ce74de3a511c45da6ecdd0be7ec9926d6a5de  out/V172-shell.stl
+59c8e23b6142a6f8a0ce690ba377b2b5000d05c818edaa2fa4fbb3bcc24f0cb5  out/V160-chassis.stl
+dffc13524ec01ee113d20ea03a2d567b794abec666e7dd4e144e55b1a6ee7102  out/V173-shell.stl
+47cd7b0f44cd8978b6ffda2afd671046eac2a1b1073cc2c11c7435594ea233fc  out/V173-shell.blend
+c944eaa560ddbb90aadb9dd069cb686c9724cc697d455435494a67222069c267  out/V173-comparison.png
+2390f727e265f5b95c66ff36ab737d24824c6cd4371a25142f26eca23d4cf696  out/V173-nose.png
+c70c725c0a32414200c65666b6eba26a566d2343bdba46cf52e1f53a16e9450e  out/V173-surface.png

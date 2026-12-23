@@ -1,5 +1,11 @@
 # 1989 Batmobile · motorized print project
 
+## V173 • Hood and inner fender joins
+
+[Build notes](tools173/README.md) · [Checks and hashes](tools173/results.txt)
+
+Smooth the shell behind the V172 cap joint on both sides. Freeze the cap, groove, sloped cut, turbine and headlamps. Use the V160 chassis. See the linked measurements for face angles, protected triangle checks, symmetry, fit and wheel clearance. Inspect the three inherited underside warnings in the slicer. Physical testing pending.
+
 ## V172 • Outer rim and rearward cap seam
 
 [Build notes](tools172/README.md) · [Checks and hashes](tools172/results.txt)
