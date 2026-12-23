@@ -1,5 +1,11 @@
 # Change record
 
+## V132 • Outer rear quarter
+
+[Shell notes](tools132/README.md) · [Checks and hashes](tools132/results.txt) · [Sections](tools132/sections.txt)
+
+Replace the shell only. Follow the Mecum exterior photograph for a longer rise above the grille and reduce the body crown under the fin. Keep V131 fins, deck, inner arches and rear panel. The arch crown opens only 0.05 mm over the last 4 mm measured. Mirrored edits, one watertight solid, V124 fit and four wheel checks with 0.5 mm padding passed. Inspect the inherited underside intersection and arch supports before printing. Physical fit untested.
+
 ## V131 • Rear quarters and wheel wells
 
 [Shell notes](tools131/README.md) · [Checks and hashes](tools131/results.txt)

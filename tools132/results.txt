@@ -1,0 +1,19 @@
+28434 [ 24.994926 -48.40476    0.      ] [91.394264 48.40476  35.955856]
+28434 [ 24.994926 -48.40476    0.      ] [91.394264 48.40476  35.955856]
+Vertex delta 13724 [ 26.028896 -48.40476    0.      ] [90.37947 48.40476 35.4591 ] minimum absolute Y 33.129555
+Vertex delta 13724 [ 26.028896 -48.40476    0.      ] [90.37946  48.40476  35.459064] minimum absolute Y 33.129555
+Exact XZ reflection for both vertex deltas
+Min absolute face vertex Y 30.13
+Min absolute face vertex Y 30.13
+Final SHA256 11444f5a83cae844cc7745fe3ecefa9cc33cd7d08409a5ba5f80cba293407614
+Single watertight solid 661232 triangles
+Full V124 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Rebuild passed
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]
+11444f5a83cae844cc7745fe3ecefa9cc33cd7d08409a5ba5f80cba293407614  out/V132-shell.stl
+9452ff0b579abda1c5ce7531a8d48a7e7e81d9521644cb609d260430b2c93c21  out/V132-shell.blend
+062b32fd8721a1cb6768659209ac24812328782cc03de3eea61b99d315a360a7  out/V132-quarter.png
