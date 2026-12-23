@@ -1,5 +1,11 @@
 # 09 · Chassis perimeter and floor
 
+## V123 • Wider battery hatch tabs
+
+[Print and build notes](../tools123/README.md) · [Checks](../tools123/results.txt)
+
+Replace the chassis and hatch together. Keep the V113 battery box and V122 tires. The new tabs leave 2 mm beyond each M2 screw recess. Static clearance, battery withdrawal, tool access, wiring and mesh checks passed. Test printed bridges, insert fit and durability physically.
+
 ## V116 • Smoothed shell cavity
 
 [Print and build notes](../tools116/README.md) · [Checks](../tools116/results.txt)

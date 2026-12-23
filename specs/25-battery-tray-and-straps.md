@@ -1,5 +1,11 @@
 # 25 · Battery tray and straps
 
+## V123 • Wider battery hatch tabs
+
+[Print and build notes](../tools123/README.md) · [Checks](../tools123/results.txt)
+
+Replace the chassis and hatch together. Keep the V113 battery box and V122 tires. The new tabs leave 2 mm beyond each M2 screw recess. Static clearance, battery withdrawal, tool access, wiring and mesh checks passed. Test printed bridges, insert fit and durability physically.
+
 ## V113 • Enclosed battery box
 
 [Build and wiring](../tools113/README.md) · [Checks](../tools113/results.txt)
