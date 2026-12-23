@@ -1,0 +1,26 @@
+31290 [ 29.910307   -48.37856      0.05405397] [103.52291  48.37856  35.11214]
+44714 [ 29.910307   -48.37856      0.05405397] [103.52291  48.37856  35.11214]
+Exact XZ triangle reflection for the whole revised patch 22357 faces per side
+Vertex delta 15026 [ 30.140785   -48.20824      0.13601936] [102.98562   48.20824   34.420494] minimum absolute Y 41.682175
+Vertex delta 21738 [ 30.140785   -48.208237     0.13601936] [102.98562   48.208237  34.420483] minimum absolute Y 41.682167
+Exact XZ reflection for both vertex deltas
+Min absolute face vertex Y 40.59987
+Min absolute face vertex Y 40.59987
+Final SHA256 c33f7fb5ad6ce82005cffcf6d21d53960f9d09aa4af13ffc167311d435b622fa
+Single watertight solid 706152 triangles
+Full V124 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Exact rebuild from V134 passed
+Minimum arch radius 17.365986 minimum lateral position behind X99 43.08642
+Highest point behind X90 25.499737 lowest on grille face 18.433474
+Minimum arch radius 17.365986 minimum lateral position behind X99 43.086422
+Highest point behind X90 25.491358 lowest on grille face 18.433472
+661438 V134 face records preserved. Wheel opening, vent slots, lamp hardware and upper body protected.
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]
+bb7b609c2d68bf6ba0f277916f2a15ce429804a6fac1848a1ac35f7293edeb36  out/V135-both-sides.png
+aa4c588b15324d34762e5b3ce1478b0621ddd05d7e3126f16ec336fca163a6f0  out/V135-quarter.png
+ea2c373b843d419fb08c7ebc2bf31a2133d3071e7aacedbc422d85bc009c0f3e  out/V135-shell.blend
+c33f7fb5ad6ce82005cffcf6d21d53960f9d09aa4af13ffc167311d435b622fa  out/V135-shell.stl

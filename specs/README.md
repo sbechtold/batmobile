@@ -1,5 +1,11 @@
 # Component specifications
 
+## V135 • Rear quarter return
+
+[Shell notes](../tools135/README.md) · [Checks and hashes](../tools135/results.txt)
+
+Replace the shell only. A single crease turns down behind the vents, with a smoother sweep toward the lamps. Keep fins, trunk, wheel openings, vents and lamps fixed. All 22,357 revised triangles per side mirror exactly. One watertight solid passed V124 fit and all four wheel checks with 0.5 mm padding. One inherited underside intersection remains. Inspect the layer preview before printing. Physical fit untested.
+
 ## V134 • Rear quarter body lines
 
 [Shell notes](../tools134/README.md) · [Checks and hashes](../tools134/results.txt)
