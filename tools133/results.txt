@@ -1,0 +1,20 @@
+12230 [ 18.687124 -48.258312  17.691671] [62.88522  48.258312 35.678238]
+41410 [ 18.687124 -48.258312  17.691671] [62.88522  48.258312 35.678238]
+Vertex delta 5858 [ 20.024393 -47.89166   18.474512] [61.870667 47.89166  35.070045] minimum absolute Y 32.774944
+Vertex delta 20448 [ 20.024393 -47.89166   18.474504] [61.87067 47.89166 35.06991] minimum absolute Y 32.774868
+Exact XZ reflection for both vertex deltas
+Min absolute face vertex Y 32.079075
+Min absolute face vertex Y 32.079075
+Final SHA256 d6fc227301132863c65887514187542d7c58cee45ebba7477439b65cac63e305
+Single watertight solid 690412 triangles
+Full V124 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Exact patch reconstruction passed
+649002 unchanged V132 triangle records. No changed face outside shoulder mask or on wheel lip.
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]
+d6fc227301132863c65887514187542d7c58cee45ebba7477439b65cac63e305  out/V133-shell.stl
+49bbaa4c2d28b3c11c67d9b2f33184809a96ab43a9a2dc5d2e8491b07355943a  out/V133-shell.blend
+d10ad80bdc38ad84500085357e685637cc507947620a21b9d016324e2c64db08  out/V133-quarter.png

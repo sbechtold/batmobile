@@ -1,5 +1,11 @@
 # 07 · Rear fins
 
+## V133 • Shoulder above the side vents
+
+[Shell notes](../tools133/README.md) · [Checks and hashes](../tools133/results.txt) · [Sections](../tools133/sections.txt)
+
+Replace the shell only. The shoulder rises smoothly from the vent brow toward the fixed fin. Keep the V132 wheel openings, fins, trunk and vents. All six longitudinal sections show less variation in slope. Mirrored edits, one watertight solid, V124 chassis fit and four wheel checks with 0.5 mm padding passed. One inherited underside intersection remains. Check the layer preview before printing. Physical fit untested.
+
 ## V132 • Outer rear quarter
 
 [Shell notes](../tools132/README.md) · [Checks and hashes](../tools132/results.txt) · [Sections](../tools132/sections.txt)
