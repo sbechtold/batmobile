@@ -1,5 +1,11 @@
 # Change record
 
+## V157 • Bed-side bevel and bumper ends
+
+[Shell notes](tools157/README.md) · [Checks and hashes](tools157/results.txt) · [Lower contours](tools157/sections.txt)
+
+Replace only the shell. Continue the lower wheel-side bevel around the bumper, turning into each inner wall beside the intake. Keep the upper brim outside the end transition, the lights and the turbine assembly. Check both sides for symmetry, chassis fit and four padded wheel clearances. Review first-layer contact at the revised perimeter and the previous underside overlap at the rear in the slicer. Physical print pending.
+
 ## V156 • Lower front fender brim
 
 [Shell notes](tools156/README.md) · [Checks and hashes](tools156/results.txt) · [Sections](tools156/sections.txt)
