@@ -1,5 +1,11 @@
 # 02 · Shell and cavity
 
+## V145 • Rear corner return
+
+[Shell notes](../tools145/README.md) · [Checks and hashes](../tools145/results.txt) · [Sections](../tools145/sections.txt)
+
+Replace the shell only. Discard V144 and rebuild the return beside the exhaust on V143. The original depth between lamps is restored. Both revised corners mirror exactly. Sampled optics, V124 chassis fit and four padded tire sweeps passed. No new Blender intersections. Inspect the existing underside warning and lamp overhangs before printing. No physical print test.
+
 ## V144 • Taillight surrounds
 
 [Shell notes](../tools144/README.md) · [Checks and hashes](../tools144/results.txt) · [Sections](../tools144/sections.txt)
