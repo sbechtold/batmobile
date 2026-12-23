@@ -1,5 +1,11 @@
 # Component specifications
 
+## V137 • Shoulder and vent lip
+
+[Shell notes](../tools137/README.md) · [Checks and hashes](../tools137/results.txt) · [Sections](../tools137/sections.txt)
+
+Replace the shell only. Rebuild the vent edge and crown together to reduce the hollow introduced in V136. Across eight sections the maximum distance below the endpoint chord fell from 1.47 to 0.10 mm. Preserve the slots, wheel openings, tail, fins and trunk. Both patches mirror exactly. One watertight solid passed V124 fit and four wheel checks with 0.5 mm padding. One inherited underside intersection remains. Inspect in layer preview. Physical fit untested.
+
 ## V136 • Vent corner
 
 [Shell notes](../tools136/README.md) · [Checks and hashes](../tools136/results.txt)

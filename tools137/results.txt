@@ -1,0 +1,26 @@
+21269 [ 20.700531   -47.802452     0.17717136] [99.6549   47.283752 34.049545]
+21269 [ 20.700531   -47.802452     0.17717136] [99.6549   47.283752 34.049545]
+Exact XZ triangle reflection for the whole revised patch 10188 faces per side
+Vertex delta 9842 [ 21.309698 -47.092693  18.145771] [45.916283 47.092693 31.307476] minimum absolute Y 35.015274
+Vertex delta 9842 [ 21.30971  -47.092693  18.145773] [45.916283 47.092693 31.307478] minimum absolute Y 35.015274
+Exact XZ reflection for both vertex deltas
+Min absolute face vertex Y 34.748165
+Min absolute face vertex Y 34.748165
+Final SHA256 eeb23a93b8cea750fd44d1c364f65ef5d2ef88000a50bf6c5315c1bca997ace5
+Single watertight solid 706432 triangles
+Full V124 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Exact patch rebuild from V136 passed
+20376 [ 20.700531 -47.283752  17.497688] [46.49668  47.283752 31.364674]
+20376 [ 20.700531 -47.283752  17.497688] [46.49668  47.283752 31.364674]
+Minimum arch radius 25.561125 minimum Z on grille 18.145771
+Minimum arch radius 25.561127 minimum Z on grille 18.145773
+686056 original triangle records retained
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]
+22ca84a1398f3e36fe3923b869e68df70db3b79be767c86937e4dcc0cc16c74c  out/V137-both-sides.png
+322f3f46f25c55b749d879415390919cb785240405c6352784cf70ef36d1b3e1  out/V137-quarter.png
+fcfbf5658050f700f0234a4b6ccded1335f231d84414e86ad0e3a880ab4bc7c7  out/V137-shell.blend
+eeb23a93b8cea750fd44d1c364f65ef5d2ef88000a50bf6c5315c1bca997ace5  out/V137-shell.stl

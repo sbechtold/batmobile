@@ -1,0 +1,36 @@
+V136 shoulder sag below straight chords (mm)
+X 31 maximum sag 1.4672 height at Y39 22.136
+X 32 maximum sag 1.4147 height at Y39 22.737
+X 33 maximum sag 1.2627 height at Y39 23.336
+X 34 maximum sag 1.1612 height at Y39 24.011
+X 35 maximum sag 0.9565 height at Y39 24.817
+X 36 maximum sag 0.6494 height at Y39 25.742
+X 37 maximum sag 0.3194 height at Y39 26.769
+X 38 maximum sag 0.0163 height at Y39 27.814
+Y 37 minimum quarter-mm rise 0.0816 maximum sag 0.3052
+Y 38 minimum quarter-mm rise 0.0548 maximum sag 1.0121
+Y 39 minimum quarter-mm rise 0.0615 maximum sag 1.071
+Y 40 minimum quarter-mm rise 0.0791 maximum sag 0.9368
+Y 41 minimum quarter-mm rise 0.0991 maximum sag 0.8358
+Y 42 minimum quarter-mm rise 0.0985 maximum sag 0.8425
+Y 43 minimum quarter-mm rise 0.0534 maximum sag 0.8584
+Y 44 minimum quarter-mm rise 0.1246 maximum sag 0.6137
+Y 45 minimum quarter-mm rise 0.1578 maximum sag 0.3007
+V137 shoulder sag below straight chords (mm)
+X 31 maximum sag 0.0 height at Y39 24.51
+X 32 maximum sag 0.0 height at Y39 25.167
+X 33 maximum sag 0.0 height at Y39 25.78
+X 34 maximum sag 0.0 height at Y39 26.363
+X 35 maximum sag 0.0027 height at Y39 26.92
+X 36 maximum sag 0.0482 height at Y39 27.435
+X 37 maximum sag 0.0913 height at Y39 27.92
+X 38 maximum sag 0.1032 height at Y39 28.424
+Y 37 minimum quarter-mm rise 0.0867 maximum sag 0.0
+Y 38 minimum quarter-mm rise 0.0908 maximum sag 0.0
+Y 39 minimum quarter-mm rise 0.0897 maximum sag 0.0
+Y 40 minimum quarter-mm rise 0.101 maximum sag 0.0
+Y 41 minimum quarter-mm rise 0.101 maximum sag 0.0
+Y 42 minimum quarter-mm rise 0.1036 maximum sag 0.0
+Y 43 minimum quarter-mm rise 0.1112 maximum sag 0.0
+Y 44 minimum quarter-mm rise 0.1312 maximum sag 0.0
+Y 45 minimum quarter-mm rise 0.1696 maximum sag 0.0
