@@ -1,0 +1,67 @@
+517716 [-1.0812133e+02 -1.9028687e+01  2.2000000e-02] [-85.40058   19.028687  32.927288]
+517716 [-1.1064258e+02 -1.9028687e+01  2.2000000e-02] [-85.40058   19.028687  32.915813]
+2462256 unchanged oriented V168 triangles
+Unchanged source triangle records outside the patch 2462256
+minimum intake radius near nose 11.548897
+Lower bumper candidate vertices including floor, and rotor vertices 0 0
+minimum intake radius near nose 11.548897
+Lower bumper candidate vertices including floor, and rotor vertices 0 0
+rotor 0 0
+lamps 0 0
+outside 0 0
+slots 0 0
+Single watertight solid 2979972 triangles
+Shell and chassis interference 7.420635527544623e-06
+Full V160 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Maximum reflected vertex to full surface distance mm 0.016265290744802163 at [-93.33475494  -1.89802659  30.44376183]
+Headlamp and turbine triangle sets unchanged True True 83852 7413
+168 -1 plan reach at 1 mm stations [106.284 106.229 106.054 105.83  105.588 105.258 104.859 104.405 103.905
+ 103.361 102.758 102.122 101.417 100.663  99.832  98.662]
+168 1 plan reach at 1 mm stations [106.284 106.229 106.054 105.83  105.588 105.258 104.854 104.397 103.897
+ 103.361 102.758 102.122 101.417 100.663  99.831  98.663]
+center crown at 88.8 mm 32.91467
+center crown at 89.5 mm 32.89435
+center crown at 90.3 mm 32.853043
+center crown at 91 mm 32.83872
+center crown at 91.7 mm 32.829334
+center crown at 92.15 mm 32.81573
+169 -1 plan reach at 1 mm stations [110.643 110.597 110.447 110.221 109.993 109.69  109.292 108.771 108.202
+ 107.51  106.693 105.755 104.762 103.733 102.747 101.67 ]
+169 1 plan reach at 1 mm stations [110.643 110.597 110.447 110.221 109.993 109.69  109.288 108.787 108.209
+ 107.51  106.693 105.755 104.762 103.733 102.747 101.671]
+center crown at 88.8 mm 32.866947
+center crown at 89.5 mm 32.85703
+center crown at 90.3 mm 32.84374
+center crown at 91 mm 32.832462
+center crown at 91.7 mm 32.80467
+center crown at 92.15 mm 32.74523
+168 -1 RMS of 0.2 mm second differences along inner wall (mm) 0.0010996037146884451
+168 1 RMS of 0.2 mm second differences along inner wall (mm) 0.0010999296941987965
+169 -1 RMS of 0.2 mm second differences along inner wall (mm) 0.0010968686194401864
+169 1 RMS of 0.2 mm second differences along inner wall (mm) 0.0010971789096669794
+168 -1 peak negative second difference (mm) 0.0 count below -0.001 mm 0
+168 -1 inlet RMS second difference at 0.25 mm (mm) 0.008208380797434533
+168 1 peak negative second difference (mm) 0.0 count below -0.001 mm 0
+168 1 inlet RMS second difference at 0.25 mm (mm) 0.008192658286248692
+169 -1 peak negative second difference (mm) -0.0017221136064566878 count below -0.001 mm 4
+169 -1 inlet RMS second difference at 0.25 mm (mm) 0.005556690922448867
+169 1 peak negative second difference (mm) -0.0017221136064566878 count below -0.001 mm 4
+169 1 inlet RMS second difference at 0.25 mm (mm) 0.005620701051468641
+reference width fractions, surround and inner line 0.4057142857142857 0.26666666666666666
+168 nose width, shoulder span and throat diameter mm 83.09126 31.338358 24.27322
+normalized 0.37715587 0.29212722
+lower reach, upper reach, forward lamp surround mm 106.28393 94.134895 112.50512
+169 nose width, shoulder span and throat diameter mm 83.09126 33.407425 24.279377
+normalized 0.40205702 0.2922013
+lower reach, upper reach, forward lamp surround mm 110.64258 93.582054 112.50512
+Nonadjacent intersections 3 [(-55.64253234863281, 41.98316955566406, 0.0), (-55.71905517578125, 41.88410949707031, 0.0), (-55.808990478515625, 41.8720588684082, 0.0)]
+4684f8fcf579e2d19bcceadb0765cd230e1f4d89bee287c69ae32a2ea13cc2c3  out/V168-shell.stl
+59c8e23b6142a6f8a0ce690ba377b2b5000d05c818edaa2fa4fbb3bcc24f0cb5  out/V160-chassis.stl
+59702240a380605601d263ae96f4947254fbeb3c49105ef8aff21e8754cdcc26  out/V169-shell.stl
+a444a0efdc001691da322cb5b995597f3ce753de661b9e1f0efbcde62f187c60  out/V169-shell.blend
+81f12955fceed327a7fe2cdeffb58bf01d14a9d86e93eabca8ee4faf01c85223  out/V169-comparison.png
+67bbe576493b8f378bf06fab35173b6dd1a8e7151124057c7f371f2c5a8db382  out/V169-nose.png

@@ -1,5 +1,11 @@
 # 1989 Batmobile · motorized print project
 
+## V169 • Cone shape from front and side tracings
+
+[Build notes](tools169/README.md) · [Checks and hashes](tools169/results.txt)
+
+Use the V169 shell with the V160 chassis. Follow the annotated front outline for the broader shoulders and rounded bottom. Use the side outline to locate the hood seam at the upper return and advance the lower edge toward the lamp tips. Keep the turbine, lamps and mount layout fixed. See linked measurements for the reference proportions, clearances, mesh and symmetry checks. Inspect the lower return and inherited bed flags before printing. Physical test pending.
+
 ## V168 • Arch seam, intake flare and fender joins
 
 [Build notes](tools168/README.md) · [Checks and hashes](tools168/results.txt)
