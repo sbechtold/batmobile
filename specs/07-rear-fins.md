@@ -1,5 +1,11 @@
 # 07 · Rear fins
 
+## V146 • Outside shoulder line
+
+[Shell notes](../tools146/README.md) · [Checks and hashes](../tools146/results.txt) · [Sections](../tools146/sections.txt)
+
+Replace the shell only. Narrow the bevel above the quarter louvers up to the unchanged fin root. Both patches reflect exactly. The maximum measured adjustment is 0.321 mm. V124 fit and all four padded wheel sweeps passed. No new Blender intersections. Check the edge and existing underside warning in the slicer. No physical print test.
+
 ## V137 • Shoulder and vent lip
 
 [Shell notes](../tools137/README.md) · [Checks and hashes](../tools137/results.txt) · [Sections](../tools137/sections.txt)

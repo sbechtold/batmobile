@@ -1,5 +1,11 @@
 # 02 · Shell and cavity
 
+## V146 • Outside shoulder line
+
+[Shell notes](../tools146/README.md) · [Checks and hashes](../tools146/results.txt) · [Sections](../tools146/sections.txt)
+
+Replace the shell only. Narrow the bevel above the quarter louvers up to the unchanged fin root. Both patches reflect exactly. The maximum measured adjustment is 0.321 mm. V124 fit and all four padded wheel sweeps passed. No new Blender intersections. Check the edge and existing underside warning in the slicer. No physical print test.
+
 ## V145 • Rear corner return
 
 [Shell notes](../tools145/README.md) · [Checks and hashes](../tools145/results.txt) · [Sections](../tools145/sections.txt)

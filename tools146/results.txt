@@ -1,0 +1,25 @@
+1460 [21.616455 27.925816 29.39243 ] [46.55422  33.138992 38.54513 ]
+3784 [21.616455 27.925816 29.39243 ] [46.55422  33.138992 38.54513 ]
+Exact XZ triangle reflection for the whole revised patch 3784 faces per side
+Vertex delta 1362 [ 23.796963 -32.565857  30.610321] [44.58996  32.565857 37.93342 ] minimum absolute Y 28.969248
+Vertex delta 3686 [ 23.299713 -32.564373  30.610252] [44.77948  32.564373 37.93342 ] minimum absolute Y 28.973663
+Exact XZ reflection for both vertex deltas
+Min absolute face vertex Y 27.925816
+Min absolute face vertex Y 27.925816
+Final SHA256 826a3718999612cb0c2fda3b75f53e65e625d942f125b23f8083ae0a335766cc
+Single watertight solid 694232 triangles
+Full V124 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Exact patch rebuild from V145 passed
+2920 [ 21.616455 -33.138992  29.39243 ] [46.55422  33.138992 38.54513 ]
+7568 [ 21.616455 -33.138992  29.39243 ] [46.55422  33.138992 38.54513 ]
+Original triangle records retained byte for byte 686664
+Normal offsets in bevel frame, mm -0.017964672709282217 0.3204994717675128
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]
+826a3718999612cb0c2fda3b75f53e65e625d942f125b23f8083ae0a335766cc  out/V146-shell.stl
+833db3f2ca15f29b5a8a2a03da6bd4f331260280d07b4bf2cc6f064e30994edb  out/V146-shell.blend
+741b61146c57d7bef6b1c52aafdfd21abd3f73fae9b00c915576ea33fa53c756  out/V146-both-sides.png
+2cb18a4cef0c500872b3a60473fcb503972f36dbd9a4208bfc102149366c9580  out/V146-quarter.png
