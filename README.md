@@ -1,5 +1,11 @@
 # 1989 Batmobile · motorized print project
 
+## V131 • Rear quarters and wheel wells
+
+[Shell notes](tools131/README.md) · [Checks and hashes](tools131/results.txt)
+
+Replace the shell only. Mirrored wheel wells have straight legs, a consistent arch and a flared edge. The shoulder rises from the grille with a smaller bump below the fin. Preserve the V130 fins, trunk, vents and rear fascia. One watertight solid passed V124 chassis fit and all four wheel clearance checks with 0.5 mm padding. One inherited underside intersection remains. Check layer preview, wheel rotation and support removal before accepting the print.
+
 ## V130 • Lower rear panel
 
 [Shell notes](tools130/README.md) · [Checks](tools130/results.txt)
