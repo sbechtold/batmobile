@@ -1,0 +1,8 @@
+Tests, conflicts 0
+Red estimated routed length mm 117.9
+Yellow estimated routed length mm 97.7
+Black estimated routed length mm 54.3
+Bucket / motor axial gap 7.110000000000001
+Snap / motor axial gap 9.01
+Pass nominal 1.6 mm wire, hardware, rigid sweep, 4 vertical driver paths, shell removed for driver access
+Pass full connected 51 x 26 x 17 rectangular envelope, hatch screws and single end slot samples

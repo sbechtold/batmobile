@@ -1,5 +1,11 @@
 # 09 · Chassis perimeter and floor
 
+## V113 • Enclosed battery box
+
+[Build and wiring](../tools113/README.md) · [Checks](../tools113/results.txt)
+
+Print the V113 box, chassis and hatch together. The connected battery length is 51 mm including its plug, correcting V112's 57 mm assumption. Pocket 52 × 27 × 17.6 with one 4.8 mm wire slot. Box post Y ±18.90 and hatch insert Y ±17.85. Keep V109 shell, V112 switch location and existing drive. Static checks passed with 1.6 mm leads and a 7.11 mm box to motor gap. Verify print and lead fit physically.
+
 ## V112 • Battery and motor lead clearance
 
 [Build and wiring](../tools112/README.md) · [Checks](../tools112/results.txt)
