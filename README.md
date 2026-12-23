@@ -1,5 +1,11 @@
 # 1989 Batmobile · motorized print project
 
+## V163 • Single inner shoulder and tapered intake surround
+
+[Build notes](tools163/README.md) · [Checks and hashes](tools163/results.txt)
+
+Use the V163 shell with the V160 chassis. Follow the supplied plan view for the inner shoulder, wider upper intake and tapered lower outline. Use the bare body photo for the arch and the depth of the two returns. Retain the turbine, lights, vents and chassis interface. Review the lower rim and pre-existing underside flags in layer preview. No physical print test.
+
 ## H2D dual-material wheels · components 15–18
 
 [Four-wheel 3MF](h2d-wheels/H2D-Wheels.3mf) · [Aligned STL pair](h2d-wheels/H2D-Aligned-STLs.zip) · [Print guide](h2d-wheels/PRINT.md)

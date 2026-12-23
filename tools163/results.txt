@@ -1,0 +1,32 @@
+623511 [-1.12259995e+02 -2.77800007e+01  2.70237401e-03] [-57.271507  23.4698    32.910328]
+602703 [-1.12259995e+02 -2.77800007e+01  2.70237401e-03] [-57.271507  23.4698    32.910316]
+2377269 unchanged oriented V162 triangles
+V161 donor 2365616
+Unchanged source triangle records outside the patch 2365616
+minimum intake radius near nose 11.591084
+Lower bumper candidate vertices including floor, and rotor vertices 4 0
+minimum intake radius near nose 11.591084
+Lower bumper candidate vertices including floor, and rotor vertices 4 0
+rotor 0 0
+lamps 0 0
+outside 0 0
+slots 0 0
+Single watertight solid 2979972 triangles
+Shell and chassis interference 7.420635527544623e-06
+Full V160 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Maximum reflected vertex to full surface distance mm 0.013008487790249932 at [-109.36351013   18.22707176   10.30704403]
+Minimum sampled material under seam along projection 10.915580000000006
+Headlamp and turbine triangle sets unchanged True True 83852 7413
+Highest Z of changed triangles in lower bumper filter 0.025548924
+Nonadjacent intersections 3 [(-55.808990478515625, 41.8720588684082, 0.0), (-55.71905517578125, 41.88410949707031, 0.0), (-55.64253234863281, 41.98316955566406, 0.0)]
+59db1452caa6a5015c8cd0af3a953c70c89d11fa48c7ceeb10b70318c8cc3e4b  out/V161-shell.stl
+c6597e05a867e90cce48f72af48040e15243c03d291102ecfbafd0bdf74e2980  out/V162-shell.stl
+59c8e23b6142a6f8a0ce690ba377b2b5000d05c818edaa2fa4fbb3bcc24f0cb5  out/V160-chassis.stl
+72b93381e673575d08ad7543a51a82b9fa6ad7969b01b735d3c1ac831184a202  out/V163-shell.stl
+4c7c46dbf85e9b22813a31ecbf67498426034eb681eff12ca783a949efd603b5  out/V163-shell.blend
+641ffa0899b1533277342da04696328af40e9780f9a213e5f9c53344dd115cbc  out/V163-comparison.png
+163c50a50961c735d1b90d7656b55ddcc4752fbbbf58ae0aa8c49c8227cd6c17  out/V163-nose.png

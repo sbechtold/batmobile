@@ -1,5 +1,11 @@
 # 02 · Shell and cavity
 
+## V163 • Single inner shoulder and tapered intake surround
+
+[Build notes](../tools163/README.md) · [Checks and hashes](../tools163/results.txt)
+
+Use the V163 shell with the V160 chassis. Follow the supplied plan view for the inner shoulder, wider upper intake and tapered lower outline. Use the bare body photo for the arch and the depth of the two returns. Retain the turbine, lights, vents and chassis interface. Review the lower rim and pre-existing underside flags in layer preview. No physical print test.
+
 ## V162 • Inner shoulder bevel and front cone seam
 
 [Build notes](../tools162/README.md) · [Checks and hashes](../tools162/results.txt)
