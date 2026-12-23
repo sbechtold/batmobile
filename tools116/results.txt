@@ -1,0 +1,36 @@
+Changed surface vertices 504 [-56.  -34.    3.5] [77. 34. 38.]
+Changed surface vertices 976 [-66.5        -33.99000168   3.5       ] [81.5        33.99000168 38.58200073]
+Areas 76394.37577181339 76150.10148300586
+projected down mm2 at 32,45 482.36 499.05
+projected down mm2 at 32,45 0.0 0.0
+projected down mm2 at 32,45 458.0 498.69
+projected down mm2 at 32,45 0.0 0.0
+add, remove mm3 2439.039020104188 1963.738781753185
+chassis 7.420635521144866e-06
+hatch 0.0
+box 0.0
+Installed mechanical envelopes clear
+115 volume cc 243.510599341629 vertical traces 57615 upper void behind material 2580
+Six socket depths passed. Checking column at X21
+V113 wire routes, snap and terminals clear
+Middle columns at X21 sampled at 1 mm height increments from Z4 to Z32
+116 volume cc 243.9858995799782 vertical traces 57615 upper void behind material 2559
+Six socket depths passed. Checking column at X21
+V113 wire routes, snap and terminals clear
+Middle columns at X21 sampled at 1 mm height increments from Z4 to Z32
+Max sampled exterior roof change mm 2.334621419963767e-06
+out/V115-shell.stl
+3 0.08 84.95
+[9479, 12395, 13362, 13631]
+out/V116-shell.stl
+3 0.08 84.76
+[9276, 12210, 13482, 13800]
+Front wheel well to battery box V115 max change 4.2746 mm per 0.021 mm
+Front wheel well to battery box V116 max change 0.0201 mm per 0.021 mm
+Cockpit above the motor strap V115 max change 1.1677 mm per 0.03 mm
+Cockpit above the motor strap V116 max change 0.0324 mm per 0.03 mm
+Rear shoulder to axle opening V115 max change 7.7812 mm per 0.029 mm
+Rear shoulder to axle opening V116 max change 0.0271 mm per 0.029 mm
+3MF mesh matches STL. ZIP integrity and project settings passed.
+b0894238fc0c24362be9294d2eb20ad1499af21378c0b0fc90310b9493039226  out/V116-shell.stl
+aaa448511c5e8a1a2e45f906ab8e869e7a2dbdf6b7a8f282177614bf16be6a93  out/H2D-V116-Access.3mf

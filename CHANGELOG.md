@@ -1,5 +1,11 @@
 # Change record
 
+## V116 • Smoothed shell cavity
+
+[Print and build notes](tools116/README.md) · [Checks](tools116/results.txt)
+
+Only replace the shell. The front transition, cockpit and rear shoulder now use continuous sections. V115 rims, V113 chassis, switch and drive unchanged. Static clearances and mesh checks passed. Verify supports and fit on the printer.
+
 ## V115 print kits
 
 Open `00 START HERE.txt` in either kit. The STL Kit has the print checklist, build guide and all 23 STLs grouped by assembly. Choose one wheel layout. The Full Kit adds H2D projects, renders, CAD and engineering records. No geometry changed. Run `python tools115/organize.py` after `python tools115/package.py` from the repository root. The organizer checks both archives against the original part hashes and unpacks the aligned wheels.

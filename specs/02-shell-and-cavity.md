@@ -1,5 +1,11 @@
 # 02 · Shell and cavity
 
+## V116 • Smoothed shell cavity
+
+[Print and build notes](../tools116/README.md) · [Checks](../tools116/results.txt)
+
+Only replace the shell. The front transition, cockpit and rear shoulder now use continuous sections. V115 rims, V113 chassis, switch and drive unchanged. Static clearances and mesh checks passed. Verify supports and fit on the printer.
+
 ## V115 • Straight shell posts and deep-dish wheels
 
 [Print notes](../tools115/README.md) · [Checks and hashes](../tools115/results.txt)

@@ -1,0 +1,2 @@
+blender -b -t 7 -P tools116/render.py
+montage -background '#122539' -font DejaVu-Sans -fill white -pointsize 26 -label 'Front well    /    V115' out/front115.png -label 'Front well    /    V116' out/front116.png -label 'Cockpit    /    V115' out/cockpit115.png -label 'Cockpit    /    V116' out/cockpit116.png -label 'Rear well    /    V115' out/rear115.png -label 'Rear well    /    V116' out/rear116.png -tile 2x3 -geometry +6+10 out/V116-underside.png
