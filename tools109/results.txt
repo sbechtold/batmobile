@@ -1,0 +1,18 @@
+cc removed, added 2.991317895048618 2.972971993998268
+V109-chassis 30504 True 1 8.76691410667263e-06 39434.59
+V109-shell 699792 True 1 2.2399859744837158e-11 239632.36
+Changed vertex bounds [-5.02045288e+01 -3.27717056e+01  2.22239010e-02] [44.1190834  32.77170563  3.5       ]
+Changed vertex bounds [-47.         -25.           3.29999995] [ 2.         25.          3.29999995]
+Changed vertex bounds [-50.61999893 -33.65295029   0.        ] [45.61999893 33.65295029  3.5       ]
+shell vs chassis 0.0
+shell vs hatch 0.0
+chassis vs hatch 0.0
+shell added 4.795597796391128e-07
+chassis removed 2.1899999831465072e-05
+Sampled rail at 0.4 minimum lateral span and x (3.268383481920182, np.float64(-31.099999999999717))
+Sampled rail at 1.6 minimum lateral span and x (3.2682223722138843, np.float64(-31.099999999999717))
+Sampled rail at 3.3 minimum lateral span and x (3.819601324468735, np.float64(-27.69999999999967))
+Sampled rail at 3.51 minimum lateral span and x (3.796517926286736, np.float64(-27.599999999999667))
+3MF mesh matches STL. ZIP integrity and project settings passed.
+2f025a6a6a3d424b28ce90fdf76974f454113e437708fa61607d13aaf2ef63c4  out/V109-chassis.stl
+9dd36b7b1d181e6e853e5ab1f5d2f50bcc0192a4b0e25d00106b42e551815a42  out/V109-shell.stl

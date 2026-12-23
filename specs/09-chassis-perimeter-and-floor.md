@@ -1,5 +1,11 @@
 # 09 · Chassis perimeter and floor
 
+## V109 • Wider removable floor
+
+[Build and print guide](../tools109/README.md) · [Checks](../tools109/results.txt)
+
+Reprint the V109 shell and chassis as a pair. Central floor extends to 67.31 mm from 50 mm at the battery shoulder to improve support access. Keep the V107 hatch, six insert positions and running gear. Both wheel wells unchanged from V108. Static fit and mesh checks passed. Slice, check support access and dry-fit before installing inserts. Run the tools109 sequence after tools108.
+
 ## V107 • Underside battery access prototype
 
 [Build, fit and service guide](../tools107/README.md) · [Digital checks](../tools107/results.txt)
