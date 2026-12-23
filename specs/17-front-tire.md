@@ -1,5 +1,11 @@
 # 17 · Front tire
 
+## V120 • GOTHAM GT 89 tires
+
+[Print and build notes](../tools120/README.md) · [Checks](../tools120/results.txt)
+
+Replace the tires only. Keep V118 ten-spoke rims, V116 shell, V113 chassis, V95 axles, V102 compound and V106 rear gear. Use 26 mm fronts and 30.25 mm rears with lettering outward. Both bead options passed geometry checks. The shell cleared a 0.50 mm expanded wheel envelope on all four corners. Floor grip, slicing and fit need physical verification.
+
 ## H2D dual-material option
 
 Keep the Hex B rim and its six keys. For simultaneous printing use the shared tire boundary without snap preload. Preserve the standard snap files for separate prints. [Print instructions](../print/h2d/PRINT.md) · [Build](../cad/h2d/README.md)

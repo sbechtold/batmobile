@@ -1,5 +1,11 @@
 # Change record
 
+## V120 • GOTHAM GT 89 tires
+
+[Print and build notes](tools120/README.md) · [Checks](tools120/results.txt)
+
+Replace the tires only. Keep V118 ten-spoke rims, V116 shell, V113 chassis, V95 axles, V102 compound and V106 rear gear. Use 26 mm fronts and 30.25 mm rears with lettering outward. Both bead options passed geometry checks. The shell cleared a 0.50 mm expanded wheel envelope on all four corners. Floor grip, slicing and fit need physical verification.
+
 ## Current build • V118 ten-spoke bowl restored
 
 Use the [V118 rim and wheel layouts](tools118/README.md) on all four wheels. The five-spoke V119 variant below is retired. Use the original V118 kits from ac33432e12007e64695b65e85d3a2376e39ddb37. Both archive manifests passed verification. All 19 other STLs match V119 byte for byte. The V116 shell, V113 chassis and drivetrain remain unchanged. [Nominal fit checks](tools118/results.txt) passed. Physical fit still needs testing.
