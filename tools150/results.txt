@@ -1,0 +1,24 @@
+faces 15455 boundary 469 unique 469
+loops 1 469 [-21.122414     0.94736844  27.267216  ] [-8.206894 22.069118 31.305624] Valid Geometry
+faces 15455 boundary 469 unique 469
+loops 1 469 [-21.122414     0.94736844  27.267216  ] [-8.206894 22.069118 31.305624] Valid Geometry
+sym True
+Boundary edges requiring local retriangulation 0
+56466 new faces, min area 0.0005037537021258544
+97db48655386c65225b31e57ca409365df97f6ef3354474e931bf1f334532e17
+SHA256 97db48655386c65225b31e57ca409365df97f6ef3354474e931bf1f334532e17
+975750 unaltered V148 records in sequence
+All 975750 V149 triangles outside the vent patches are byte-identical
+Single watertight solid 1032216 triangles
+Full V124 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Minimum vertex distance to retained interior under footprint in mm 2.4064078721441127 [-14.031807 -21.236     26.499601]
+Exact XZ reflection 28233 triangles per side
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]
+97db48655386c65225b31e57ca409365df97f6ef3354474e931bf1f334532e17  out/V150-shell.stl
+af307abbe650b4eaf19e9c75012e2b1ec8dffd65e7c586f175121b11fb1ced22  out/V150-shell.blend
+949a7b982688e5d878b30f082f80391fda6bdc8aad8519ef01b73d0511301650  out/V150-comparison.png
+bf689215c460d7e798e4afcdb9e2c3c87f55662ae8c9335c6dd6b6d7d083abe8  out/V150-vents.png

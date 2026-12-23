@@ -1,0 +1,33 @@
+abs Y, center X, opening length, center depth, rear edge to windshield seam (mm)
+1.9872 -18.3720 3.6742 0.9400 1.5660
+3.2556 -18.3411 3.6917 0.9400 1.5543
+4.5239 -18.2948 3.7178 0.9400 1.5363
+5.7923 -18.2322 3.7525 0.9400 1.5114
+7.0607 -18.1517 3.7958 0.9400 1.4777
+8.3291 -18.0499 3.8477 0.9400 1.4319
+9.5974 -17.9210 3.9081 0.9400 1.3683
+10.8658 -17.7560 3.9771 0.9400 1.2778
+12.1342 -17.5415 4.0547 0.9400 1.1736
+13.4026 -17.2585 4.1410 0.9400 1.1350
+14.6709 -16.8811 4.2357 0.9400 1.1493
+15.9393 -16.3746 4.3391 0.9400 1.1901
+17.2077 -15.6945 4.4511 0.9400 1.2295
+18.4761 -14.7839 4.5716 0.9400 1.2436
+19.7444 -13.5720 4.7007 0.9400 1.2233
+21.0128 -11.9718 4.8385 0.9400 1.1921
+pitch 1.268375 nominal top land 0.5499999999999989
+web level deviation at 2.62 mm: 0.00178 mm
+web level deviation at 3.89 mm: 0.00291 mm
+web level deviation at 5.16 mm: 0.00256 mm
+web level deviation at 6.43 mm: 0.00120 mm
+web level deviation at 7.69 mm: 0.00088 mm
+web level deviation at 8.96 mm: 0.00061 mm
+web level deviation at 10.23 mm: 0.00020 mm
+web level deviation at 11.50 mm: 0.00028 mm
+web level deviation at 12.77 mm: 0.00015 mm
+web level deviation at 14.04 mm: 0.00030 mm
+web level deviation at 15.31 mm: 0.00026 mm
+web level deviation at 16.57 mm: 0.00021 mm
+web level deviation at 17.84 mm: 0.00078 mm
+web level deviation at 19.11 mm: 0.00327 mm
+web level deviation at 20.38 mm: 0.00170 mm

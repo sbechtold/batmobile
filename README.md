@@ -1,5 +1,11 @@
 # 1989 Batmobile · motorized print project
 
+## V150 • Wider cowl vent dividers
+
+[Shell notes](tools150/README.md) · [Checks and hashes](tools150/results.txt) · [Divider measurements](tools150/lips.txt)
+
+Replace only the shell. Fit 16 slots per side with 0.55 mm dividers inside the V149 footprint, preserving the curve and depth. All 975,750 triangles outside the vent patches match V149 byte for byte. Symmetry, watertightness, V124 fit and four padded wheel sweeps passed. Inspect the dividers and existing underside overlap in layer preview. Physical print pending.
+
 ## V149 • Windshield base vents
 
 [Shell notes](tools149/README.md) · [Checks and hashes](tools149/results.txt) · [Sections](tools149/sections.txt)
