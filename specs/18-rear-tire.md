@@ -1,5 +1,11 @@
 # 18 · Rear tire
 
+## V122 • Plain rounded sidewalls
+
+[Print and build notes](../tools122/README.md) · [Checks](../tools122/results.txt)
+
+Replace only the tires on the V118 ten-spoke rims. No lettering or test ring. The crown projects 0.72 mm past the rim, for 16.72 mm overall width. Diameters remain 26 and 30.25 mm. V116 shell, V113 chassis and drivetrain unchanged. The wheel envelopes cleared the shell with 0.5 mm margin. Snap and aligned meshes passed checks. Slicing and physical fit remain unverified.
+
 ## V121 • Rounded sidewalls and larger lettering
 
 [Print and build notes](../tools121/README.md) · [Checks](../tools121/results.txt)

@@ -1,0 +1,64 @@
+skin front
+front STEP volume 4101.513807977493
+skin rear
+rear STEP volume 7057.275929391176
+skin True [[-12.99995613 -12.99985695   0.        ]
+ [ 13.          12.99985695  16.71999931]]
+front snap True 1 4.791576027351964e-05 4100.367790384579 [[-12.99995995 -12.99985981   0.        ]
+ [ 13.          12.99985981  16.71999931]]
+front aligned True 1 4.791576027351964e-05 4078.360674615038 [[-12.99995995 -12.99985981   0.        ]
+ [ 13.          12.99985981  16.71999931]]
+skin True [[-15.12487698 -15.12491608   0.        ]
+ [ 15.125       15.12491608  16.71999931]]
+rear snap True 1 5.2364549857066267e-05 7055.748661080365 [[-15.12487984 -15.12491989   0.        ]
+ [ 15.125       15.12491989  16.71999931]]
+rear aligned True 1 5.2364549857066267e-05 7033.741545310826 [[-15.12487984 -15.12491989   0.        ]
+ [ 15.125       15.12491989  16.71999931]]
+front -1 extra mm 0 shell intersection 0.0
+actual tire vs chassis 0.0
+front -1 extra mm 0.1 shell intersection 0.0
+front -1 extra mm 0.2 shell intersection 0.0
+front -1 extra mm 0.3 shell intersection 0.0
+front -1 extra mm 0.4 shell intersection 0.0
+front -1 extra mm 0.5 shell intersection 0.0
+front 1 extra mm 0 shell intersection 0.0
+actual tire vs chassis 0.0
+front 1 extra mm 0.1 shell intersection 0.0
+front 1 extra mm 0.2 shell intersection 0.0
+front 1 extra mm 0.3 shell intersection 0.0
+front 1 extra mm 0.4 shell intersection 0.0
+front 1 extra mm 0.5 shell intersection 0.0
+rear -1 extra mm 0 shell intersection 0.0
+actual tire vs chassis 0.0
+rear -1 extra mm 0.1 shell intersection 0.0
+rear -1 extra mm 0.2 shell intersection 0.0
+rear -1 extra mm 0.3 shell intersection 0.0
+rear -1 extra mm 0.4 shell intersection 0.0
+rear -1 extra mm 0.5 shell intersection 0.0
+rear 1 extra mm 0 shell intersection 0.0
+actual tire vs chassis 0.0
+rear 1 extra mm 0.1 shell intersection 0.0
+rear 1 extra mm 0.2 shell intersection 0.0
+rear 1 extra mm 0.3 shell intersection 0.0
+rear 1 extra mm 0.4 shell intersection 0.0
+rear 1 extra mm 0.5 shell intersection 0.0
+Front-26mm True 1 overlap mm3 0.0
+3MF mesh volumes and triangle counts verified
+Rear-30.25mm True 1 overlap mm3 0.0
+3MF mesh volumes and triangle counts verified
+All-4-Wheels True 4 overlap mm3 0.0006173996833829103
+3MF mesh volumes and triangle counts verified
+108de2d508d4e7d6cb734af8a7fe9d778ef06ae6383e6078c4861dd1f3e03a17  out122/V122-front-aligned.stl
+86513b3e527ea8836492c9db32f2d6356f0f949ce1a222d0eda701ee8e8817bb  out122/V122-front-snap.stl
+325d190c8b35b1e7d9ee8efca438cf1b65ef1e1e276665a20eecb18eb4098098  out122/V122-rear-aligned.stl
+4764fe18be9db17e5d0e53fe1990abea2c0d0ef8674e2e292858b7ef2a17a2da  out122/V122-rear-snap.stl
+ddac0bd7fa905860df41968187d788ccb1d54ed6efdd76f2c6a74af0cbd67e68  out122/front-tire.step
+7fc2c724653c7044f3b185b9c96f3e0250cf928b1657be3d007b8baf44c64868  out122/rear-tire.step
+886799839889be9bddaed2067e150b98f259080701cbd2a77addb7319bb8e26b  out122/Wheel-options/Aligned-STLs.zip
+a76536b3aa9e9f1401495a0964a0ac60665c0852c17bf064db0fff24fd877aed  out122/Wheel-options/All-4-Wheels.3mf
+000f543a700659116cb43adbf6afd670b19ef10d25ff15382b2f897fe1d6eefd  out122/Wheel-options/Front-26mm.3mf
+126659df1e6e7537ede4b4803d87781f1ab21771fe933dc35c5813dc155215da  out122/Wheel-options/Rear-30.25mm.3mf
+out120/V120-front-snap.stl outer tread land mm2 798.9
+out122/V122-front-snap.stl outer tread land mm2 791.1
+out120/V120-rear-snap.stl outer tread land mm2 918.0
+out122/V122-rear-snap.stl outer tread land mm2 909.5
