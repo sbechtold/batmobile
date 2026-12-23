@@ -1,5 +1,11 @@
 # 03 · Hood and front fenders
 
+## V165 • Wraparound intake cap
+
+[Build notes](../tools165/README.md) · [Checks and hashes](../tools165/results.txt)
+
+Use V165 with the V160 chassis. The white body reference guides a shallow cap over the hood with a recessed arch seam and a tight turn into the opening. Keep the shell printable as one part. Retain the lower point, rotor, lamps, vents and fenders. See the linked results for geometry, symmetry, fit and wheel checks. Inspect the arch overhang and inherited floor flags in layer preview. Physical printing remains untested.
+
 ## V164 • Continuous intake side profile
 
 [Build notes](../tools164/README.md) · [Checks and hashes](../tools164/results.txt)
