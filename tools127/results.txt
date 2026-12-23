@@ -1,0 +1,15 @@
+7999407f2dc65bb5ec97e45efc58ba606230f96afcffe5b517cdb78d23ab61e2
+True 1 696000 4.374882678348513e-10 [[-112.76087952  -48.46433258    0.        ]
+ [ 113.76753998   48.46433258   52.42011261]]
+fin roots and outboard 512519 unchanged
+vent banks 19096 unchanged
+bottom 714001 unchanged
+Changed bounds [ 51.24369  -21.591745  14.150899] [96.56953  21.591745 38.655148]
+Changed bounds [ 51.24369  -21.589264  14.150845] [96.56949  21.589264 38.655148]
+V126 fin records identical 512519
+Changed faces 15730 patch bytes 197880
+Remaining differences 0
+V124-chassis overlap 7.420635544598052e-06
+V123-hatch overlap 0.0
+V113-box overlap 0.0
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]

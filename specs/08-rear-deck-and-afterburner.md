@@ -1,5 +1,11 @@
 # 08 · Rear deck and afterburner
 
+## V127 • Smooth trunk and afterburner transition
+
+[Shell notes](../tools127/README.md) · [Checks](../tools127/results.txt)
+
+Replace only the shell. Rebuilt the shoulders from V125 with a gentler taper and a continuous slope toward the nozzle. All 512,519 protected triangle records match V126 exactly. Vent coordinates unchanged. Single solid, static chassis and battery checks passed. The inherited underside intersection warning remains. Inspect the slicer preview and test physical fit.
+
 ## V126 • Rounded rear deck shoulders
 
 [Shell notes](../tools126/README.md) · [Checks](../tools126/results.txt)
