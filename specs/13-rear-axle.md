@@ -1,5 +1,11 @@
 # 13 · Rear axle
 
+## V117 • Domed ten-spoke rims
+
+[Print and build notes](../tools117/README.md) · [Checks](../tools117/results.txt)
+
+Replace four rims only. Keep the V116 shell, V113 chassis, V95 axles, V102 compound and V106 rear gear. Ten radial spokes follow a convex face over a continuous web. Relief is 1.45 mm. Both tire sizes and aligned layouts passed nominal mesh checks. Hex B and M2 seats unchanged. Verify slicing and fit physically.
+
 ## V106 • Reinforced 14T axle bevel
 
 Use V106 with the unchanged V102 compound and two V105 cups. Small-end root diameter 6.20 mm. Assembly and sampled rotation passed. H2D PETG slice showed two mid-tooth path crossings at all 462 sections. Physical durability untested. [Build and checks](../cad/drive106/README.md) · [Evidence](../cad/drive106/evidence.txt)

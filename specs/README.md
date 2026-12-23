@@ -1,5 +1,11 @@
 # Component specifications
 
+## V117 • Domed ten-spoke rims
+
+[Print and build notes](../tools117/README.md) · [Checks](../tools117/results.txt)
+
+Replace four rims only. Keep the V116 shell, V113 chassis, V95 axles, V102 compound and V106 rear gear. Ten radial spokes follow a convex face over a continuous web. Relief is 1.45 mm. Both tire sizes and aligned layouts passed nominal mesh checks. Hex B and M2 seats unchanged. Verify slicing and fit physically.
+
 ## V115 • Straight shell posts and deep-dish wheels
 
 [Print notes](../tools115/README.md) · [Checks and hashes](../tools115/results.txt)

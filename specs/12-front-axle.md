@@ -1,5 +1,11 @@
 # 12 · Front axle
 
+## V117 • Domed ten-spoke rims
+
+[Print and build notes](../tools117/README.md) · [Checks](../tools117/results.txt)
+
+Replace four rims only. Keep the V116 shell, V113 chassis, V95 axles, V102 compound and V106 rear gear. Ten radial spokes follow a convex face over a continuous web. Relief is 1.45 mm. Both tire sizes and aligned layouts passed nominal mesh checks. Hex B and M2 seats unchanged. Verify slicing and fit physically.
+
 ## V95 rear drive
 
 Passive B shaft length 76 without locator pocket. [Assembly](../cad/rwd95/PRINT.md) · [Checks](../cad/rwd95/CLEARANCE.md)
