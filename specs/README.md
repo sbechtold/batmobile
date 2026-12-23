@@ -1,5 +1,11 @@
 # Component specifications
 
+## V142 • Single rear quarter crease
+
+[Shell notes](../tools142/README.md) · [Checks and hashes](../tools142/results.txt) · [Sections](../tools142/sections.txt)
+
+Replace shell only. Smooth the secondary fold on both quarters while preserving the main crease vertices, wheel openings, vents, fins and trunk. Watertight mesh, V124 chassis fit and four padded wheel sweeps passed. Inspect the inherited underside intersection in layer preview. Physical print untested.
+
 ## V141 • Upper and lower quarter curves
 
 [Shell notes](../tools141/README.md) · [Checks and hashes](../tools141/results.txt) · [Sections](../tools141/sections.txt)

@@ -1,0 +1,28 @@
+5697 [50.393776 42.588715 20.634836] [88.62698  48.266556 34.079414]
+5697 [50.393776 42.588715 20.634836] [88.62698  48.266556 34.079414]
+Exact XZ triangle reflection for the whole revised patch 5697 faces per side
+Vertex delta 4952 [ 51.125626 -48.244617  21.247784] [87.84665  48.244617 34.02676 ] minimum absolute Y 43.73258
+Vertex delta 4952 [ 51.125626 -48.244617  21.247808] [87.84665  48.244617 34.02688 ] minimum absolute Y 43.73264
+Exact XZ reflection for both vertex deltas
+Min absolute face vertex Y 42.588715
+Min absolute face vertex Y 42.588715
+Final SHA256 257fa8e68e1b9097e7a25c82b9698dca71d4778e2f3504652c2e857081b5c990
+Single watertight solid 671180 triangles
+Full V124 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Exact patch rebuild from V141 passed
+11394 [ 50.393776 -48.266556  20.634836] [88.62698  48.266556 34.079414]
+11394 [ 50.393776 -48.266556  20.634836] [88.62698  48.266556 34.079414]
+Min radius in arch coordinates 17.59849 min X 51.125626 min |Y| 43.73258 max Z 34.02676
+Closest changed vertex to crease in section coordinates 0.03451600736607574
+Min radius in arch coordinates 17.598492 min X 51.125626 min |Y| 43.73264 max Z 34.02688
+Closest changed vertex to crease in section coordinates 0.03451791471470855
+659786 original triangles retained
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]
+257fa8e68e1b9097e7a25c82b9698dca71d4778e2f3504652c2e857081b5c990  out/V142-shell.stl
+9ad84731a48b0faa4579e282eb924efc889ca4b8f5d3e44248daab80463c4e0c  out/V142-shell.blend
+b7dc73879166fab99d0ce40a612ede641a8becf0a201f6ed298c3d81d1a97234  out/V142-both-sides.png
+b997456c2f5de36059431235cb89423d389b93694c6e8f8f573e23f0102d5f0d  out/V142-quarter.png

@@ -1,0 +1,18 @@
+V141 samples 205 max Y error from design in mm 0.01764122348741637
+Peak height 32.958794403098956 at X 64.25
+RMS second difference of Z over 0.25 mm steps 0.002699029626010343
+X 42 55 turn across crease (degrees) min, mean, max [39.94 51.96 59.65]
+X 55 75 turn across crease (degrees) min, mean, max [30.48 35.06 39.94]
+X 75 85 turn across crease (degrees) min, mean, max [22.82 29.1  35.34]
+X 85 93 turn across crease (degrees) min, mean, max [19.   23.98 25.88]
+upper average and peak cumulative reverse turn in degrees 19.789 30.197
+lower average and peak cumulative reverse turn in degrees 3.147 8.671
+V142 samples 205 max Y error from design in mm 0.01764122348741637
+Peak height 32.958821105979816 at X 64.25
+RMS second difference of Z over 0.25 mm steps 0.0026970217857186373
+X 42 55 turn across crease (degrees) min, mean, max [46.26 52.79 59.65]
+X 55 75 turn across crease (degrees) min, mean, max [21.64 33.57 47.77]
+X 75 85 turn across crease (degrees) min, mean, max [19.82 21.58 22.64]
+X 85 93 turn across crease (degrees) min, mean, max [19.   23.83 25.88]
+upper average and peak cumulative reverse turn in degrees 0.259 2.776
+lower average and peak cumulative reverse turn in degrees 0.02 0.835
