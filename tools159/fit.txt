@@ -1,0 +1,20 @@
+364663 [-1.10159325e+02 -2.53899403e+01  1.06201321e-03] [-86.41783  25.38994  33.04149]
+463379 [-1.1008850e+02 -2.5389940e+01  1.0620132e-03] [-86.41783  25.38994  33.04149]
+before 193479 vertices
+insert 0
+lamps 0
+rotor / stays 0
+chassis seat 0
+vent slots 0
+max mirror distance 0.9993213924398591
+after 242837 vertices
+insert 0
+lamps 0
+rotor / stays 0
+chassis seat 0
+vent slots 0
+max mirror distance 0.9993213924398591
+Distance to front mounting axis in XY 1 5.5747547
+lower enclosure 1 minimum sampled vertex to chassis distance mm 0.4350913573901843 at [-9.4626259e+01  1.7155001e+01  2.8597927e-02]
+Distance to front mounting axis in XY -1 6.1479464
+lower enclosure -1 minimum sampled vertex to chassis distance mm 0.5338936691617169 at [-9.3963905e+01 -1.6863001e+01  2.7548885e-02]

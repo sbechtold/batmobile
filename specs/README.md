@@ -1,5 +1,11 @@
 # Component specifications
 
+## V159 • Single lower intake edge and fender transitions
+
+[Shell notes](../tools159/README.md) · [Checks and hashes](../tools159/results.txt) · [Chassis fit](../tools159/fit.txt)
+
+Replace only the shell. Carry the intake to one continuous lower edge and smooth both inner fenders and the transition into the hood. Retain the V124 chassis, mounts, headlights, rotor and stays. Chassis fit, tire clearance and watertightness passed. Check supports, first layer and the inherited rear underside overlap in layer preview. No physical print test.
+
 ## V158 • Turbine enclosure and inner fender channels
 
 [Shell notes](../tools158/README.md) · [Checks and hashes](../tools158/results.txt) · [Chassis fit](../tools158/fit.txt)
