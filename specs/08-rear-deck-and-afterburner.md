@@ -1,5 +1,11 @@
 # 08 · Rear deck and afterburner
 
+## V125 • Higher rear deck louvers
+
+[Shell notes](../tools125/README.md) · [Checks](../tools125/results.txt)
+
+Use V125 for the higher vent layout with V124 chassis, V123 hatch and V113 box. Both six-slot banks move 8 mm toward the cockpit. Single solid and static fit checks passed. No new nonadjacent triangle intersections detected. One unchanged underside warning remains from V116. Check slicer preview and physical fit.
+
 ## V50 exterior study
 
 Thin the visible arch above the afterburner while retaining the separate nozzle, lamps, outlets and continuous intake crown. See cad/study50 for radial taper and limits.

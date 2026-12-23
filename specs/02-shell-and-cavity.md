@@ -1,5 +1,11 @@
 # 02 · Shell and cavity
 
+## V125 • Higher rear deck louvers
+
+[Shell notes](../tools125/README.md) · [Checks](../tools125/results.txt)
+
+Use V125 for the higher vent layout with V124 chassis, V123 hatch and V113 box. Both six-slot banks move 8 mm toward the cockpit. Single solid and static fit checks passed. No new nonadjacent triangle intersections detected. One unchanged underside warning remains from V116. Check slicer preview and physical fit.
+
 ## V116 • Smoothed shell cavity
 
 [Print and build notes](../tools116/README.md) · [Checks](../tools116/results.txt)

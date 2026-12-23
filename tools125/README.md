@@ -1,0 +1,5 @@
+# V125 shell • rear vents
+
+Reference is Mecum Indy 2025 S341, exterior photo 5, https://www.mecum.com/lots/1144589/1989-batmobile/. The 8 mm shift is a visual estimate. The curved slot centerlines now start at X62.45 through X73.80 with 2.27 mm spacing. The full shift follows the local crown, raising the surface about 3.8 mm. The existing underside, seat locations and mounting hardware stay in use. Replace the shell only. Print underside down with V116 settings. Check the vent recesses in the slicer and inspect the inherited underside triangle warning near (80.67,-23.92,2.34). No print test.
+
+From repository root with the unchanged V116 shell from the V123 kit at out/V116-shell.stl, run python tools125/apply.py to reproduce the STL byte for byte. Source baseline cc41d6e33e1d3aa5e3390d1536a761c8bf868494. To regenerate instead, run python tools125/raise.py then python tools125/check.py with V124-chassis.stl, V123-hatch.stl and V113-box.stl in out. Run blender -b -P tools125/model.py for the editable mesh and intersection report and bash tools125/preview.sh for the comparison. Requires NumPy, SciPy, trimesh, VTK, manifold3d, Blender 4.3 and ImageMagick.
