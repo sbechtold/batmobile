@@ -1,5 +1,11 @@
 # Change record
 
+## V115 • Straight shell posts and deep-dish wheels
+
+[Print notes](tools115/README.md) · [Checks and hashes](tools115/results.txt)
+
+Use the V115 shell and four common V115 rims with the V113 chassis, battery box and hatch. V114 remains a bearing study. The middle mounting posts extend to the roof. The rear taper reduces the local 32° projected area from 914 to 482 mm². Modeled body plastic rises about 0.9% before support. The new dish has seven curved slots, a raised center post and the same M2×6 recess, 1.70 mm screw web, hex socket and tire keys. Static mesh and fit checks passed. Confirm slicing, support extraction, screw retention and load capacity with real parts.
+
 ## V113 • Enclosed battery box
 
 [Build and wiring](tools113/README.md) · [Checks](tools113/results.txt)

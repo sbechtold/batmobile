@@ -1,0 +1,44 @@
+cc before after 239.63235951624438 243.51059982068395
+V115-shell 694834 True 1 4.374882678348513e-10 243510.6
+Changed surface vertices 2823 [ 46.  -33.    3.5] [82.82514954 33.         34.        ]
+Changed surface vertices 201 [ 45.86000061 -26.5          3.5       ] [82.         26.5        36.04000092]
+Areas 76292.78157835908 76394.37577181339
+projected down mm2 at 32,45 913.54 957.11
+projected down mm2 at 32,45 0.0 0.0
+projected down mm2 at 32,45 482.36 499.05
+projected down mm2 at 32,45 0.0 0.0
+add, remove mm3 4824.705088267087 946.4652628830156
+chassis 5.5186679143086576e-11
+hatch 0.0
+box 0.0
+109 volume cc 239.63235951624438 vertical traces 15688 upper void behind material 950
+Six socket depths passed. Checking column at X21
+V113 wire routes, snap and terminals clear
+Middle columns at X21 sampled at 1 mm height increments from Z4 to Z32
+115 volume cc 243.510599341629 vertical traces 15688 upper void behind material 2
+Six socket depths passed. Checking column at X21
+V113 wire routes, snap and terminals clear
+Middle columns at X21 sampled at 1 mm height increments from Z4 to Z32
+Max sampled exterior roof change mm 1.980246376653838e-06
+out/V109-shell.stl
+3 0.08 84.16
+[9369, 12672, 13662, 13935]
+out/V115-shell.stl
+3 0.08 84.95
+[9479, 12395, 13362, 13631]
+3MF mesh matches STL. ZIP integrity and project settings passed.
+STEP True 1 3443.7492682639822
+V115-rim-x4 74200 True 1 2.332317868677309e-06 3443.42
+delta (-8.59, -8.59, 10.826465606689453, 8.59, 8.59, 16.0) 370.3694289901651
+delta (-8.55, -8.54904, 13.85, 8.55, 8.54904, 16.0) 14.551298978793747
+demo-screw 660 True 1 0.00024185994163428148 41.62
+All-4-Wheels.3mf verified 4 rim(s), tire unchanged, no nominal material overlap
+Front-26mm.3mf verified 1 rim(s), tire unchanged, no nominal material overlap
+Rear-30.25mm.3mf verified 1 rim(s), tire unchanged, no nominal material overlap
+c3b6e295f97240fc8b267219334df710711a93562028859627733953b0e991b5  out/V115-shell.stl
+0e976a6732a9925a48892857906abb7be7878ab724275db95dea28ec902d3c5e  out/V115-rim-x4.stl
+533c4aadf8fc4a5cbace3c26c0f9c062ce0d5a427b260940e2eecfaaa674cbac  out/V115-rim-x4.step
+10ce384761e46b8471bc3551d20cc3a889d6229863eea4c8a61f6205e8c6cb99  out/H2D-V115-Access.3mf
+d7e0b2d6138db4a68c203eab05dec1e8059b452dd820e4a9e94ea5393601c30d  out/Wheel-options/All-4-Wheels.3mf
+501abbb540233c42fddb853b2d47cf06c164bf7abec8ba4717e11e8df087d56f  out/Wheel-options/Front-26mm.3mf
+851527390d1dc51aa263bd57688c7566b69f0c7b7be187f7c5a6562e83026953  out/Wheel-options/Rear-30.25mm.3mf
