@@ -1,5 +1,11 @@
 # 07 · Rear fins
 
+## V134 • Rear quarter body lines
+
+[Shell notes](../tools134/README.md) · [Checks and hashes](../tools134/results.txt)
+
+Replace the shell only. A short fold above the vents and a longer arc over the wheel restore definition on the V133 shoulder. The shape follows the Mecum photos by eye. Keep the fins, wheel openings, trunk and tail fixed. The 10,742 revised faces on each side mirror exactly. One watertight solid passed the V124 fit and all four wheel checks with 0.5 mm padding. No new intersections. Check the inherited underside warning and surface finish in the slicer. Physical fit untested.
+
 ## V133 • Shoulder above the side vents
 
 [Shell notes](../tools133/README.md) · [Checks and hashes](../tools133/results.txt) · [Sections](../tools133/sections.txt)

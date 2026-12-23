@@ -1,0 +1,22 @@
+19168 [ 29.910307 -48.37856   17.181871] [94.18512 48.37856 35.11214]
+21484 [ 29.910307 -48.37856   17.181871] [94.18512 48.37856 35.11214]
+Exact XZ triangle reflection for the whole revised patch 10742 faces per side
+Vertex delta 9264 [ 30.140785 -48.208237  18.396734] [92.79824  48.208237 34.420483] minimum absolute Y 41.682167
+Vertex delta 10422 [ 30.140785 -48.20824   18.396736] [92.79824  48.20824  34.420494] minimum absolute Y 41.682175
+Exact XZ reflection for both vertex deltas
+Min absolute face vertex Y 40.59987
+Min absolute face vertex Y 40.59987
+Final SHA256 d7da07e6c098184ca70974796cc9677f31921a881e49e1c11d3ca87e442eeefb
+Single watertight solid 692728 triangles
+Full V124 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Exact patch reconstruction passed
+671244 unchanged original triangles. All edits confined to the outer quarter and clear of the wheel opening.
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]
+d7da07e6c098184ca70974796cc9677f31921a881e49e1c11d3ca87e442eeefb  out/V134-shell.stl
+7ce3bd64bc26b807a8af48e0029bc2166657b69cf9e18603118e9d4e9897cb9a  out/V134-shell.blend
+2411ea0888ac31465f45508412564fe2d782c2cf6190f6f361052ea32db949a0  out/V134-both-sides.png
+1a1fe489932f6af35c145ea3c76b8c5587aedb417f15f8f9516a126fbc99a701  out/V134-quarter.png
