@@ -1,5 +1,9 @@
 # Batmobile project instructions
 
+## Exterior lock
+
+Keep the approved V173 body exterior unchanged. V174 repairs only the triangulation of two flat underside patches. Do not modify any exterior detail or contour unless the user explicitly requests that exterior change. Verify the exterior against the approved shell before publishing subsequent internal work.
+
 ## Synchronize every chat
 
 Before making changes, including when resuming an existing chat, check the working tree and pull the latest `main` from `sbechtold/batmobile`. On a clean local main, run `git pull --ff-only origin main`. On a feature branch, fetch and merge the latest `origin/main` into the working branch. With the GitHub connector, resolve the current main SHA and read files from that revision. Preserve uncommitted work and other chats' changes. Never reset or force-push over them.

@@ -1,5 +1,11 @@
 # 09 · Chassis perimeter and floor
 
+## V174 • Flat underside repair and M2 seat verification
+
+[Build notes](../tools174/README.md) · [Checks and hashes](../tools174/results.txt)
+
+Use V174 with the unchanged V160 chassis. Two mirrored Z0 patches were retriangulated within their existing boundaries. All non-bed triangle records match V173. Blender detected zero nonadjacent intersections. All six shell and two battery hatch insert pockets have Ø3.26 mm seats 3.45 mm deep with Ø2.39 mm tip relief to 5.68 mm total. Leave direct-thread pilots and clearance holes at their specified sizes. Chassis and padded wheel checks passed. Physical shell insert fit pending. Exterior changes require an explicit user request.
+
 ## V161 • Hood vents, cover seams and intake transition
 
 [Build notes](../tools161/README.md) · [Checks and hashes](../tools161/results.txt)
