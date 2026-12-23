@@ -1,5 +1,11 @@
 # 02 · Shell and cavity
 
+## V171 • Cap joint placement
+
+[Build notes](../tools171/README.md) · [Checks and hashes](../tools171/results.txt)
+
+Move the V170 front groove back to the cap joint shown in the side tracing. Keep the cone profile, sloped cut, headlamps and turbine fixed. Use the same V160 chassis. See the linked triangle, fit and clearance checks. Inspect the recessed joint and the three inherited bed warnings in the slicer. Physical testing pending.
+
 ## V170 • Continuous cone seam and thicker sloping face
 
 [Build notes](../tools170/README.md) · [Checks and hashes](../tools170/results.txt)

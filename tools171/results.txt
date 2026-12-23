@@ -1,0 +1,28 @@
+62770 [-1.1068000e+02 -1.6695793e+01  2.2000000e-02] [-91.631424  16.69579   32.797153]
+183316 [-1.1068000e+02 -1.6695793e+01  2.2000000e-02] [-91.631424  16.69579   32.797153]
+3225006 unchanged oriented V170 triangles
+Verified all 378880 face and inlet triangles unchanged
+minimum intake radius near nose 14.180002
+Lower bumper candidate vertices including floor, and rotor vertices 0 0
+minimum intake radius near nose 14.180002
+Lower bumper candidate vertices including floor, and rotor vertices 0 0
+rotor 0 0
+lamps 0 0
+outside 0 0
+slots 0 0
+Single watertight solid 3408322 triangles
+Shell and chassis interference 7.420635527544623e-06
+Full V160 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Maximum reflected vertex to full surface distance mm 0.009594712286160783 at [-1.08411903e+02 -3.45197797e+00  5.47460690e-02]
+Headlamp and turbine triangle sets unchanged True True 83852 7413
+Nonadjacent intersections 3 [(-55.808990478515625, 41.8720588684082, 0.0), (-55.64253234863281, 41.98316955566406, 0.0), (-55.71905517578125, 41.88410949707031, 0.0)]
+2f8b6eb9ed9696fa0c4faaa03a04a3089ad1ea7979e3985f6600824fe0853397  out/V170-shell.stl
+59c8e23b6142a6f8a0ce690ba377b2b5000d05c818edaa2fa4fbb3bcc24f0cb5  out/V160-chassis.stl
+388812c430677000be32c6bfa4411ce5f1e1ca868d2bac7f027e70550f6585fb  out/V171-shell.stl
+33584e34f6b6105cfe37c2fa1dff7d7eb3a3cc3ac3baf92ac3f83f9755a33600  out/V171-shell.blend
+2a716f458bf86a97d7c02b76ee943f42f3159824aee2636aea5bc59bffd52681  out/V171-comparison.png
+7d975b790ec9e9e4be341e20255ceb07aaee8926f9d6dd30dd67e043b159086d  out/V171-nose.png
