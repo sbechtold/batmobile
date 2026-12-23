@@ -1,5 +1,11 @@
 # 25 · Battery tray and straps
 
+## V112 • Battery and motor lead clearance
+
+[Build and wiring](../tools112/README.md) · [Checks](../tools112/results.txt)
+
+Print the V112 chassis, hatch and open-ended bucket. Battery moves from X −28.50 to −31.80 and switch and riser from −61 to −63.10. Snap-to-can gap increases from 3.26 to 6.56 mm. Keep V109 body and V106 drive unchanged. Static checks passed with modeled 1.6 mm leads. Verify real terminals, switch riser clearance and flexible service loop before powering.
+
 ## V111 • Exposed battery bucket ears
 
 [Build and install](../tools111/README.md) · [Checks](../tools111/results.txt)
