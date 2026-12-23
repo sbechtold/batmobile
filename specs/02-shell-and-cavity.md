@@ -1,5 +1,11 @@
 # 02 · Shell and cavity
 
+## V149 • Windshield base vents
+
+[Shell notes](../tools149/README.md) · [Checks and hashes](../tools149/results.txt) · [Sections](../tools149/sections.txt)
+
+Replace only the shell. The overhead reference informed two mirrored banks of 19 short longitudinal recesses. Each measures 0.94 mm deep at center. Preserve the central strip and surrounding panels. A single watertight solid, exact patch symmetry, V124 fit and all padded wheel sweeps passed. Inspect the 0.396 mm lands and inherited underside overlap in layer preview. No physical print yet.
+
 ## V148 • Body surface below the canopy
 
 [Shell notes](../tools148/README.md) · [Checks and hashes](../tools148/results.txt) · [Sections](../tools148/sections.txt)
