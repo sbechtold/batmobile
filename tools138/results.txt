@@ -1,0 +1,37 @@
+26848 [19.256674   33.9693      0.09468865] [36.067192 47.401615 18.814074]
+7538 [19.256674   33.631233    0.09468865] [36.067192 47.401615 18.814074]
+Exact XZ triangle reflection for the whole revised patch 7538 faces per side
+Vertex delta 26544 [ 19.685272   -46.59142      0.25101963] [35.31378  46.59142  18.118752] minimum absolute Y 34.152184
+Vertex delta 7234 [ 19.685282   -46.591404     0.25101963] [35.31365  46.591404 18.118752] minimum absolute Y 33.631233
+Exact XZ reflection for both vertex deltas
+Min absolute face vertex Y 33.9693
+Min absolute face vertex Y 33.631233
+Final SHA256 123564f1f2b1df83e84d251065be39090d01af38a238844a7fac71c08c98ee0f
+Single watertight solid 667812 triangles
+Full V124 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Exact patch rebuild from V137 passed
+Side 1 centerline opening limits at 1 mm depth [ 1.435  3.155  4.305  6.025  7.175  8.895 10.045 11.765 12.915 14.635
+ 15.785 17.505]
+Slot 1 minimum sampled backing along cut axis mm 4.465
+Slot 2 minimum sampled backing along cut axis mm 4.919
+Slot 3 minimum sampled backing along cut axis mm 5.175
+Slot 4 minimum sampled backing along cut axis mm 5.18
+Slot 5 minimum sampled backing along cut axis mm 4.937
+Slot 6 minimum sampled backing along cut axis mm 4.563
+Side -1 centerline opening limits at 1 mm depth [ 1.435  3.155  4.305  6.025  7.175  8.895 10.045 11.765 12.915 14.635
+ 15.785 17.505]
+Slot 1 minimum sampled backing along cut axis mm 4.465
+Slot 2 minimum sampled backing along cut axis mm 4.919
+Slot 3 minimum sampled backing along cut axis mm 5.175
+Slot 4 minimum sampled backing along cut axis mm 5.18
+Slot 5 minimum sampled backing along cut axis mm 4.937
+Slot 6 minimum sampled backing along cut axis mm 4.563
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]
+123564f1f2b1df83e84d251065be39090d01af38a238844a7fac71c08c98ee0f  out/V138-shell.stl
+e9a4f6f1a07186a5315d31c508a08d48eef4df5e21471b82c0055bf0584fd4c3  out/V138-shell.blend
+6c9538af13b841f908b7b374c6efa7ef05f5ea6a0ac83c47c172b5418a2a16d2  out/V138-both-sides.png
+284d146c924e172741391d1b15d2862ec3085a47bff12fcd125cffa27e39e3f7  out/V138-quarter.png

@@ -1,5 +1,11 @@
 # Component specifications
 
+## V138 • Side louvers
+
+[Shell notes](../tools138/README.md) · [Checks and hashes](../tools138/results.txt)
+
+Replace shell only. Six mirrored blind slots per side follow the intake with a common outboard edge. V137 shoulder, trunk and fins retained. Watertight mesh, V124 fit and four padded wheel sweeps passed. Inspect thin webs and the inherited underside intersection in the slicer. Physical print untested.
+
 ## V137 • Shoulder and vent lip
 
 [Shell notes](../tools137/README.md) · [Checks and hashes](../tools137/results.txt) · [Sections](../tools137/sections.txt)
