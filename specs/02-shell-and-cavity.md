@@ -1,5 +1,11 @@
 # 02 · Shell and cavity
 
+## V128 • Trunk valley, crown and lower edge
+
+[Shell notes](../tools128/README.md) · [Checks](../tools128/results.txt)
+
+Replace the shell only. Smoothed the inner trough beside each wing, lowered the crown about 1 mm and thinned the lower edge over the exhaust pipes. The wing surfaces, vent banks, nozzle and lamps remain fixed. Static chassis and battery checks passed. No new intersections. Inspect the inherited underside warning and the lip overhang before printing.
+
 ## V127 • Smooth trunk and afterburner transition
 
 [Shell notes](../tools127/README.md) · [Checks](../tools127/results.txt)

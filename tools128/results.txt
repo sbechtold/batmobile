@@ -1,0 +1,18 @@
+Frozen records 480023
+vents unchanged
+nozzle unchanged
+lamps unchanged
+floor and outlets unchanged
+valley Z displacement -0.31918716 0.8452301
+crown Z displacement -1.0101776 0.13868523
+lip Z displacement -0.94197464 1.1700001
+127 center slope range -0.9359523746151694 -0.4474103255616626
+128 center slope range -0.6612955923535537 -0.4330789834595521
+volume mesh, bodies, faces, minimum triangle area True 1 696000 4.374882678348513e-10
+f9ba8e44cd67073494cedc927b170e060425b9d3790b07eac6c5eb9fcbec77fb
+Changed faces 17694 patch bytes 218128
+Remaining differences 0
+V124-chassis overlap 7.420635544598052e-06
+V123-hatch overlap 0.0
+V113-box overlap 0.0
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]
