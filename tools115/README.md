@@ -1,5 +1,9 @@
 # V115 • Easier shell cleanup and deep-dish rims
 
+## V115 print kits
+
+Open `00 START HERE.txt` in either kit. The STL Kit has the print checklist, build guide and all 23 STLs grouped by assembly. Choose one wheel layout. The Full Kit adds H2D projects, renders, CAD and engineering records. No geometry changed. Run `python tools115/organize.py` after `python tools115/package.py` from the repository root. The organizer checks both archives against the original part hashes and unpacks the aligned wheels.
+
 Based on GitHub main 732eba32d3604e201804e1d98402d58d1b18443a. V114 is a separate bearing study. Reprint only the shell and four rims when upgrading from V113. Keep the tires, motor, V102 and V106 gears, V105 cups, V113 chassis, box and hatch. The ground clearance remains 5 mm nominal. Retain six body screws and all existing insert locations.
 
 ## Shell
