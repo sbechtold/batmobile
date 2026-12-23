@@ -1,5 +1,11 @@
 # 1989 Batmobile · motorized print project
 
+## V166 • Intake proportions and inner fender walls
+
+[Build notes](tools166/README.md) · [Checks and hashes](tools166/results.txt)
+
+Use the V166 shell with the V160 chassis. The white shell photograph guides the wider lower arc and closer alignment of the arch and lower return. Retain the overhead taper, cap seam, fan, lamps and mounting positions. Smooth both inner returns while holding the outer fender lines. Check the fit, wheel envelopes and local surface variation against V165. Inspect the intake and inherited bed flags in layer preview. No physical test.
+
 ## V165 • Wraparound intake cap
 
 [Build notes](tools165/README.md) · [Checks and hashes](tools165/results.txt)
