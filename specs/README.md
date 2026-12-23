@@ -1,5 +1,11 @@
 # Component specifications
 
+## V136 • Vent corner
+
+[Shell notes](../tools136/README.md) · [Checks and hashes](../tools136/results.txt)
+
+Replace the shell only. Bring the shoulder and vent edge to a tighter point above the outer end of the top louver, using Mecum exterior 1 as a visual reference. V135 slots, wheel openings, fins, trunk and lamp area stay fixed. All 14,195 revised triangles per side mirror exactly. One watertight solid passed V124 fit and all four wheel checks with 0.5 mm padding. One inherited underside intersection remains. Check the point in layer preview. Physical fit untested.
+
 ## V135 • Rear quarter return
 
 [Shell notes](../tools135/README.md) · [Checks and hashes](../tools135/results.txt)
