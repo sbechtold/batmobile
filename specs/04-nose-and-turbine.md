@@ -1,5 +1,11 @@
 # 04 · Nose and turbine
 
+## V168 • Arch seam, intake flare and fender joins
+
+[Build notes](../tools168/README.md) · [Checks and hashes](../tools168/results.txt)
+
+Use V168 with the V160 chassis. Follow one arch over the hood and a continuous flare from the turbine seat into the front face. Taper the plan outline and adjust the recessed joins on both sides. Keep the turbine, spokes, lamps and mounting interfaces fixed. See the linked measurements for cross sections, reflection, mesh, chassis and wheel tests. Inspect the intake and existing bed flags in layer preview. No physical print test.
+
 ## V167 • Swept inlet rim and inner wing surfaces
 
 [Build notes](../tools167/README.md) · [Checks and hashes](../tools167/results.txt)

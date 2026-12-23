@@ -1,0 +1,60 @@
+478625 [-1.0672393e+02 -2.0503138e+01  2.2000000e-02] [-85.40058   20.503138  32.984066]
+478625 [-1.0628393e+02 -2.0503138e+01  2.2000000e-02] [-85.40058   20.503138  32.927288]
+2501347 unchanged oriented V167 triangles
+Unchanged source triangle records outside the patch 2501347
+minimum intake radius near nose 11.529842
+Lower bumper candidate vertices including floor, and rotor vertices 0 0
+minimum intake radius near nose 11.529842
+Lower bumper candidate vertices including floor, and rotor vertices 0 0
+rotor 0 0
+lamps 0 0
+outside 0 0
+slots 0 0
+Single watertight solid 2979972 triangles
+Shell and chassis interference 7.420635527544623e-06
+Full V160 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Maximum reflected vertex to full surface distance mm 0.015664802297687838 at [-94.46888733 -15.11110973  25.13586426]
+Headlamp and turbine triangle sets unchanged True True 83852 7413
+167 -1 plan reach at 1 mm stations [106.724 106.686 106.563 106.355 106.164 105.94  105.662 105.339 104.996
+ 104.6   104.144 103.646 103.095 102.444 101.619 100.414]
+167 1 plan reach at 1 mm stations [106.724 106.686 106.563 106.355 106.164 105.94  105.662 105.347 104.996
+ 104.6   104.144 103.646 103.095 102.444 101.619 100.415]
+center crown at 88.8 mm 32.976265
+center crown at 89.5 mm 32.958214
+center crown at 90.3 mm 32.93545
+center crown at 91 mm 32.89812
+center crown at 91.7 mm 32.845654
+center crown at 92.15 mm 32.819298
+168 -1 plan reach at 1 mm stations [106.284 106.229 106.054 105.83  105.588 105.258 104.859 104.405 103.905
+ 103.361 102.758 102.122 101.417 100.663  99.832  98.662]
+168 1 plan reach at 1 mm stations [106.284 106.229 106.054 105.83  105.588 105.258 104.854 104.397 103.897
+ 103.361 102.758 102.122 101.417 100.663  99.831  98.663]
+center crown at 88.8 mm 32.91467
+center crown at 89.5 mm 32.89435
+center crown at 90.3 mm 32.853043
+center crown at 91 mm 32.83872
+center crown at 91.7 mm 32.829334
+center crown at 92.15 mm 32.81573
+167 -1 RMS of 0.2 mm second differences along inner wall (mm) 0.0010226474579354324
+167 1 RMS of 0.2 mm second differences along inner wall (mm) 0.0010235548717565139
+168 -1 RMS of 0.2 mm second differences along inner wall (mm) 0.0010996037146884451
+168 1 RMS of 0.2 mm second differences along inner wall (mm) 0.0010999296941987965
+167 -1 peak negative second difference (mm) -0.011222315861777687 count below -0.001 mm 9
+167 -1 inlet RMS second difference at 0.25 mm (mm) 0.003445044996648358
+167 1 peak negative second difference (mm) -0.011222315861777687 count below -0.001 mm 9
+167 1 inlet RMS second difference at 0.25 mm (mm) 0.0034458376865434564
+168 -1 peak negative second difference (mm) 0.0 count below -0.001 mm 0
+168 -1 inlet RMS second difference at 0.25 mm (mm) 0.008208380797434533
+168 1 peak negative second difference (mm) 0.0 count below -0.001 mm 0
+168 1 inlet RMS second difference at 0.25 mm (mm) 0.008192658286248692
+Nonadjacent intersections 3 [(-55.64253234863281, 41.98316955566406, 0.0), (-55.808990478515625, 41.8720588684082, 0.0), (-55.71905517578125, 41.88410949707031, 0.0)]
+144c7d58c22cacbcf947b58cdc7075895d698b89882350a333e7df6f90c6d2ed  out/V167-shell.stl
+59c8e23b6142a6f8a0ce690ba377b2b5000d05c818edaa2fa4fbb3bcc24f0cb5  out/V160-chassis.stl
+4684f8fcf579e2d19bcceadb0765cd230e1f4d89bee287c69ae32a2ea13cc2c3  out/V168-shell.stl
+06ce25587a2ff1c6fb1ec52e6eb7c80b73732095e714f16417a5ac33127a5c2c  out/V168-shell.blend
+6e9323d9b83f310147a832619d78a9ebd7cb255035f6fd3350ffa49d60ce6dbd  out/V168-comparison.png
+6b44934ed5167297e35a8525ede94c24f5ce26024ff6dbeb3333f152899fc547  out/V168-nose.png
