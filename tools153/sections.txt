@@ -1,0 +1,34 @@
+V 152 abs Y / min and max width at Z1 to 10 / crown height
+25.60 30.724 30.724 25.610
+26.40 30.724 30.724 25.610
+27.50 30.724 30.724 25.610
+29.00 30.724 30.724 25.610
+31.00 30.724 30.724 25.610
+34.00 30.724 30.724 25.610
+37.00 30.724 30.724 25.610
+39.00 30.724 30.724 25.610
+40.50 30.724 30.724 25.610
+Back wall at Z 3 min/max |Y| [25.05617 25.21   ]
+Back wall at Z 8 min/max |Y| [25.05339 25.21   ]
+Back wall at Z 12 min/max |Y| [25.04724 25.21   ]
+Behind arch Z 6.5 largest outward reversal (mm) 0.10534
+Behind arch Z 7 largest outward reversal (mm) 0.00089
+Behind arch Z 8 largest outward reversal (mm) 0.0
+Behind arch Z 9 largest outward reversal (mm) 0.0
+V 153 abs Y / min and max width at Z1 to 10 / crown height
+25.60 30.724 30.724 25.610
+26.40 30.724 30.724 25.610
+27.50 30.724 30.724 25.610
+29.00 30.724 30.724 25.610
+31.00 30.724 30.724 25.610
+34.00 30.724 30.724 25.610
+37.00 30.724 30.724 25.610
+39.00 30.724 30.724 25.610
+40.50 30.724 30.724 25.610
+Back wall at Z 3 min/max |Y| [25.07 25.07]
+Back wall at Z 8 min/max |Y| [25.06987 25.07729]
+Back wall at Z 12 min/max |Y| [25.068   25.07367]
+Behind arch Z 6.5 largest outward reversal (mm) 0.05801
+Behind arch Z 7 largest outward reversal (mm) 0.0
+Behind arch Z 8 largest outward reversal (mm) 0.0
+Behind arch Z 9 largest outward reversal (mm) 0.0

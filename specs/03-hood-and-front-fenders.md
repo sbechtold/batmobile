@@ -1,5 +1,11 @@
 # 03 · Hood and front fenders
 
+## V153 • Front wheel openings and lower fender join
+
+[Shell notes](../tools153/README.md) · [Checks and hashes](../tools153/results.txt) · [Wheel sections](../tools153/sections.txt)
+
+Replace only the shell. Use a continuous rounded rim, remove the inner wall step and carry the lower fender into the rocker behind each front wheel. The 30.724 mm opening and V152 headlight transitions stay fixed. Exact mirror symmetry of the repairs, watertightness, chassis fit and four padded tire sweeps passed. Check arch supports and the inherited underside overlap in layer preview. Physical finish untested.
+
 ## V152 • Fender line above the headlights
 
 [Shell notes](../tools152/README.md) · [Checks and hashes](../tools152/results.txt) · [Sections](../tools152/sections.txt)

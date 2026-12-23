@@ -1,5 +1,11 @@
 # 06 · Side pipes and intakes
 
+## V153 • Front wheel openings and lower fender join
+
+[Shell notes](../tools153/README.md) · [Checks and hashes](../tools153/results.txt) · [Wheel sections](../tools153/sections.txt)
+
+Replace only the shell. Use a continuous rounded rim, remove the inner wall step and carry the lower fender into the rocker behind each front wheel. The 30.724 mm opening and V152 headlight transitions stay fixed. Exact mirror symmetry of the repairs, watertightness, chassis fit and four padded tire sweeps passed. Check arch supports and the inherited underside overlap in layer preview. Physical finish untested.
+
 ## V151 • Front fenders and side details
 
 [Shell notes](../tools151/README.md) · [Checks and hashes](../tools151/results.txt) · [Wheel sections](../tools151/sections.txt)

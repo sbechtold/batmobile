@@ -1,0 +1,13 @@
+1175636 byte-identical V152 records. Exact XZ reflection of 104498 faces per side.
+Position limits [-91.67399   25.013062   0.      ] [-41.308983  42.66018   28.665136]
+Single watertight solid 1384632 triangles
+Full V124 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]
+324fbc061049a2878ab002754723281d0c4e58d986edbd88f6ef5870d0529808  out/V153-shell.stl
+f6f221f73109a4377bc3491bf155915846689d7bc5b5a11e9ea800bfa3274230  out/V153-shell.blend
+93548ee770c6b60a9f942e2fc8fcf115e0bdbd4078ffbdb34af7ab33efeb2c49  out/V153-both-sides.png
+a4b74ec813428078620dcd1829680d5ee3a4e44131a6de14d94db59d55ddd295  out/V153-comparison.png
