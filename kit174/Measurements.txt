@@ -1,0 +1,38 @@
+Reversed before 3 after 0 footprint mm2 0.1235886961221695 unchanged boundary edges 14
+Reversed before 3 after 0 footprint mm2 0.1235886961221695 unchanged boundary edges 14
+Byte-identical retained triangles 3434344 including every triangle off bed. Replaced 32 with 24. Reversed bed triangles 0.
+Single watertight solid 3434368 triangles
+Shell and chassis interference 7.420635527544623e-06
+Full V160 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+insert (-27.24, -17.85) pilot N/min/max diameter 80 3.257478 3.260009 relief N/min/max diameter 80 2.38815 2.390012
+insert (-27.24, 17.85) pilot N/min/max diameter 80 3.257478 3.260009 relief N/min/max diameter 80 2.38815 2.390012
+Six matching chassis axes, head seats 4.30 x 2.10, screw passage 2.30 through remaining 1.40
+insert (-82.5, -7.25) pilot N/min/max diameter 112 3.258712 3.260005 relief N/min/max diameter 112 2.389053 2.390006
+insert (-82.5, 7.25) pilot N/min/max diameter 112 3.258712 3.260005 relief N/min/max diameter 112 2.389053 2.390006
+insert (21, -21) pilot N/min/max diameter 80 3.257486 3.260001 relief N/min/max diameter 80 2.388157 2.390002
+insert (21, 21) pilot N/min/max diameter 80 3.257486 3.260001 relief N/min/max diameter 80 2.388157 2.390002
+insert (91, -23) pilot N/min/max diameter 96 3.258248 3.260007 relief N/min/max diameter 96 2.388717 2.390006
+insert (91, 23) pilot N/min/max diameter 96 3.258248 3.260007 relief N/min/max diameter 96 2.388717 2.390006
+Max minimum-diameter difference due to polygon count mm 0.0012334695708866583
+Eight pilot walls diameter 3.26 from Z3.50 to 6.95 (3.45 deep). Relief diameter 2.39 through Z9.18 (5.68 total).
+Nominal tip margin M2x6 1.08
+Nonadjacent intersections 0 []
+dffc13524ec01ee113d20ea03a2d567b794abec666e7dd4e144e55b1a6ee7102  out/V173-shell.stl
+59c8e23b6142a6f8a0ce690ba377b2b5000d05c818edaa2fa4fbb3bcc24f0cb5  out/V160-chassis.stl
+8cd00918bb72cecac510cd1e8ef6199b69ff897d55506fccd24ab5c7eb5b1954  out/V174-shell.stl
+0b65b0dac6fe33458d8ca4a2dc793bae96283cb369a4423c010d0cbc40939e79  out/V174-shell.blend
+a88f2912c7c1ba34bdfa5faf53385b69f964daa27f02cd124e13ec0dd6ff7d2f  out/V174-inspection.png
+H2D V174 shell matches STL 1717174 3434368
+26 overlap mm3 0.0
+30.25 overlap mm3 0.0
+292304 [[-29.75     -29.748909   0.      ]
+ [ 29.75      29.748909  16.      ]]
+165692 [[-35.12487793 -32.99985886   0.        ]
+ [ 35.125       35.12491989  16.71999931]]
+rotation sign -1 travel 0 samples 1440 max 0.0
+rotation sign -1 travel -0.2 samples 1440 max 0.0
+rotation sign -1 travel 0.2 samples 1440 max 0.0

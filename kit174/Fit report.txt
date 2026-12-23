@@ -1,0 +1,28 @@
+V174  |  Digital fit review
+
+The production shell is byte-identical to the approved V174 STL. The
+chassis is the V160 front-mount layout. Both STLs are closed solids.
+The existing four wheel sweeps clear the shell with 0.50 mm padding.
+All eight insert seats and six chassis screw paths passed. See Measurements.
+
+The reference assembly places 74 meshes alongside the revised chassis and
+shell. The check includes both shafts, axle caps, both gears, spring seats,
+cover, rims, tires, motor, straps, switch and riser, battery enclosure,
+wiring envelopes and modeled fasteners. No unintended solid clash was
+found at the nominal positions. The 0.0002 cubic mm box/chassis overlap
+in transformed Blender coordinates is zero with the exact STL transform.
+Intended thread engagement, mating electrical ends, parts of the same
+motor and the pinion envelope against the spur are expected contacts.
+
+The 51 x 26 x 17 mm battery and snap envelope clears on withdrawal with
+the hatch removed and leads free. The hatch clears at 0.1, 1, 2, 3, 4 and
+6 mm below its seated position. Keep slack in the leads. The aligned
+wheel materials share the key boundary. Loose tires use a deliberate
+0.10 mm radial preload.
+
+The bevel pair was sampled through two full compound turns at center
+and at both 0.20 mm axial limits. See the included measurements.
+The factory motor pinion is a simplified solid envelope. Hand-check actual
+pinion engagement, backlash, spring preload and shaft travel in the dry
+assembly. Verify the real switch, wiring bends, print tolerances, inserts,
+support removal and tire grip before running. No physical or powered test.

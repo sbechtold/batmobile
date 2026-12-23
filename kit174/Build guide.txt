@@ -1,0 +1,120 @@
+BATMOBILE  /  V174 BUILD GUIDE
+
+Use the file quantities in 00 START HERE.txt. All dimensions in mm.
+The 3MF projects and images mentioned here are available in the full kit.
+Older revision numbers identify parts carried forward unchanged.
+
+
+1  Hardware and parts
+=====================
+
+- One V174 shell, one V160 chassis, one V123 hatch and one V96 switch riser. Print underside down. Drop each part to the bed individually. The chassis print file starts at Z0. In the assembly it sits at Z5. Use 100% scale, 0.16 mm layers, 3 perimeters and 8% gyroid for the shell. Check supports under the cavity roof, turbine, bridges and fins in preview. Keep supports accessible for removal from below. Clear all debris from seats, arches and sockets. Check the 226.48 × 96.56 × 52.42 shell envelope on the plate.
+- One each V95 front and rear shaft, four split caps, one V102 compound, one V106 14T bevel, two V105 spring cups, one 0.5 wire × 6 OD spring about 7 long and one snap cover. See section 3. No collars or extra spacers.
+- One V113 battery box per section 6 and two copies of the motor strap. Omit both side clips. PETG, box roof on bed and flat 8 mm motor strap face on bed. Keep bores clear. Use four M2×6 for the battery box and four M2×6 for the two motor straps.
+- Four M2×6 wheel screws, two M2×6 cover screws, six M2×6 body screws, two M2×6 hatch screws (22 M2×6 total). Eight M2×8 for the four axle caps. Use heads up to Ø4 × 2. One M2×3 headless locator. Eight M2 heat-set inserts about 3 long, six in shell and two in chassis. Confirm your insert's recommended pilot against Ø3.26 × 3.45 on scrap before heating. Screw relief Ø2.39 to 5.68 from seat.
+- Existing motor with factory pinion, matching supply (9 V battery and plug together 51 × 26 × 17), insulated wire and slide switch with two additional M2 screws. Choose length for actual switch flange plus the 2.4 riser plus about 2.5 engagement, no protrusion. Confirm electrical ratings and polarity before use.
+- Choose ONE wheel method. Section 5 covers the aligned PETG/TPU job. Alternatively print four V118 rims socket down, decorative face up, and two each loose 26 front and 30.25 rear TPU tires flat. Rim width 16, overall tire width 16.72, rim OD 19.5. Align six keys, work the bead evenly over the lip and check both beads. Loose tires include 0.10 radial preload. Never co-print those loose STLs. Test B hex fit before printing four.
+
+
+2  Shell and rim printing
+=========================
+
+Use all six mounts. Only the V160 chassis matches this front layout.
+
+For the H2D 0.4 mm nozzle, open the full kit shell project as a project. Verify PETG, underside on the bed, 0.16 mm layers, three walls and 8% gyroid. Inspect the tree paths from the bed at both axle openings and the long roof, including the 12 mm central span. Check the turbine, fins and arches. Keep space to pull branches toward the bed. Don't disable all supports. Clear the six insert pockets before test fitting. The project contains settings and geometry only.
+
+Rim
+
+Print four V118 concave rims or use one dual-material layout. Ten radial spokes follow the bowl over a continuous web with 1.45 mm relief. The central post stands 3.36 mm above the low point of each spoke. The central M2×6 screw bears on a flat 1.70 mm web above the 12 mm deep, 4.30 mm across-flats socket. The Ø4.4 × 2.3 pocket leaves 0.30 mm above a Ø4 × 2 head. The 2.30 through bore, 19.5 OD, six keys and 16 mm width remain nominally unchanged.
+
+Print one rim first with the socket down and crown up. Use PETG with solid infill through the post and 0.10–0.12 mm top layers to resolve the curve. Check the socket bridge, ten spokes, screw seat and driver access in preview. Confirm the screw sits below the ring without crushing it. Check fit, runout and cracking by hand before applying power. Strength and assembly fit require a bench test.
+
+
+# V122 plain rounded TPU tires
+
+Replace the four tires only. Print two fronts (26 mm OD) and two rears (30.25 mm OD) with the flat inner side on the bed and the curved side up. Install the rounded faces outward. The crown projects 0.72 mm past the 16 mm rim face, giving 16.72 mm overall width. The mounting depth, bead, six key pockets, tread pattern and V118 rims stay the same. The curved shoulder changes how the slots end. 
+
+Use snap tires for existing rims with 0.10 mm radial preload. Use the aligned tires only with the corresponding PETG rim layout for dual-material printing. The top 0.72 mm is TPU only. Start at 100% scale with your calibrated TPU profile. Inspect the sidewall layers, fit both beads and spin by hand before testing under load.
+
+All four positions cleared the V174 shell with an extra 0.50 mm on the radius and each side of the full-width rotating envelope. See the fit report in 10 Engineering. The numerical tolerance is 0.001 cubic mm. Confirm physical fit and grip after slicing and printing.
+
+
+3  Drivetrain and gear calibration
+==================================
+
+1. For an optional dry run, print the 30 × 40 rear drive jig flat. It reproduces both rear bearings and compound supports, omitting the motor. Use the final PETG profile at 100%. Reuse the working parts in the car. Start at 0.12 layers, 3+ walls. Use solid shafts, gears and cover. Stand caps on the supplied end with the semicircle vertical. Print axles horizontally on a hex flat. Inspect journal undersides for sag. Leave the one-piece U cover flat with hooks up, inspect both 1.05 fingers and remove any support or brim debris.
+2. Print the V102 compound upright, small bevel down. Prevent first-layer flare. Support the underside of the 11T spur without marking bevel faces or journals. Print the V106 14T long hub down. Use 0.10–0.12 layers. Check individual teeth in preview, using variable line width or finer nozzle if necessary. Avoid scaling. Inspect runout and confirm Ø3.76 compound journals turn in Ø4.10 compound seats.
+3. Dry fit a 4.00 across-flats B axle to a 4.30 socket and gear. Reject slop or binding. Check pilot Ø1.65 × 5.5 at ends. Fit the two cups and spring between the negative-Y mount and gear hub per section 4. Slide the 14T onto the 86 mm rear axle, long hub toward negative Y, steep face toward compound. Align with the pocket at Y −3.848 and lightly seat one headless M2×3 below the surface. Check a full turn at both limits of side play. The 76 mm front axle has no gear pocket.
+4. Seat the round journals and tighten each cap with two M2×8, alternating until pads touch. Check 0.40 total side travel and 0.20 radial clearance. Deburr, never loosen caps to cure binding. Lower the compound into both saddles, bevel toward rear, turning slightly. Engage both hooks on the motor side together. Tug gently to verify, then snug the two outer M2×6. Never pull hooks into place with screws. Remove motor and screws before gently releasing fingers. Reject white stress marks or cracks.
+5. Turn compound ten times for five rear axle turns, both ways, with light drag, at both limits of side play. Reject skipping, tight spots, rubbing or lift. Repeat on full chassis, adding both front caps and four wheels retained by recessed M2×6. Verify screw grip and wheel concentricity. Repeat with motor secured before applying power. Check contacts with the actual factory pinion and at the thrust stops.
+
+
+H2D plate and running checks
+
+For the optional H2D gear plate in the full kit, open the gears and spring seats project. Confirm standard 0.4 mm nozzles, textured PEI and Generic PETG. Use 0.10 mm layers including the first layer, four walls, Arachne, solid infill and 22 mm/s outer walls. Inspect support under the 11T spur only. Review the toolpaths and slice locally. This plate replaces the two gear prints and both cup prints. The wheel projects have separate setup requirements.
+
+With power disconnected and motor disengaged, mark a few teeth with a washable marker, turn in both directions and inspect contact. Stop for tip-only contact, lost backlash or cup drag. Check the actual motor pinion before testing with wheels elevated. Stop for heat, shavings or skipping and disconnect before adjustments. Do not stall the motor.
+
+
+4  Spring installation
+======================
+
+Print the spring seat twice, ring on the bed, pocket up. PETG, 0.4 mm nozzle, 0.10 mm layers including the first, 100% infill, no supports. Inspect the first layers and remove loose strands from the recess. The editable OpenSCAD source is in the full kit under 10 Engineering / CAD.
+
+The 4.30 mm across-flats hex drives each seat from the 4.00 mm hex axle. Nominal centered clearance is 0.15 mm per flat. The spring itself is friction driven and can slip. The contact ring is 5.20 mm ID and 7.00 mm OD. The 0.20 mm relief leaves 0.30 mm web while preserving the 0.50 mm distance from contact face to seat floor. OD 8.10 mm, height 1.40 mm, pocket 6.40 mm by 0.90 mm. 
+
+Disconnect power. Remove existing washers. Face both pockets inward toward the spring. Rings bear against the mount and gear hub. Retain the gear locator. Deburr the cut spring end. With the motor disengaged check that both cups slide onto the hex, turn with the axle and clear the hub screw and cradle. Check backlash and rotation through the full travel. Stop if binding, scoring or heat develops at the stationary mount.
+
+Nominal spring space ranges from 5.50 to 5.90 mm over 0.40 mm axle travel. Compression is estimated for a 7 mm free length. Actual spring force, printed clearances and wear have not been tested.
+
+
+5  Dual-material wheels
+=======================
+
+Choose this route OR the separate snap-on wheels. Use one full-set 3MF for the car, or print front 3MF twice and rear 3MF twice. Each file contains one assembly with two material parts. These are model files. Select your printer, nozzle sizes and filament profiles before slicing.
+
+1. Test one front wheel first. Load front 3MF into Bambu Studio at 100% in mm. Select the H2D and check that the object has two parts. Keep the common origin, with the decorative face up and hex socket on the plate.
+2. Assign Rim to rigid PETG on one nozzle and Tire to TPU on the other. Use your calibrated profiles and a plate compatible with both. Start with a common 0.16 mm layer height if supported by both profiles. Check nozzle alignment and purge settings. Use a feed path supported by your TPU grade.
+3. If the parts merge or separate during import, use 05 Wheels / B - Print together. Select both STLs from the same folder together and choose one object with multiple parts. Never auto-arrange the two materials separately.
+4. Slice and inspect the first layer, middle key region and last layers by filament. The TPU should surround the PETG and follow the six keys. Check the socket, screw hole and recess are clear. The four-wheel layout has two 26 mm fronts and two 30.25 mm rears, all 16.72 mm wide including the outer sidewall.
+5. Let the part cool, then check that the tire resists twisting and pulling off the rim. Mount with the usual recessed M2×6 screw. Spin by hand and check for wobble and rubbing. Stop if the tire slips or the rim cracks.
+
+The tire uses the actual rim boundary, including keys and retaining lips. The original snap-on tire has intentional interference and must stay separate from this workflow. Material bonding, dimensional accuracy and durability require a physical test.
+
+
+6  Battery box and wiring
+=========================
+
+# V123 battery hatch on V160 chassis
+
+Use the supplied hatch and chassis together. Keep the V113 battery box and the two M2×6 hatch screws. The replacement chassis needs two M2 heat-set inserts in the same positions as before. Use fresh inserts if the originals stay in the old chassis. Dry-fit the cover first.
+
+Each mirrored tab is now 10.4 mm wide at the hole, with a 2 mm end radius and a 1.8 mm root radius. The minimum outer edge beyond the 4.30 mm screw recess increases from 0.15 to 2.00 mm. The side margin increases from 1.45 to 3.05 mm. The matching recess has 0.30 mm nominal clearance around the tabs. The 3.50 mm hatch retains 1.40 mm beneath the screw head.
+
+Print the hatch flat in PETG with the recessed screw heads facing the bed. Use four or five walls and solid infill around the tabs. Inspect the bridges over the wider pockets and the wire channel floor in the chassis preview. Clear any sag before fitting the cover. Seat the screws lightly. Use the longer end toward the switch. Check tab seating along both edges.
+
+Static fit checks passed for the connected battery, removal path, wires, screws, driver access and nominal insert pilots. The 5 mm road clearance is unchanged. Verify the actual insert fit, printed bridges, fatigue resistance and wire flexibility on the build.
+
+ The battery and attached plug together measure 51 × 26 × 17 mm. The rectangular pocket is 52 × 27 × 17.6 mm. Interior limits are X −54.25 to −2.25, Y ±13.50 and road Z8.5 to 26.1. No extra plug length is required. The installed two-screw hatch is the bottom of the enclosure. One 4.8 mm wide U slot is centered in the motor-facing end and runs 10.9 mm from the lower edge to its round crown. The enclosure is not watertight.
+
+Print and assemble
+
+1. PETG, 0.4 nozzle, 0.16 layers, four walls as a starting point. Print the box open side up with the flat roof on the bed. Use local support under the projecting screw ears. Confirm the short bridge at the slot and clear the holes and wire edges. Print the chassis and hatch flat, underside down. Check the bridges above the hatch tabs. The box, chassis and hatch use individual STLs.
+2. Disconnect power. Test the new hatch before heating inserts. Install two M2 inserts about 3 mm long in the chassis at X −27.24, Y ±17.85 from underneath, flush in the recesses. Same 3.26 mm pilots as before. Install the V96 riser at X −63.10. Dry-fit the front axle cap because lateral riser clearance is only 0.10 mm. Retain the V174 shell, six body screws and existing motor and drive.
+3. With the battery removed, place the snap inside the box. Slip both insulated leads together through the open end of the small slot and lower the box onto the chassis. Keep the switch-to-motor wire outside. Tuck the long wires into opposite channels, leaving sufficient slack for a battery swap. Make sure the wires sit clear of all four seating surfaces. Use four M2×6 screws in the plastic posts at X −43.24 and −11.24, Y ±18.90. Hand tighten lightly. The box stays in place during changes.
+4. Through the underside opening, connect the battery with terminals toward the motor. Test withdrawal with the car unpowered, gripping the snap directly. Fit the solid hatch with two M2×6 screws into brass, heads up to Ø4 × 2. Check both hatch orientations before tightening, as the ears are offset. The longer end faces the switch. To remove, take out both screws, support the battery and tilt the chassis. No pry hole passes through the lid.
+
+Validation
+
+Full 51 × 26 × 17 connected envelope and vertical withdrawal checked. The internal division of the modeled pack into a 45 mm body and 6 mm snap is illustrative. The plug and pack have a combined length of 51. Nominal centered connected pack to motor can gap 9.01 mm, box to motor can 7.11 mm. No interference at the modeled wire positions or on four Ø8 driver paths with the shell removed. Assumes Ø1.6 wire and estimated tabs. Real wire flex, lead lengths, solder size, tolerances and slicing have not been tested. Do not cut leads to simulated lengths.
+
+
+7  Final assembly and checks
+============================
+
+1. Trial-fit the empty chassis. The underside and shell base should be flush, 5 above road, with all six holes aligned. Install shell inserts flush from below at X −82.5, Y ±7.25, X 21, Y ±21 and X 91, Y ±23. Check the Ø4.3 × 2.1 recesses and Ø2.3 clearance holes. Body screws project 4.6 into seats, leaving 1.08 nominal tip space. Remove shell for assembly.
+2. Print the riser flat in PETG at 100%. Set it between switch and chassis with holes along Y. Install the switch across the car at X −63.1 with actuator down. Slot 6.4 along X by 11.2 across, pilots at Y ±7.5. Check both detents, body clearance to front shaft and ground gap. The slider model assumes 5.4 mm road clearance. Measure the actual switch before mounting.
+3. Install passive front and driven rear shafts, gears and wheels per section 3. Front X −72.12 Z13, rear X 66.88 Z15.125. Wheelbase 139. Confirm free movement under light load.
+4. Seat the 24 × 33.5 motor with pinion aft on Y −3 Z24.125. Fit identical full bridges at X9.76 and X33.76. Use two M2×6 screws per bridge. Check the aft bridge clears the shell before tightening the body screws. Snug the fasteners alternately by hand. Check pinion and flange movement before connecting power.
+5. Follow section 6 for battery location and wiring. Install the box per section 6. Verify the actual battery including snap, tabs and wire bend space. Leave the battery disconnected while wiring the switch in series. Keep leads away from gear teeth, axles, body seats and shell seam. The CAD preview omits switch fasteners, the spring and inserts. Wiring and terminal locations are estimates.
+6. With power disconnected lower shell vertically, check no wires pinch, then tighten six body screws evenly. Spin wheels by hand and check under load. If clear, support the car wheels off the bench for a brief direction check. Disconnect before correcting polarity for a reversible DC motor. Stop for rubbing, excess drag or heat.

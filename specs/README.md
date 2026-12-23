@@ -1,5 +1,11 @@
 # Component specifications
 
+## V174 complete print release
+
+[Download the complete V174 ZIP](https://github.com/sbechtold/batmobile/releases/download/v174/Batmobile-V174-Complete.zip) · [Checklist and verification](../kit174/README.md)
+
+Use the V174 body unchanged with the V160 chassis, V123 hatch, V113 box, V118 rims and V122 tires. Includes both wheel methods, H2D projects, CAD, hardware, assembly and calibration guides. Shell fit, battery removal, 4,320 bevel positions and package checks passed. Confirm the real pinion, spring, printed fits and clearances by hand. No exterior or part changes.
+
 ## V174 • Flat underside repair and M2 seat verification
 
 [Build notes](../tools174/README.md) · [Checks and hashes](../tools174/results.txt)

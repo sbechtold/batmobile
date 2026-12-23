@@ -1,0 +1,37 @@
+Assembly objects 74
+Contact M2-bat38--1 chassis 3.03363
+Contact M2-bat38-1 chassis 3.03363
+Contact M2-bat6--1 chassis 3.03363
+Contact M2-bat6-1 chassis 3.03363
+Contact M2-capfront-1-4.1 chassis 3.93409
+Contact M2-capfront-14.1 chassis 3.93408
+Contact M2-capfront1-4.1 chassis 3.93409
+Contact M2-capfront14.1 chassis 3.93408
+Contact M2-caprear-1-4.1 chassis 3.93407
+Contact M2-caprear-14.1 chassis 3.93408
+Contact M2-caprear1-4.1 chassis 3.93407
+Contact M2-caprear14.1 chassis 3.93408
+Contact M2-cover-52.15 chassis 3.34398
+Contact M2-cover-62.85 chassis 3.34397
+Contact M2-hubfront-1 shaft-front 4.22913
+Contact M2-hubfront1 shaft-front 4.22913
+Contact M2-hubrear-1 shaft-rear 4.22913
+Contact M2-hubrear1 shaft-rear 4.22913
+Contact M2-locator V106-axle-14T 1.82527
+Contact M2-motor-15--1 chassis 2.95056
+Contact M2-motor-15-1 chassis 2.95057
+Contact M2-motor-39--1 chassis 2.95055
+Contact M2-motor-39-1 chassis 2.95056
+Contact motor-flange motor-hub 76.95754
+Contact motor-pinion V102-compound-7T 21.55681
+Contact V113-box chassis 0.0002
+Contact model113-Red model113-Snap 0.09989
+Contact model113-Red model113-LugA 0.92847
+Contact model113-Yellow model113-TabB 0.31117
+Contact model113-Yellow model113-LugB 0.92846
+Contact model113-Black model113-Snap 0.09991
+Contact model113-Black model113-TabA 0.3737
+Parts checked
+Shell loaded
+shell complete
+Battery and hatch complete

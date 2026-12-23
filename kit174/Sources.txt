@@ -1,0 +1,18 @@
+Batmobile V174 complete print kit
+Source main 8062cbf0bab311418946ee21922d3cbd9700e880
+https://github.com/sbechtold/batmobile/tree/8062cbf0bab311418946ee21922d3cbd9700e880
+
+V174 approved body and V160 chassis. V123 wide hatch, V113 battery box,
+V96 riser, paired motor straps, V95 76 and 86 mm axles and split caps.
+V102 compound, snap cover, V106 rear bevel, V105 spring cups.
+V118 concave shared rims with V122 rounded tires. The four-wheel job uses
+the 40 mm pattern from h2d-wheels. Single wheels are alternative jobs.
+No retired collars, battery straps or loose spring washers.
+
+The unchanged components were verified against the V123 Full Kit manifest.
+Source kit SHA256 dc2fd9db8974f6e2a1e91d4ac06f609739270cf54091e336ea3854cb7c153e51
+The V160 chassis carries forward the V124 battery rails. All current
+assembly positions use a 5 mm road offset. The shell in the assembly is
+hidden for inspection. Use 01 Body for printing. All component dimensions
+are in millimeters. CAD contains the current assembly, available STEP
+models and the sources for the bevel and spring cups.

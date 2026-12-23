@@ -1,0 +1,66 @@
+BATMOBILE   /   V174                                      PRINT CHECKLIST
+========================================================================
+All dimensions in mm. Import at 100%. The number before each filename is
+the quantity for ONE car. Example: 4x Axle cap means print four copies.
+The STL itself contains one cap. The full wheel set already contains four.
+
+CURRENT MATCHED SET
+Use the unchanged V174 body with the V160 chassis. The front body screws
+are now at X -82.5, Y +/-7.25. Use the wide V123 hatch and V113 box.
+Check 07 Guides / Build guide.txt for the hardware and print orientations.
+Start with the rear drive jig and one wheel. Check fit before long prints.
+This kit contains models and settings. Slice for your printer before use.
+
+FIRST BUILD
+Print groups 01 to 04, then choose ONE route in 05. Start with one wheel.
+The rear drive test jig in 06 is optional and stays off the finished car.
+Read 07 Guides before printing. Check supports, fit and screw grip in person.
+
+01 BODY
+  [ ] 1x Body shell
+  [ ] 1x Chassis
+
+02 POWER
+  [ ] 1x Battery box
+  [ ] 1x Battery hatch
+  [ ] 1x Switch riser
+  [ ] 2x Motor strap
+
+03 AXLES
+  [ ] 1x Front axle 76mm
+  [ ] 1x Rear axle 86mm
+  [ ] 4x Axle cap
+
+04 DRIVE
+  [ ] 1x Compound gear cover
+  [ ] 1x Compound gear 11T-7T
+  [ ] 1x Rear bevel gear 14T
+  [ ] 2x Spring seat
+
+05 WHEELS   /   CHOOSE A OR B
+  A   Snap on after printing separately
+      [ ] 4x PETG rim    [ ] 2x front TPU tire    [ ] 2x rear TPU tire
+  B   Print PETG and TPU together on the H2D
+      [ ] Full set once     OR     [ ] Front twice and rear twice
+      Select both STLs in the same folder together. Import as one object
+      with two parts. Assign PETG to rims and TPU to tires. Keep alignment.
+      Never mix the tires from A with the rims from B.
+
+06 OPTIONAL TEST
+  [ ] Rear drive jig for checking gear mesh before the full chassis print
+
+07 GUIDES
+  Open Build guide.txt for hardware, printing, assembly and test steps.
+
+08 H2D   /   OPTIONAL SUBSTITUTIONS
+  Shell project replaces only the shell in 01. Still print the chassis.
+  Gear plate replaces both gears and two spring seats in 04. Still print
+  the compound gear cover. The motor straps in 02 are separate.
+  Wheel files replace all of 05. Choose the full set OR individual sizes.
+  Verify nozzle, material and support settings. Slice before printing.
+
+09 PICTURES   /   Insert and wheel details
+10 ENGINEERING   /   CAD, assembly and digital fit report
+  Unhide V174-shell in the Blender assembly to inspect the complete car.
+  The shell is positioned 5 mm above the road in this reference scene.
+  Use the print files in 01 through 05 or the H2D alternatives in 08.

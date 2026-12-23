@@ -1,0 +1,15 @@
+# Rear-drive coupon and calibration
+
+1. Print one 30 × 40 rear-drive-test flat. It reproduces both rear bearings and compound supports, omitting the motor. Use the final PETG profile at 100%. Reuse the working parts in the car. Start at 0.12 layers, 3+ walls. Use solid shafts, gears and cover. Stand caps on the supplied end with the semicircle vertical. Print axles horizontally on a hex flat. Inspect journal undersides for sag. Leave the one-piece U cover flat with hooks up, inspect both 1.05 fingers and remove any support or brim debris.
+2. Print the V102 compound upright, small bevel down. Prevent first-layer flare. Support the underside of the 11T spur without marking bevel faces or journals. Print the V106 14T long hub down. Use 0.10–0.12 layers. Check individual teeth in preview, using variable line width or finer nozzle if necessary. Avoid scaling. Inspect runout and confirm Ø3.76 compound journals turn in Ø4.10 compound seats.
+3. Dry fit a 4.00 across-flats B axle to a 4.30 socket and gear. Reject slop or binding. Check pilot Ø1.65 × 5.5 at ends. Fit the two cups and spring between the negative-Y mount and gear hub per Spring.md. Slide the 14T onto the 86 mm rear axle, long hub toward negative Y, steep face toward compound. Align with the pocket at Y −3.848 and lightly seat one headless M2×3 below the surface. Check a full turn at both limits of side play. The 76 mm front axle has no gear pocket.
+4. Seat the round journals and tighten each cap with two M2×8, alternating until pads touch. Check 0.40 total side travel and 0.20 radial clearance. Deburr, never loosen caps to cure binding. Lower the compound into both saddles, bevel toward rear, turning slightly. Engage both hooks on the motor side together. Tug gently to verify, then snug the two outer M2×6. Never pull hooks into place with screws. Remove motor and screws before gently releasing fingers. Reject white stress marks or cracks.
+5. Turn compound ten times for five rear axle turns, both ways, with light drag, at both limits of side play. Reject skipping, tight spots, rubbing or lift. Repeat on full chassis, adding both front caps and four wheels retained by recessed M2×6. Verify screw grip and wheel concentricity. Repeat with motor secured before applying power. Check contacts with the actual factory pinion and at the thrust stops.
+
+
+## H2D plate and running checks
+
+Open 08 H2D / 1x Gears and spring seats.3mf as a project. Confirm standard 0.4 mm nozzles, textured PEI and Generic PETG. Use 0.10 mm layers including the first layer, four walls, Arachne, solid infill and 22 mm/s outer walls. Inspect support under the 11T spur only. Review the toolpaths and slice locally. This plate replaces the two gear prints and both cup prints. The wheel projects have separate setup requirements.
+
+With power disconnected and motor disengaged, mark a few teeth with a washable marker, turn in both directions and inspect contact. Stop for tip-only contact, lost backlash or cup drag. Check the actual motor pinion before testing with wheels elevated. Stop for heat, shavings or skipping and disconnect before adjustments. Do not stall the motor.
+

@@ -1,0 +1,54 @@
+f93f00d591a876f919e74c37d5fada2e37742b9715a8e3e2e771617e5030173f  00 START HERE.txt
+8cd00918bb72cecac510cd1e8ef6199b69ff897d55506fccd24ab5c7eb5b1954  01 Body/1x Body shell.stl
+59c8e23b6142a6f8a0ce690ba377b2b5000d05c818edaa2fa4fbb3bcc24f0cb5  01 Body/1x Chassis.stl
+bf72abaad82149825ee5486c18ee6f075abadf8af6eece801da7f24488f01d4b  02 Power/1x Battery box.stl
+70cb99be1429d6e06d9460824d8e7dbc35219783ee622215fbe2a34ec556dd0a  02 Power/1x Battery hatch.stl
+9fea5c7458363cd9298a83819dc7c7260515db7410de57eebeca920186230f51  02 Power/1x Switch riser.stl
+c1fb1b5fe6b86b5a4f118e4dc12a998248c0bab6f6a5f0121145b4b98a56aca8  02 Power/2x Motor strap.stl
+0d8f85866c66918ffdb52006b63404b92978879eb8cee81a91541aec761dbf79  03 Axles/1x Front axle 76mm.stl
+41602bd296fe578f9b724891fc6f5e5655df44b24c7eb65623e367c6e4a8533e  03 Axles/1x Rear axle 86mm.stl
+c0f31de78ffcd9bc623eda149c8ad6257a44aa73caa725456fd52870d53072eb  03 Axles/4x Axle cap.stl
+bea2074e351333b572c25ccd98e904cfc3a73fdad52413f1e4de9e649bff1c81  04 Drive/1x Compound gear 11T-7T.stl
+b63e806504ff4a5781d743d0da10c53c96c6e1829ba28fbee84974d7260e16b3  04 Drive/1x Compound gear cover.stl
+4aba29cdd08b90a77a6e2732203d0135865951db53e4e802635328012f4609e5  04 Drive/1x Rear bevel gear 14T.stl
+028ab76f51263b9834ca67e8171b1faf6d792fb0daabf4713a5aa1cdb836b77b  04 Drive/2x Spring seat.stl
+86513b3e527ea8836492c9db32f2d6356f0f949ce1a222d0eda701ee8e8817bb  05 Wheels/A - Snap on/2x Front tire 26mm TPU.stl
+4764fe18be9db17e5d0e53fe1990abea2c0d0ef8674e2e292858b7ef2a17a2da  05 Wheels/A - Snap on/2x Rear tire 30.25mm TPU.stl
+238c8a77e0cc3dcc4c515f3e93f226be04962df037f606cedd6c55c0fbba97c3  05 Wheels/A - Snap on/4x Concave 10-spoke rim PETG.stl
+99d67fb613d68dddae90c9da2efaf5fe3b891689da44d81a646a95d276091141  05 Wheels/B - Print together/1x Full set/Rims-PETG.stl
+1cb11d52c6345a199df3d1610493df96e23f3ec5799198e5e0bda66613813445  05 Wheels/B - Print together/1x Full set/Tires-TPU.stl
+7381e5b26f76c7c34e211ee462ebd8ad6f57c09949c088517a61e1dd31e03383  05 Wheels/B - Print together/2x Front 26mm/Front 26mm Rim-PETG.stl
+9489b2d4b341c52139e27b7c519fb0be66d82a3c775b5a62ad699903d2a30948  05 Wheels/B - Print together/2x Front 26mm/Front 26mm Tire-TPU.stl
+7381e5b26f76c7c34e211ee462ebd8ad6f57c09949c088517a61e1dd31e03383  05 Wheels/B - Print together/2x Rear 30.25mm/Rear 30.25mm Rim-PETG.stl
+b2338c8e2612b0e204457c3b34b449dfe694b7dfc090cfffa5dc22324b23e902  05 Wheels/B - Print together/2x Rear 30.25mm/Rear 30.25mm Tire-TPU.stl
+a62fd0bee1c9cb07b6cbf015aee9c1a98f72360c36a5db8e4e251ec17e3419e0  06 Optional test/1x Rear drive test jig.stl
+7437b6a5af5d18be7f71302074b055c66a108ea906585640abd908747952abc3  07 Guides/Build guide.txt
+db8ee6ebc9bf11c6c675122af7b25f8ebd0867218f3168a8c0f6be7a848ee2e1  07 Guides/Drive.md
+fa668b4785ea523700b17cb239ff66d52cdbe1146a4fd3b68ed7121df8e2a729  07 Guides/H2D wheels.md
+53c0b6c10593d0b800d015faeba166f7cfc685d49bc6affc418a4ae353da7e85  07 Guides/Spring.md
+7ab85a9c5ee048d8cf7a9cf5100b6370a1bf7d7d0fd2c2070d22d31165bc32f6  08 H2D/1x Gears and spring seats.3mf
+d0c6a057a05121385b54b3d321097884085dfeffcb4e5abe6a0a7376526a59b4  08 H2D/1x Shell only.3mf
+8c7dc13f733e6c1c0d5ce941a732f9d272bc69fe0b7e39c8b6428fcbfa073742  08 H2D/Wheels - choose one layout/1x Full set.3mf
+000f543a700659116cb43adbf6afd670b19ef10d25ff15382b2f897fe1d6eefd  08 H2D/Wheels - choose one layout/2x Front 26mm.3mf
+126659df1e6e7537ede4b4803d87781f1ab21771fe933dc35c5813dc155215da  08 H2D/Wheels - choose one layout/2x Rear 30.25mm.3mf
+d9ce4d1c72deda9914ae92d595397f1c670c9f6652ee6b009bbbbd0b48279c9a  09 Pictures/Concave rim.png
+a88f2912c7c1ba34bdfa5faf53385b69f964daa27f02cd124e13ec0dd6ff7d2f  09 Pictures/Insert inspection.png
+2f0defbe6400873ff01f19976dfa7ae48f31fc9eebbd82761ee25ed13bd3843c  09 Pictures/tread.png
+64f6666404e5217e3f62afc16e25586be9b3222307cebde9ecffa6b4ef84f652  09 Pictures/wheels.png
+5ae947cb2220d3abf3efe4483feeaac44726236a5b602ee3767b20accaa674e8  10 Engineering/CAD/Axle cap.step
+d530a92837617735bff7e94ce08afbd5b79eb9fdf792624cdd25b955d2628873  10 Engineering/CAD/Compound gear 11T-7T.step
+1f805b22588fa1c30b8a009236c4edf2a1b84d818320558b680ebb2ff1cd526a  10 Engineering/CAD/Compound gear cover.step
+54bc0b2df84123734b429e73234d1fbeeaef718271d8327ca10fab094e3a40c9  10 Engineering/CAD/Concave 10-spoke rim PETG.step
+8816f483f1b85c5ca2bf595d426cfceae9739d4afaa44895c3781c05fda9b515  10 Engineering/CAD/Front axle 76mm.step
+ddac0bd7fa905860df41968187d788ccb1d54ed6efdd76f2c6a74af0cbd67e68  10 Engineering/CAD/Front tire 26mm TPU.step
+dfdf4d70768d95b2ed53103d1a064420b686ef2c1d67d9bbd94f80b39a70a100  10 Engineering/CAD/Full car assembly.blend
+00f14aab0574495eab0a15cf5c51c2bef73b94b34bf83e9b57eb556706890025  10 Engineering/CAD/Motor strap.step
+a7145bd2fc6a34b8e826fefad89385b2f4b8fc91b625070876e62a72b8694317  10 Engineering/CAD/Rear axle 86mm.step
+872c44e51fc2e92e076c10e81d7bf90663fc87981927f3c1879364cff64220ff  10 Engineering/CAD/Rear bevel gear generator.py
+3cad18daaab928b747ae1518e5801a21762ec306350a81bcb840848dcb209572  10 Engineering/CAD/Rear drive test jig.step
+7fc2c724653c7044f3b185b9c96f3e0250cf928b1657be3d007b8baf44c64868  10 Engineering/CAD/Rear tire 30.25mm TPU.step
+4242f1231f028d86b86f481d30809cb3d3c3635d25c3e76cd3bd5d9d33608a49  10 Engineering/CAD/Spring seat.scad
+7ba65dae090acd366723359d3918f82f43a400664fded38e4d8bb642fc65ccb5  10 Engineering/CAD/Switch riser.step
+2d4b55971db6240efc8e3eb8b3cdc019024d42433a499953745ff9bd1adc28da  10 Engineering/Fit report.txt
+7b6717bcf3f7193ee3899d6ac43105fdbbaee3a817a295e271d0b6ab4f650862  10 Engineering/Measurements.txt
+a1c30cbac8d888b9251cd432776301ceb9aabbb4e2f22ba93940ce2e17357c26  10 Engineering/Sources.txt
