@@ -1,0 +1,27 @@
+348704 [-1.0991926e+02 -3.9370815e+01  1.0620132e-03] [-77.        39.370815  27.263723]
+439838 [-1.0991926e+02 -3.9370815e+01  1.5122561e-02] [-77.        39.370815  27.263723]
+2015624 unchanged oriented V159 triangles
+min radial reach 7.746612 max x -77.0 min z 0.0010620132
+protected rotor or lamps 0 0
+min radial reach 3.7923315 max x -77.0 min z 0.015122561
+protected rotor or lamps 0 0
+Single watertight solid 2455462 triangles
+Shell and chassis interference 7.420635527544623e-06
+Full V160 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Maximum reflected vertex to full surface distance mm 0.010999466828985262 at [-104.13750458  -19.29551888    0.19132222]
+M2x6 screw envelope overlap 1.603546055618183e-06
+insert seats overlap 0.0
+axle vs new posts overlap 0.0
+Nonadjacent intersections 3 [(-55.64253234863281, 41.98316955566406, 0.0), (-55.808990478515625, 41.8720588684082, 0.0), (-55.71905517578125, 41.88410949707031, 0.0)]
+96a4d6feccc9a46b7f8b4b5c3ece44f92dbddb04aff486b436f474dc74fbbe52  out/V159-shell.stl
+6ddbcd458cecdf3bb432f1fb946143fe5c44a6a99d43b83922004b5907bdb0e6  out/V124-chassis.stl
+59c8e23b6142a6f8a0ce690ba377b2b5000d05c818edaa2fa4fbb3bcc24f0cb5  out/V160-chassis.stl
+e957f2a9aafbe0ec4fc88320a00664e63f67cfbd75c36aed6dc784d97017fd06  out/V160-shell.stl
+849cc9ac5f586e9590076a9e987dabfb448dda1d363ecbb04e6f72864cdedce8  out/V160-shell.blend
+a3505ef9ef044a4dee41ac20d76f5e6c5aaefd2ae89b69386260278aa90d9ac8  out/V160-comparison.png
+846d1d288057aa3f9c60cb4a39a51303a53622b7421fd37331d9f0c2abbc3441  out/V160-front.png
+58f5578beadaacd22fa5d725bf2df727c8e587a15552230668fc2c141e3763f3  out/V160-mounts.png

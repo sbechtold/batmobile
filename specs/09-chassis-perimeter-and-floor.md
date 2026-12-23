@@ -1,5 +1,11 @@
 # 09 · Chassis perimeter and floor
 
+## V160 • Recessed fender returns and relocated front fasteners
+
+[Build notes](../tools160/README.md) · [Checks and hashes](../tools160/results.txt) · [Sections](../tools160/sections.txt)
+
+Use the V160 shell and chassis together. Both fender returns now curve back to the bottom edge. Remove the front chassis ears and relocate both M2 axes from X −95, Y ±23 to X −82.5, Y ±7.25 mm. Keep the other four axes, turbine, lamps and running gear. Static fit and padded tire checks passed. Check first layers, support access, post strength and insert fit on the physical print.
+
 ## V159 • Single lower intake edge and fender transitions
 
 [Shell notes](../tools159/README.md) · [Checks and hashes](../tools159/results.txt) · [Chassis fit](../tools159/fit.txt)
