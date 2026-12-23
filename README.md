@@ -1,5 +1,11 @@
 # 1989 Batmobile · motorized print project
 
+## V170 • Continuous cone seam and thicker sloping face
+
+[Build notes](tools170/README.md) · [Checks and hashes](tools170/results.txt)
+
+Use V170 with the V160 chassis. Replace the intake band with a continuous recessed joint and a thicker face sloping inward to the turbine. Retain the lamp, turbine and mount interfaces. See the linked measurements for thickness, seam, mesh and clearance tests. Check the recessed seam, overhang and inherited bed flags before printing. Physical testing pending.
+
 ## V169 • Cone shape from front and side tracings
 
 [Build notes](tools169/README.md) · [Checks and hashes](tools169/results.txt)
