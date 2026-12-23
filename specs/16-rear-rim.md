@@ -1,5 +1,9 @@
 # 16 · Rear rim
 
+## Current build • V118 ten-spoke bowl restored
+
+Use the [V118 rim and wheel layouts](../tools118/README.md) on all four wheels. The five-spoke V119 variant below is retired. Use the original V118 kits from ac33432e12007e64695b65e85d3a2376e39ddb37. Both archive manifests passed verification. All 19 other STLs match V119 byte for byte. The V116 shell, V113 chassis and drivetrain remain unchanged. [Nominal fit checks](../tools118/results.txt) passed. Physical fit still needs testing.
+
 ## V119 • Concave five-spoke rims
 
 [Print and build notes](../tools119/README.md) · [Checks](../tools119/results.txt)
