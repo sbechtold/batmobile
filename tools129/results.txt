@@ -1,0 +1,20 @@
+Z displacement range -1.9708994319108586 0.08120500106038014 peak cut at 86.28899383544922 11.471820831298828
+0e326e9e2b359a2d250e831be9c3e6d5e38ea431d541cb417e7d822282fee510
+Frozen records 480023
+vents unchanged
+nozzle unchanged
+lamps unchanged
+floor and outlets unchanged
+V116 fin positions match. All changes restricted to central deck heights.
+128 69 longitudinal sections, slope range -1.2852605246214068 -0.19515598922041022
+128 slope range at Y11.5 -1.2516162906786974 -0.21250327439304328
+129 69 longitudinal sections, slope range -0.9101648190593323 -0.32284684348829273
+129 slope range at Y11.5 -0.9101648190593323 -0.48977180134558296
+volume mesh, bodies, faces, minimum triangle area True 1 696000 4.374882678348513e-10
+0e326e9e2b359a2d250e831be9c3e6d5e38ea431d541cb417e7d822282fee510
+Changed faces 15460 patch bytes 192008
+Remaining differences 0
+V124-chassis overlap 7.420635544598052e-06
+V123-hatch overlap 0.0
+V113-box overlap 0.0
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]

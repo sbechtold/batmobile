@@ -1,0 +1,5 @@
+# V129 • Deck profile below rear vents
+
+Only the outer skin at X75.6–94.6, absolute Y below 17.5, Z above 16.3 changes. The surface uses cubic sections across the width of the deck. The largest reduction is 1.97 mm near X86.29, absolute Y11.47. The V128 lower lip, nozzle, fins, vent banks and lamps remain unchanged. Protected records match V128 byte for byte. The fin vertices in this region also match V116. All 69 sampled longitudinal sections descend toward the nozzle. Static fit tolerance 0.0001 cubic mm. No new intersections. Check the inherited underside warning at (80.67, −23.92, 2.34) in the slicer. Physical finish and fit untested. Keep V116 orientation and hardware.
+
+Source 5300496a0d9a56ebab401963f8bfc060675ef6c7. From the root run python tools129/apply.py with out/V128-shell.stl for an exact rebuild. For development run python tools129/body.py and python tools129/check.py with V116 and V128 shells, V124 chassis, V123 hatch and V113 box in out. Use V128 dependencies plus matplotlib. Run blender -b -P tools129/model.py for Blender and the intersection report and bash tools129/preview.sh for comparison views.

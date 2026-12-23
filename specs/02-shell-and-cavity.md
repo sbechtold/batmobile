@@ -1,5 +1,11 @@
 # 02 · Shell and cavity
 
+## V129 • Rear deck profile below the vents
+
+[Shell notes](../tools129/README.md) · [Checks](../tools129/results.txt)
+
+Replace the shell only. Lowered the raised areas by up to 1.97 mm. Fins, vents, nozzle and lower lip unchanged. Checked 69 sections and static fit against V124 chassis, V123 hatch and V113 box. One inherited underside warning remains. Check the slicer and physical print.
+
 ## V128 • Trunk valley, crown and lower edge
 
 [Shell notes](../tools128/README.md) · [Checks](../tools128/results.txt)
