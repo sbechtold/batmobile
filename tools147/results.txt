@@ -1,0 +1,23 @@
+edges 494 loops 1 masked 69904
+494 [-23.69446373 -25.31886673  27.01323318] [43.1042099  25.31886673 47.02649307] Valid Geometry
+patch 349424 min area 0.0010312104905484652
+sha af47c028cd356ea5b95015a4f9318556422164b323ed056ff169989b65c18251
+SHA256 af47c028cd356ea5b95015a4f9318556422164b323ed056ff169989b65c18251
+69904 [-23.694464 -25.318867  26.999348] [43.10421  25.318867 47.942368]
+349424 [-23.694464 -25.318867  27.013233] [43.10421  25.318867 47.994244]
+624328 unaltered V146 records in sequence
+Single watertight solid 973752 triangles
+Full V124 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Minimum vertex distance to retained interior under footprint in mm 2.3645237251464515 [ -8.076986 -19.206087  29.185226]
+Exact XZ reflection of cockpit core 347396 triangles. Boundary triangles fitted to original seam 2028
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]
+Rebuild matched
+f1585d22b54ce6a7f4f1031a15e381ccd8eeea5ff370b48c949ef4e759bc8db6  out/V147-shell.blend
+af47c028cd356ea5b95015a4f9318556422164b323ed056ff169989b65c18251  out/V147-shell.stl
+00680a7d4f96bc5d598991e83a8fe2bdd628d13e402fd752e0dbc4f8d992b375  out/V147-cockpit.png
+ce25ecece83fd7ebda20f2c4d1fba01893cf57ee4b4d0cef1ab7ed78332d1cec  out/V147-comparison.png
+d42fcabc95c67ad18d77dbdc8029c22ea659ccc2a895e5a5d2f2d587487db5b7  out/V147-layers.png

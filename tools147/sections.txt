@@ -1,0 +1,20 @@
+146 X, transverse spread in mm at |Y| <= 14, occupied 0.12 mm levels
+0 0.4601 4
+5 0.4785 5
+10 0.4743 5
+15 0.4914 5
+20 0.4912 5
+Slot profiles at Y=8
+-19.02 30.143
+-18.06 30.248
+-17.11 30.517
+147 X, transverse spread in mm at |Y| <= 14, occupied 0.12 mm levels
+0 0.0608 1
+5 0.0608 1
+10 0.0608 2
+15 0.0608 2
+20 0.0608 2
+Slot profiles at Y=8
+-19.02 29.602
+-18.06 30.412
+-17.11 29.631

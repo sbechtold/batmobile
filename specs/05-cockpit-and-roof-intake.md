@@ -1,5 +1,11 @@
 # 05 · Cockpit and roof intake
 
+## V147 • Cockpit
+
+[Shell notes](../tools147/README.md) · [Checks and hashes](../tools147/results.txt) · [Roof sections](../tools147/sections.txt)
+
+Replace only the shell. Rebuild the two wraparound panes, sliding canopy seam, oval rear window pair, intake and two rows of cowl slots. Reduce transverse roof rise to 0.061 mm across the central 28 mm. Use Mecum exterior 1 and 2 for proportions and retain the earlier vent layout. The original interior and surrounding body remain fixed. Mirrored core, single watertight solid, V124 fit and all padded tire sweeps passed. Review the intake lip and inherited underside overlap in the slicer. Physical finish untested.
+
 ## V48 exterior study
 
 Continue the intake crown into a smooth falling arc ending ahead of the rear louvers. Preserve the intake mouth and front glass.
