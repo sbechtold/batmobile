@@ -1,5 +1,11 @@
 # 03 · Hood and front fenders
 
+## V156 • Lower front fender brim
+
+[Shell notes](../tools156/README.md) · [Checks and hashes](../tools156/results.txt) · [Sections](../tools156/sections.txt)
+
+Replace only the shell. Carry the side brim around both corners under the V155 lamps, retaining the side panels, vents, lights, intake and print base. The measured crest ranges from 2.80 to 2.975 mm above the base. Exact reflection, watertightness, chassis clearance and four padded wheel sweeps passed. No new intersections. Check the inherited rear underside overlap in the slicer. Physical print pending.
+
 ## V155 • Headlight corners
 
 [Shell notes](../tools155/README.md) · [Checks and hashes](../tools155/results.txt)

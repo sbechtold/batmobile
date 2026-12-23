@@ -1,0 +1,18 @@
+62762 [-1.1276088e+02 -3.9217712e+01  1.0218127e-01] [-100.80737     39.217712     4.9217153]
+150326 [-1.12708206e+02 -3.92177124e+01  1.02181271e-01] [-100.80737     39.217712     4.9217153]
+1699222 unchanged oriented V155 triangles
+min radial reach 21.44228 max x -100.80737 min z 0.10218127
+min radial reach 21.44228 max x -100.80737 min z 0.10218127
+Exact XZ mirror 75163 triangles per brim
+Single watertight solid 1849548 triangles
+Full V124 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]
+884f9819c4fe37c40763c1c34a06f1b765986de4233a2ee18ab6de9c03b4bc64  out/V155-shell.stl
+9297b7773f91f87b996ab5153e79c7887be39f59ca49b38348dc0c0bb8f237d6  out/V156-shell.stl
+d51752e03b0365e73a5d1941929734421fc9d1da315effae76512ccef00b986c  out/V156-shell.blend
+525caaec1582143caa6e5a6d919949f3eedf271350bf3a0cce78a98092659993  out/V156-comparison.png
+316b4f82862f3867932f6180107b6e0ad9aa74bf19b000a11f9f1d097054ec24  out/V156-front.png
