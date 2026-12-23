@@ -1,5 +1,11 @@
 # 1989 Batmobile · motorized print project
 
+## V152 • Fender line above the headlights
+
+[Shell notes](tools152/README.md) · [Checks and hashes](tools152/results.txt) · [Sections](tools152/sections.txt)
+
+Replace only the shell. Extend the V151 outer fender line smoothly into each lamp wrap. Preserve the hood and lamp faces. Both patches mirror exactly and 1,162,196 outside triangles match V151 byte for byte. The shell passed watertightness, V124 chassis fit and four padded wheel sweeps. Check the existing underside overlap in layer preview. Physical print pending.
+
 ## V151 • Front fenders and side details
 
 [Shell notes](tools151/README.md) · [Checks and hashes](tools151/results.txt) · [Wheel sections](tools151/sections.txt)

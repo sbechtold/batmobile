@@ -1,0 +1,19 @@
+faces 5040 boundary 164 unique 164
+loops 1 164 [-111.83058167   25.67179108    9.24050713] [-100.83999634   38.96839905   19.54223633] Valid Geometry
+faces 5040 boundary 164 unique 164
+loops 1 164 [-111.83058167   25.67179108    9.24050713] [-100.83999634   38.96839905   19.54223633] Valid Geometry
+sym True
+Unchanged V151 triangles 1162196 new triangles per side 23834
+1162196 byte-identical V151 records. Exact XZ reflection of 23834 faces per side.
+Position limits [-111.83058    25.671791    9.240507] [-100.84       38.9684     19.542236]
+Single watertight solid 1209864 triangles
+Full V124 fit passed
+front -1 0.5 mm padding overlap mm^3 0.0
+front 1 0.5 mm padding overlap mm^3 0.0
+rear -1 0.5 mm padding overlap mm^3 0.0
+rear 1 0.5 mm padding overlap mm^3 0.0
+Nonadjacent intersections 1 [(80.66620635986328, -23.919652938842773, 2.343017816543579)]
+77f9a9269ddeebcce35c9304739400baa2513ffb7320d3a11b46d1443829514a  out/V152-shell.stl
+247c8456fce9bd9be3321ccf39a14f5b0d03343765c9454436d8aa50dd36ca77  out/V152-shell.blend
+ea7832753dddc824166c842480d6d24c7f5a4eea88fa1698525950af559607ae  out/V152-both-sides.png
+a76aa5469109e3d3da85c4c85fc2e672d6ac2abfac47ba5f8d886aeb1445d4f2  out/V152-comparison.png
