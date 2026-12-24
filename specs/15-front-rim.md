@@ -1,5 +1,13 @@
 # 15 · Front rim
 
+## V175 • Narrow wheels for the V174 car
+
+[Wheel kit](../tools175/Batmobile-V175-Wheels.zip) · [H2D full set](../tools175/V175-H2D-Wheels.3mf) · [Assembly and tests](../tools175/README.md)
+
+Replace components 15–18 together for 2 mm more inboard clearance per wheel. Use 14 mm PETG rims and 14.72 mm TPU tires, 26 mm front and 30.25 mm rear. Existing V95 axles seat 10 mm into the 4.30 mm hex sockets with the same M2×6 screws. Outer faces, screw seats, chassis and V174 shell stay fixed. The V174 complete kit below contains the previous wider wheels.
+
+Closed mesh and axle checks passed. Dual-material overlaps were below 0.001 mm³ per job. Sampled nominal inner gaps are about 2.88 mm front and 2.89 mm rear. These estimates assume seated wheels and rigid parts. Test screw retention, rotation and loaded drag physically.
+
 ## H2D dual-material wheels · components 15–18
 
 [Four-wheel 3MF](../h2d-wheels/H2D-Wheels.3mf) · [Aligned STL pair](../h2d-wheels/H2D-Aligned-STLs.zip) · [Print guide](../h2d-wheels/PRINT.md)

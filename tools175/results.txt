@@ -1,0 +1,13 @@
+Front axle/rim overlap mm3 0.0
+V175-Front-single.3mf PETG/TPU overlap mm3 0.000840268364724959
+Rear axle/rim overlap mm3 0.0
+V175-Rear-single.3mf PETG/TPU overlap mm3 0.0008403095746091124
+V175-H2D-Wheels.3mf PETG/TPU overlap mm3 0.0
+-72.12 -1 0 sampled side gap mm 2.883484
+-72.12 -1 0.2 sampled side gap mm 2.6834831
+-72.12 1 0 sampled side gap mm 2.883484
+-72.12 1 0.2 sampled side gap mm 2.6834831
+66.88 -1 0 sampled side gap mm 2.8894367
+66.88 -1 0.2 sampled side gap mm 2.689436
+66.88 1 0 sampled side gap mm 2.8894367
+66.88 1 0.2 sampled side gap mm 2.689436
