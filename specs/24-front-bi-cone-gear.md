@@ -1,5 +1,10 @@
 # 24 · Front bi-cone gear
 
+## December 25, 2026 • Rear spring tensioner trial
+
+[Spring layout and Monday checks](Rear-Axle-Bearing-Spec.md#spring-tensioner-and-030-mm-travel). Preserve both V105 cups and the chassis reaction face. Set 0.30 mm total end play with the sleeve screws. The V174 assembly dimensions give 5.55–5.85 mm nominal spring space and a minimum 0.35 mm sleeve-to-cup gap. Verify return and gear engagement on the rear jig before printing the chassis. No production geometry changed.
+
+
 ## V106 • Reinforced 14T axle bevel
 
 Use V106 with the unchanged V102 compound and two V105 cups. Small-end root diameter 6.20 mm. Assembly and sampled rotation passed. H2D PETG slice showed two mid-tooth path crossings at all 462 sections. Physical durability untested. [Build and checks](../cad/drive106/README.md) · [Evidence](../cad/drive106/evidence.txt)

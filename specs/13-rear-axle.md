@@ -1,5 +1,10 @@
 # 13 · Rear axle
 
+## December 25, 2026 • Rear spring tensioner trial
+
+[Spring layout and Monday checks](Rear-Axle-Bearing-Spec.md#spring-tensioner-and-030-mm-travel). Preserve both V105 cups and the chassis reaction face. Set 0.30 mm total end play with the sleeve screws. The V174 assembly dimensions give 5.55–5.85 mm nominal spring space and a minimum 0.35 mm sleeve-to-cup gap. Verify return and gear engagement on the rear jig before printing the chassis. No production geometry changed.
+
+
 ## Draft • Rear bearing trial, December 28
 
 [MR106ZZ sleeve proposal and bench sheet](Rear-Axle-Bearing-Spec.md). Use a separate recessed screw in each stepped sleeve. The Ø11 collar clears the shell by 1.12 mm radially and the Ø6 neck clears by 0.29 mm on installation. Verify thread strength, bearing lands and driver access on the jig. Both shell envelopes passed the reference check. V160 rear seats and cap screws interfere. No print files changed.

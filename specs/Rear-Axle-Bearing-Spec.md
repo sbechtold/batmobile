@@ -10,6 +10,22 @@ Each printed sleeve has a 6 mm bearing journal, a small thrust shoulder, a thick
 
 Install the bicone and spring hardware first. Slide each bearing over the inboard journal to the shoulder, then slide both sleeve assemblies onto the hex. Locate the shoulders with the bearings seated. Tighten the sleeve screws before lowering the shell. Leave tool access above the open chassis with the screw rotated upward. Keep the entire screw inside the rotating collar envelope. The chassis pockets and removable caps locate the outer rings. The shoulders limit end play against the rotating inner rings. Never load the shields.
 
+## Spring tensioner and 0.30 mm travel
+
+![Spring between the fixed chassis seat and the gear hub](Rear-Spring-Location.png)
+
+Keep the tensioner on the negative-Y side of the V106 14T bicone. From the bearing toward the gear, the stack is the fixed chassis reaction face, V105 cup, compression spring, second V105 cup and long gear hub. Point the cup pockets toward each other. Keep the M2×3 locator engaged at Y = −3.848 so the gear moves with the axle. The spring biases the axle toward positive Y. The chassis supports the first cup independently of the sleeve, bearing shield and outer ring.
+
+**Set 0.30 mm total axial travel from stop to stop.** When centered, this gives 0.15 mm each way. The spring may hold the axle at one stop when released. Set the gap with the two sleeve screws. Keep both wheel screws snug. The inner rings must remain free to rotate without being pinched between the shoulders.
+
+| Axle position relative to center | Spring length | Compression from 7.00 free length | Sleeve tip to mount-side cup |
+|---|---:|---:|---:|
+| −0.15 mm, toward spring | 5.55 mm | 1.45 mm | 0.65 mm |
+| Centered | 5.70 mm | 1.30 mm | 0.50 mm |
+| +0.15 mm, spring-biased stop | 5.85 mm | 1.15 mm | 0.35 mm |
+
+These are nominal dimensions. At center, the reaction face at Y = −12.40 and the hub face at Y ≈ −5.698 leave 6.702 mm. Subtract the two 0.50 mm cup floors. The sleeve tip starts at Y = −12.90. Check the actual spring free length, coil clearance and cup drag on the jig. Spring force and loaded gear engagement remain unverified.
+
 ## Monday bench sheet
 
 Record actual dimensions in millimeters. Label the two bearings L and R and keep the same pair through testing.
@@ -22,7 +38,8 @@ Record actual dimensions in millimeters. Label the two bearings L and R and keep
 | Wheel seating face from centerline | ____ | ____ | Nominal 31.00. Seat both wheels with the intended M2 screws. |
 | Bearing outboard inner-ring face from centerline | ____ | ____ | Nominal 16.00 in the proposed fixture. Measure after seating caps. |
 | Shoulder station | ____ | ____ | Start at 16.15. Set screws position the sleeves. |
-| Total axle end play, both screws snug | ____ | — | Target 0.30 overall. Accept 0.20–0.40 if the drive stays free. |
+| Total axle end play, both screws snug | ____ | — | Set 0.30 stop to stop. Record with wheels off and on. |
+| Spring and return | ____ | ____ | Record free length and travel after release. Check both stops for coil bind, cup drag and sleeve contact. |
 
 **First print** — Make short PETG sleeve coupons with a 4.30 across-flats hex bore and 5.90, 5.95 and 6.00 outside diameters. Use the intended H2D nozzle, material, orientation and compensation. Measure each at several angles. Choose the closest freely assembled fit that turns the inner ring without visible rocking or slip. If none works, adjust and retest. Check the hex fit separately on a 4.00 across-flats printed sample. Inspect sliced corners for gaps and test for splitting. Print a shoulder sample only after measuring the inner ring. Use a removable witness mark to check contact and spin by hand.
 
@@ -74,9 +91,9 @@ The shell clears the proposed envelopes. The existing chassis cannot accept this
 
 1. Record a baseline using the wide wheels. With power disconnected, compare rolling drag under the same load with the shell installed and with equivalent weight on the bare chassis. Check tire witness marks. Disengage the motor for free-rotation tests.
 2. After coupon tests, adapt the V174 rear-drive jig for split bearing seats and relocated screws. Capture the outer rings without distorting them. Provide a recess for the shoulder and verify screw heads, tools, compound gear, cover and chassis floor clear through the entire travel. Preserve the negative-Y spring seat reaction face near −12.40. Check that the sleeve tip cannot foul the spring cup.
-3. Install the V106 gear on the bare axle first, long hub toward negative Y and steep face toward the compound. Seat the locator below the hub surface. Install the V105 seats and spring on the negative-Y side with pockets facing each other. Preserve the original 5.50–5.90 spring working space across travel and check for coil bind.
+3. Install the V106 gear on the bare axle first, long hub toward negative Y and steep face toward the compound. Seat the locator below the hub surface. Install the V105 seats and spring on the negative-Y side with pockets facing each other. Verify 5.55–5.85 mm nominal spring space over the 0.30 mm stroke and check for coil bind.
 4. From the inboard tip of each sleeve, slide the bearing up to its shoulder. Slide the two assemblies onto the hex from opposite ends, bearings toward the center. Seat them in the split mounts. Snug caps evenly. Set end play and lock both sleeve screws through the open top before fitting the shell. Mark each sleeve and axle to detect slip. Verify wheel-off retention. Fit both rims with the existing screws. Verify that the wheels seat independently of the bearing stack.
-5. With power disconnected, measure total travel against a fixed reference. Turn the compound ten revolutions each way at both limits. Expect five axle revolutions, no hard spots, gear lift, skipping or shield drag. Recheck with motor fitted. Verify the spring can bias the axle without binding.
+5. With power disconnected, use a dial indicator referenced to the jig against the axle end. Push gently to one stop, zero the indicator and move to the opposite stop. Adjust to 0.30 mm total. Release and check repeatable spring return. Turn the compound ten revolutions each way at both limits. Expect five axle revolutions, no hard spots, gear lift, skipping or shield drag. Recheck with motor fitted. Verify the spring can bias the axle without binding.
 6. Only after the jig passes, build the revised chassis and rerun full interference and shell installation checks. Bolt down all six shell mounts. Repeat the loaded roll and compare timed runs on the same surface with the same battery, wheels and weight. Inspect the sleeves and check end play again after running.
 
 **Release gate** — Record measured fits, selected coupon, retention dimensions, rolling results and any rubbing before promoting the design. Keep the approved body untouched. Publish replacement parts only after the physical checks pass.
