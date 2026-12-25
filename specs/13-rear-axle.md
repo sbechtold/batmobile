@@ -1,5 +1,10 @@
 # 13 · Rear axle
 
+## Draft • Rear bearing trial, December 28
+
+[MR106ZZ sleeve proposal and bench sheet](Rear-Axle-Bearing-Spec.md). Pending confirmation of the outside screw layout and physical measurements. Both shell envelopes passed the reference check. V160 rear seats and cap screws interfere. No print files changed.
+
+
 ## V175 • Narrow wheels for the V174 car
 
 [Wheel kit](../tools175/Batmobile-V175-Wheels.zip) · [H2D full set](../tools175/V175-H2D-Wheels.3mf) · [Assembly and tests](../tools175/README.md)

@@ -1,5 +1,10 @@
 # 11 · Axle bearings and slots
 
+## Draft • Rear bearing trial, December 28
+
+[MR106ZZ sleeve proposal and bench sheet](Rear-Axle-Bearing-Spec.md). Pending confirmation of the outside screw layout and physical measurements. Both shell envelopes passed the reference check. V160 rear seats and cap screws interfere. No print files changed.
+
+
 ## V98 • Sloped hood cavity and paired motor straps
 
 Keep axle tunnels clear through the new sloped hood cavity. Front axle swept gap to shell 1.15 mm or more at nominal centers. [Printing](../cad/cavity98/PRINT.md) · [Checks](../cad/cavity98/CLEARANCE.md) · [Evidence](../evidence/v98-cavity.txt)
