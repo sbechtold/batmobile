@@ -2,7 +2,7 @@
 
 ## Draft • Rear bearing trial, December 28
 
-[MR106ZZ sleeve proposal and bench sheet](Rear-Axle-Bearing-Spec.md). Pending confirmation of the outside screw layout and physical measurements. Both shell envelopes passed the reference check. V160 rear seats and cap screws interfere. No print files changed.
+[MR106ZZ sleeve proposal and bench sheet](Rear-Axle-Bearing-Spec.md). Use a separate recessed screw in each stepped sleeve. The Ø11 collar clears the shell by 1.12 mm radially and the Ø6 neck clears by 0.29 mm on installation. Verify thread strength, bearing lands and driver access on the jig. Both shell envelopes passed the reference check. V160 rear seats and cap screws interfere. No print files changed.
 
 
 ## V175 • Narrow wheels for the V174 car

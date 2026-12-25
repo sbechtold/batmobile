@@ -39,13 +39,13 @@ def distance(t,a,b,s,drop=False):
  k=np.clip(-(u*d).sum(2)/((d*d).sum(2)+1e-30),0,1)
  return round(float(np.linalg.norm(u+k[:,:,None]*d,axis=2).min()),5)
 for s in [-1,1]:
- for a,b,r,expected,install in [(12.8,31.2,3,.31721,.29437),(13.5,16.5,5,4.30795,4.30795),(16.45,17.9,4,3.91462,3.91462)]:
+ for a,b,r,expected,install in [(12.7,30.8,3,.31721,.29437),(13,16,5,4.804,4.804),(15.95,16.8,3.8,5.21025,5.21025),(16.4,19.2,5.5,1.118,1.118)]:
   gap=distance(p,a,b,s)-r
   drop=distance(p,a,b,s,True)-r
   print(s,a,b,'shell',round(gap,5),'drop',round(drop,5))
   assert np.allclose([gap,drop],[expected,install],atol=.001)
  for name in ['V160-chassis',f'cap-rear{s}',f'M2-caprear{s}-4.1',f'M2-caprear{s}4.1']:
-  gap=distance(obj(name),13.5,16.5,s)-5
+  gap=distance(obj(name),13,16,s)-5
   print(name,round(gap,4))
   assert abs(gap+(1.9 if name.startswith('M2') else 3))<.001
 print('V174 reference measurements reproduced')
