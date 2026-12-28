@@ -1,5 +1,10 @@
 # 24 · Front bi-cone gear
 
+## December 28, 2026 • Rear axle fastener selection
+
+[MR106ZZ prototype](Rear-Axle-Bearing-Spec.md) uses three radial M2×6 countersunk screws entering the axle, one through the bicone gear and one through each sleeve. Wheel and bearing-cap fasteners stay unchanged. The 2.40 mm collar and 4.35 mm radius gear hub require new seating and pilot checks. No production models changed.
+
+
 ## December 25, 2026 • Rear spring tensioner trial
 
 [Spring layout and Monday checks](Rear-Axle-Bearing-Spec.md#spring-tensioner-and-030-mm-travel). Preserve both V105 cups and the chassis reaction face. Set 0.30 mm total end play with the sleeve screws. The V174 assembly dimensions give 5.55–5.85 mm nominal spring space and a minimum 0.35 mm sleeve-to-cup gap. Verify return and gear engagement on the rear jig before printing the chassis. No production geometry changed.

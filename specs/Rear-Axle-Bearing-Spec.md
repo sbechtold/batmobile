@@ -1,12 +1,25 @@
 # Batmobile rear axle • MR106ZZ sleeve prototype
 
-**Design draft • December 25, 2026 • Resume Monday, December 28.** No production parts have changed. Start with two bearings, a caliper, a spare wide rear rim and the existing rear gear set. Measure the parts before choosing the shoulder diameter or printing a chassis.
+**Design draft • December 28, 2026 • Bearing trial.** No production parts have changed. Start with two bearings, a caliper, a spare wide rear rim and the existing rear gear set. Measure the parts before choosing the shoulder diameter or printing a chassis.
+
+## Radial fasteners • three M2×6 countersunk screws
+
+Use the new screws only where the fastener enters the printed axle radially. Use one through the bicone hub and one through each sleeve. Keep the existing pan-head wheel screws, bearing-cap hardware and all other fasteners unchanged. Retain 0.30 mm total axle travel.
+
+**Design hold before printing.** The sketches show the earlier headless fasteners for location only. The current hub and sleeve envelopes have not passed countersink validation. Do not drive these longer screws into the existing parts.
+
+| Interface | Starting geometry | Required verification |
+|---|---|---|
+| 14T bicone hub | Radius 4.35, locator 1.85 from the hub end | At a flush tangent seat, the 6 mm tip leaves only 0.35 mm to the far axle flat. Check hub end breakout, tooth clearance and spring cup contact. |
+| Both sleeve collars | Radius 5.50, axial width 2.40 | Same calculation leaves 1.50 mm to the far flat. All three trial head openings exceed the collar width. Redesign the seat and recheck the shell and bearing sweep. |
+
+For a centered 4 mm hex, nominal far wall = seat radius + 2.00 − overall screw length. A deeper recessed seat or pilot overrun reduces this wall further. Use clearance through the rotating part and a blind pilot in the axle. Verify tip depth, thread grip, head support, angular alignment, screw access and remaining axle strength on scrap first. The hex transmits torque. Fix the sleeve hole positions only after measuring bearing span and setting end play on the jig.
 
 ![Independent collar lock](Rear-Axle-Stepped-Sleeve.png)
 
 ## Preferred layout • independent radial screw in a stepped sleeve
 
-Each printed sleeve has a 6 mm bearing journal, a small thrust shoulder, a thicker integral locking collar inside the body and a narrow 6 mm neck through the shell. A separate recessed headless screw in each collar bears radially on a flat of the axle. The original M2×6 end screws retain the wheels only. Removing a wheel must leave the sleeve locked to the shaft.
+Each printed sleeve has a 6 mm bearing journal, a small thrust shoulder, a thicker integral locking collar inside the body and a narrow 6 mm neck through the shell. Each collar takes a countersunk M2×6 screw into the axle. The original M2×6 end screws retain the wheels only. Removing a wheel must leave the sleeve locked to the shaft.
 
 Install the bicone and spring hardware first. Slide each bearing over the inboard journal to the shoulder, then slide both sleeve assemblies onto the hex. Locate the shoulders with the bearings seated. Tighten the sleeve screws before lowering the shell. Leave tool access above the open chassis with the screw rotated upward. Keep the entire screw inside the rotating collar envelope. The chassis pockets and removable caps locate the outer rings. The shoulders limit end play against the rotating inner rings. Never load the shields.
 
@@ -14,9 +27,9 @@ Install the bicone and spring hardware first. Slide each bearing over the inboar
 
 ![Spring between the fixed chassis seat and the gear hub](Rear-Spring-Location.png)
 
-Keep the tensioner on the negative-Y side of the V106 14T bicone. From the bearing toward the gear, the stack is the fixed chassis reaction face, V105 cup, compression spring, second V105 cup and long gear hub. Point the cup pockets toward each other. Keep the M2×3 locator engaged at Y = −3.848 so the gear moves with the axle. The spring biases the axle toward positive Y. The chassis supports the first cup independently of the sleeve, bearing shield and outer ring.
+Keep the tensioner on the negative-Y side of the V106 14T bicone. From the bearing toward the gear, the stack is the fixed chassis reaction face, V105 cup, compression spring, second V105 cup and long gear hub. Point the cup pockets toward each other. Use Y = −3.848 as the starting station for the new radial M2×6 locator so the gear moves with the axle. The spring biases the axle toward positive Y. The chassis supports the first cup independently of the sleeve, bearing shield and outer ring.
 
-**Set 0.30 mm total axial travel from stop to stop.** When centered, this gives 0.15 mm each way. The spring may hold the axle at one stop when released. Set the gap with the two sleeve screws. Keep both wheel screws snug. The inner rings must remain free to rotate without being pinched between the shoulders.
+**Set 0.30 mm total axial travel from stop to stop.** When centered, this gives 0.15 mm each way. The spring may hold the axle at one stop when released. Set the gap before locating the radial pilots. Keep both wheel screws snug. The inner rings must remain free to rotate without being pinched between the shoulders.
 
 | Axle position relative to center | Spring length | Compression from 7.00 free length | Sleeve tip to mount-side cup |
 |---|---:|---:|---:|
@@ -40,7 +53,7 @@ Open as geometry, use PETG at 100%, 0.12 mm layers, 0.4 mm nozzle, solid fill an
 
 Slide a bearing onto each sleeve by hand starting with one bump. Keep clear of the base. Insert the hex bar, check for splitting and repeat the spin test with the outer ring held. Record the closest fit with no forcing, wobble or inner ring slip. These gauges have no thrust shoulder.
 
-The M2 flat-head assortment starts at 4 mm length. Rest a screw in each short gauge off the table so the tip can protrude. Record the smallest opening that seats flush without rocking. The 90° angle is a test assumption. Measure actual head OD, head height and overall length before designing the stationary cap. A flush face still requires space for the cone. Do not substitute this screw into the 2.40 mm wide rotating collar. Keep sleeve lock selection open pending hardware confirmation.
+Test an M2×6 screw in each short gauge, holding it off the table so the tip can protrude. Record the smallest opening that seats flush without rocking. The 90° angle is a test assumption. Measure head diameter, head height and overall length. A flat gauge checks the head profile only.
 
 ## Monday bench sheet
 
@@ -53,7 +66,7 @@ Record actual dimensions in millimeters. Label the two bearings L and R and keep
 | Usable inner-ring face OD, bore chamfer and shield clearance | ____ | ____ | Identify the flat rotating land with magnification. A shoulder must touch only this land. |
 | Wheel seating face from centerline | ____ | ____ | Nominal 31.00. Seat both wheels with the intended M2 screws. |
 | Bearing outboard inner-ring face from centerline | ____ | ____ | Nominal 16.00 in the proposed fixture. Measure after seating caps. |
-| Shoulder station | ____ | ____ | Start at 16.15. Set screws position the sleeves. |
+| Shoulder station | ____ | ____ | Start at 16.15. Locate the pilot holes after fitting. |
 | Total axle end play, both screws snug | ____ | — | Set 0.30 stop to stop. Record with wheels off and on. |
 | Spring and return | ____ | ____ | Record free length and travel after release. Check both stops for coil bind, cup drag and sleeve contact. |
 
@@ -64,8 +77,8 @@ Record actual dimensions in millimeters. Label the two bearings L and R and keep
 The car slows under body weight and ran worse with V175 narrow wheels. Bearing drag, shaft deflection, gear preload and tire contact remain possible causes. Compare under equal load before claiming a fix.
 
 - Use the [V174 kit](https://github.com/sbechtold/batmobile/releases/tag/v174) with V160 chassis as the reference. Restore V118 wide 16 mm rims and V122 30.25 mm rear tires, 16.72 mm overall width. Keep the approved shell, wheel openings, wheel locations, ground clearance, motor position, front axle and gear ratio unchanged.
-- Prototype components 11 and 13 on the rear only. Trial two additional M1.6×3 headless flat-point screws, one per sleeve, subject to testing. Use two uxcell MR106ZZ double-shielded bearings, two mirrored printed sleeves and one continuous printed PETG hex axle. Retain the V106 14T bicone gear, V102 compound, V105 spring seats, spring and wheel hardware. No steel shaft or separate shaft collars planned.
-- Keep the 86 mm axle, 4.00 hex across flats, 12 mm nominal engagement per rim, Ø1.65 × 5.5 pilot in each end and two recessed M2×6 wheel screws. Replace both Ø3.6 journal necks with uninterrupted hex. Keep the locator pocket at Y = −3.848 for the M2×3 headless screw. Verify actual screw engagement and rim seating without bottoming.
+- Prototype components 11 and 13 on the rear only. Use the three radial fasteners specified above. Use two uxcell MR106ZZ double-shielded bearings, two mirrored printed sleeves and one continuous printed PETG hex axle. Preserve the V106 14T tooth profile, V102 compound, V105 spring seats, spring and wheel hardware. No steel shaft or separate shaft collars planned.
+- Keep the 86 mm axle, 4.00 hex across flats, 12 mm nominal engagement per rim, Ø1.65 × 5.5 pilot in each end and two recessed M2×6 wheel screws. Replace both Ø3.6 journal necks with uninterrupted hex. Redesign the locator pocket for the radial M2×6 screw. Verify actual screw engagement and rim seating without bottoming.
 - Rear axis X = 66.88, Z = 10.125 above shell underside, or Z = 15.125 in the road-based assembly. Y = 0 is the vehicle centerline. All stations below use absolute Y on either side unless signed.
 
 ## Retention geometry
@@ -77,13 +90,13 @@ The hex transmits torque. The wheel screws seat the rims against the shaft ends.
 | Bearing centers | Y = ±14.50, spanning 13.00–16.00. Trial move 0.50 inward for collar space. |
 | Inboard tip | 12.90. Verify spring support at 12.40 and the small journal overhang at both travel limits. |
 | Shoulder face | 16.15. Trial land to 16.60. Actual OD depends on inner ring. Ø7.6 is a shell test envelope only. |
-| Integral collar | Ø11 × 2.40 wide from 16.60 to 19.00. Recessed radial screw at 17.80. |
+| Integral collar | Ø11 × 2.40 wide from 16.60 to 19.00. Reference only. Original screw station 17.80. |
 | Narrow neck | Ø6 from 19.00 to 30.60. Leave 0.40 to rim at 31.00. |
 | Sleeve overall | 17.70 long. Trial 4.30 across-flats bore throughout. |
 
 **Set end play independently of the rims.** Space the inward-facing shoulder faces 0.30 farther apart than the measured span across the two outboard inner-ring faces. Nominally 32.00 + 0.30 = 32.30. Check movement with wheels off and again with the wheel screws snug. The spring can bias the shaft to one side.
 
-**Test the collar first.** A centered M1.6 thread leaves just 0.40 of plastic to each axial edge. An M2 thread would leave 0.20. Print full collar samples and check thread formation, screw recess, flat contact, repeated tightening, slip under side load and cracking. Never drill through the axle. Reject any proud screw or crushed hex. If the joint slips or strips, revisit collar width and bearing location before buying hardware in quantity. Verify actual driver access in the new mount and clearance through a complete revolution.
+**Test both joints first.** Use sacrificial axle and hub samples. Reject cracks, stripping, sleeve slip, a proud screw, a bottomed tip or any drag over a full rotation at both travel limits.
 
 At Ø6 with a 4.30 hex opening, minimum theoretical corner wall is about 0.52 mm. A loose hex sleeve may add little bending stiffness. Check runout, relative slip, wall integrity and loaded deflection. Reject the sleeve if it cracks, rubs the shield, walks, or binds. If the inner ring has insufficient usable land, pause and revise retention before continuing.
 
@@ -107,8 +120,8 @@ The shell clears the proposed envelopes. The existing chassis cannot accept this
 
 1. Record a baseline using the wide wheels. With power disconnected, compare rolling drag under the same load with the shell installed and with equivalent weight on the bare chassis. Check tire witness marks. Disengage the motor for free-rotation tests.
 2. After coupon tests, adapt the V174 rear-drive jig for split bearing seats and relocated screws. Capture the outer rings without distorting them. Provide a recess for the shoulder and verify screw heads, tools, compound gear, cover and chassis floor clear through the entire travel. Preserve the negative-Y spring seat reaction face near −12.40. Check that the sleeve tip cannot foul the spring cup.
-3. Install the V106 gear on the bare axle first, long hub toward negative Y and steep face toward the compound. Seat the locator below the hub surface. Install the V105 seats and spring on the negative-Y side with pockets facing each other. Verify 5.55–5.85 mm nominal spring space over the 0.30 mm stroke and check for coil bind.
-4. From the inboard tip of each sleeve, slide the bearing up to its shoulder. Slide the two assemblies onto the hex from opposite ends, bearings toward the center. Seat them in the split mounts. Snug caps evenly. Set end play and lock both sleeve screws through the open top before fitting the shell. Mark each sleeve and axle to detect slip. Verify wheel-off retention. Fit both rims with the existing screws. Verify that the wheels seat independently of the bearing stack.
+3. Install the revised V106-based gear on the bare axle first, long hub toward negative Y and steep face toward the compound. Seat the locator below the hub surface. Install the V105 seats and spring on the negative-Y side with pockets facing each other. Verify 5.55–5.85 mm nominal spring space over the 0.30 mm stroke and check for coil bind.
+4. From the inboard tip of each sleeve, slide the bearing up to its shoulder. Slide the two assemblies onto the hex from opposite ends, bearings toward the center. Seat them in the split mounts. Snug caps evenly. Check end play and lock both sleeve screws through the open top before fitting the shell. Mark each sleeve and axle to detect slip. Verify wheel-off retention. Fit both rims with the existing screws. Verify that the wheels seat independently of the bearing stack.
 5. With power disconnected, use a dial indicator referenced to the jig against the axle end. Push gently to one stop, zero the indicator and move to the opposite stop. Adjust to 0.30 mm total. Release and check repeatable spring return. Turn the compound ten revolutions each way at both limits. Expect five axle revolutions, no hard spots, gear lift, skipping or shield drag. Recheck with motor fitted. Verify the spring can bias the axle without binding.
 6. Only after the jig passes, build the revised chassis and rerun full interference and shell installation checks. Bolt down all six shell mounts. Repeat the loaded roll and compare timed runs on the same surface with the same battery, wheels and weight. Inspect the sleeves and check end play again after running.
 
