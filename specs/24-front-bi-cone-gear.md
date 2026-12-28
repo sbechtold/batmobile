@@ -1,5 +1,10 @@
 # 24 · Front bi-cone gear
 
+## December 28 • Rear bench prototype A
+
+[Trial kit](../tools/rear-sleeves/trial/MR106ZZ-Rear-Trial-A.zip) · [Printing and assembly](../tools/rear-sleeves/trial/START-HERE.md). This bench revision supersedes the preliminary dimensions below for this trial only. Keep V174 in production until physical validation. Two MR106ZZ bearings at ±14.45, inboard stops, sleeve shoulders at ±16.10 and 0.30 total end play. Three radial countersunk M2×6 screws at −3.55 and ±17.20. Keep wheel and cap hardware. Test the open-sided seats and partial bearing pockets on the jig. Hold the chassis until it passes. No shell changes.
+
+
 ## December 28, 2026 • Rear axle fastener selection
 
 [MR106ZZ prototype](Rear-Axle-Bearing-Spec.md) uses three radial M2×6 countersunk screws entering the axle, one through the bicone gear and one through each sleeve. Wheel and bearing-cap fasteners stay unchanged. The 2.40 mm collar and 4.35 mm radius gear hub require new seating and pilot checks. No production models changed.

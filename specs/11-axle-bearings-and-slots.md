@@ -1,5 +1,10 @@
 # 11 · Axle bearings and slots
 
+## December 28 • Rear bench prototype A
+
+[Trial kit](../tools/rear-sleeves/trial/MR106ZZ-Rear-Trial-A.zip) · [Printing and assembly](../tools/rear-sleeves/trial/START-HERE.md). This bench revision supersedes the preliminary dimensions below for this trial only. Keep V174 in production until physical validation. Two MR106ZZ bearings at ±14.45, inboard stops, sleeve shoulders at ±16.10 and 0.30 total end play. Three radial countersunk M2×6 screws at −3.55 and ±17.20. Keep wheel and cap hardware. Test the open-sided seats and partial bearing pockets on the jig. Hold the chassis until it passes. No shell changes.
+
+
 ## Draft • Rear bearing trial, December 28
 
 [MR106ZZ sleeve proposal and bench sheet](Rear-Axle-Bearing-Spec.md). Use a separate recessed screw in each stepped sleeve. The Ø11 collar clears the shell by 1.12 mm radially and the Ø6 neck clears by 0.29 mm on installation. Verify thread strength, bearing lands and driver access on the jig. Both shell envelopes passed the reference check. V160 rear seats and cap screws interfere. No print files changed.

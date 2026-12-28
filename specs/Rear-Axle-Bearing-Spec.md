@@ -1,5 +1,10 @@
 # Batmobile rear axle • MR106ZZ sleeve prototype
 
+## December 28 • Rear bench prototype A
+
+[Trial kit](../tools/rear-sleeves/trial/MR106ZZ-Rear-Trial-A.zip) · [Printing and assembly](../tools/rear-sleeves/trial/START-HERE.md). This bench revision supersedes the preliminary dimensions below for this trial only. Keep V174 in production until physical validation. Two MR106ZZ bearings at ±14.45, inboard stops, sleeve shoulders at ±16.10 and 0.30 total end play. Three radial countersunk M2×6 screws at −3.55 and ±17.20. Keep wheel and cap hardware. Test the open-sided seats and partial bearing pockets on the jig. Hold the chassis until it passes. No shell changes.
+
+
 **Design draft • December 28, 2026 • Bearing trial.** No production parts have changed. Start with two bearings, a caliper, a spare wide rear rim and the existing rear gear set. Measure the parts before choosing the shoulder diameter or printing a chassis.
 
 ## Radial fasteners • three M2×6 countersunk screws
