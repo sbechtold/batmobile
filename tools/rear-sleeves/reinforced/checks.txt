@@ -1,0 +1,27 @@
+Shell verified 8cd00918bb72cecac510cd1e8ef6199b69ff897d55506fccd24ab5c7eb5b1954
+Y 15.15 19.25 radius 6.27 side -1 installed radial envelope margin 0.2978
+Y 15.15 19.25 radius 6.27 side -1 drop radial envelope margin 0.2978
+Y 15.15 19.25 radius 6.27 side 1 installed radial envelope margin 0.2978
+Y 15.15 19.25 radius 6.27 side 1 drop radial envelope margin 0.2978
+Y 12.72 30.75 radius 3.01 side -1 installed radial envelope margin 0.3072
+Y 12.72 30.75 radius 3.01 side -1 drop radial envelope margin 0.2844
+Y 12.72 30.75 radius 3.01 side 1 installed radial envelope margin 0.3072
+Y 12.72 30.75 radius 3.01 side 1 drop radial envelope margin 0.2844
+Y 15.05 19.35 radius 6.36 side -1 installed radial envelope margin 0.108
+Y 15.05 19.35 radius 6.36 side -1 drop radial envelope margin 0.108
+Y 15.05 19.35 radius 6.36 side 1 installed radial envelope margin 0.108
+Y 15.05 19.35 radius 6.36 side 1 drop radial envelope margin 0.108
+Diameter 5.9 Volume A/B 349.524 476.017
+Cone area within modeled screw head A/B mm2 6.747 10.253
+Flat shoulder mm2 10.049
+Sleeve-B-5.90 True 1 [12.52  12.438 17.73 ]
+Diameter 5.95 Volume A/B 356.422 482.869
+Cone area within modeled screw head A/B mm2 6.747 10.253
+Flat shoulder mm2 9.584
+Sleeve-B-5.95 True 1 [12.52  12.438 17.73 ]
+Reference-A True 1 [10.7  11.4  17.73]
+Diameter 6.0 Volume A/B 363.378 489.778
+Cone area within modeled screw head A/B mm2 6.747 10.253
+Flat shoulder mm2 9.115
+Sleeve-B-6.00 True 1 [12.52  12.438 17.73 ]
+Flat thrust faces Y +/-16.10. Fixed bearing centers +/-14.45. Total travel 0.30.

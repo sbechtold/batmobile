@@ -1,5 +1,10 @@
 # 13 · Rear axle
 
+## December 28 • Reinforced sleeves B
+
+[Print one matched pair](../tools/rear-sleeves/reinforced/MR106ZZ-Reinforced-Sleeves-B.zip) · [Instructions](../tools/rear-sleeves/reinforced/README.md). Replace only the two Trial A sleeves. Preserve bearing centers ±14.45, flat shoulder planes ±16.10, 0.30 total end play, M2×6 radial locks and the unchanged shell. The 12.52 mm collar surrounds a 10.64 mm relief to clear the stationary bearing ring. Three journal sizes passed the nominal digital checks. Modeled cone area increased from 6.747 to 10.253 mm². Minimum nominal radial screw envelope margin is 0.108 mm. Confirm actual screw seating, ring clearance, retention, free rotation and return under spring load before powering.
+
+
 ## December 28 • Rear bench prototype A
 
 [Trial kit](../tools/rear-sleeves/trial/MR106ZZ-Rear-Trial-A.zip) · [Printing and assembly](../tools/rear-sleeves/trial/START-HERE.md). This bench revision supersedes the preliminary dimensions below for this trial only. Keep V174 in production until physical validation. Two MR106ZZ bearings at ±14.45, inboard stops, sleeve shoulders at ±16.10 and 0.30 total end play. Three radial countersunk M2×6 screws at −3.55 and ±17.20. Keep wheel and cap hardware. Test the open-sided seats and partial bearing pockets on the jig. Hold the chassis until it passes. No shell changes.
