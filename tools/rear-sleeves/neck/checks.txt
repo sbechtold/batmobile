@@ -1,0 +1,21 @@
+V174 shell hash verified 8cd00918bb72cecac510cd1e8ef6199b69ff897d55506fccd24ab5c7eb5b1954
+Rear-axle-C True 1 [ 4.619 86.     4.   ]
+Nominal OD, square land area, cone surface (mm2) 5.9 10.049 6.536
+Sleeve-C-5.90 True 1 [ 6.9   6.9  17.73]
+Nominal OD, square land area, cone surface (mm2) 5.95 9.584 6.704
+Sleeve-C-5.95 True 1 [ 6.9   6.9  17.73]
+Nominal OD, square land area, cone surface (mm2) 6.0 9.115 7.198
+Sleeve-C-6.00 True 1 [ 6.9   6.9  17.73]
+Side -1 installed neck / shoulder / inboard / throat radial margins [0.3172 5.6793 2.9578 0.0931]
+Middle at 24 mm, balanced seat interference at screw center 0.06
+Surface seat at 3 mm radius, head interference at 19.50 0.109
+Side -1 drop neck / shoulder / inboard / throat radial margins [0.2944 5.6793 2.9578 0.0931]
+Middle at 24 mm, balanced seat interference at screw center 0.085
+Surface seat at 3 mm radius, head interference at 19.50 0.109
+Side 1 installed neck / shoulder / inboard / throat radial margins [0.3172 5.6793 2.9578 0.0931]
+Middle at 24 mm, balanced seat interference at screw center 0.06
+Surface seat at 3 mm radius, head interference at 19.50 0.109
+Side 1 drop neck / shoulder / inboard / throat radial margins [0.2944 5.6793 2.9578 0.0931]
+Middle at 24 mm, balanced seat interference at screw center 0.085
+Surface seat at 3 mm radius, head interference at 19.50 0.109
+Bearing center 14.45, face 15.95, stop 16.10. End travel 0.30 total.

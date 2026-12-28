@@ -1,5 +1,12 @@
 # 11 · Axle bearings and slots
 
+## December 28 • Through-screw Trial C
+
+[Bench kit](../tools/rear-sleeves/neck/MR106ZZ-Through-Screw-C.zip) · [Instructions](../tools/rear-sleeves/neck/README.md) · [Checks](../tools/rear-sleeves/neck/checks.txt)
+
+Use the matched axle and sleeves together. The M2×6 locks move onto the narrow section at ±18.30 mm with Ø1.65 mm through pilots. Bearing centers ±14.45 mm, square stops ±16.10 mm and spring travel 0.30 mm remain unchanged. All three sizes passed mesh and nominal rotation checks with at least 0.093 mm radial margin against the unchanged V174 shell. Assumes Ø4 mm heads with a 90° cone. Confirm actual screw seating, retention and loaded clearance before powered testing. Kit SHA256 34cd78557460191237ff0659209d1690e21fb0840098f951d8126d0e7f50a8cc.
+
+
 ## December 28 • Reinforced sleeves B
 
 [Print one matched pair](../tools/rear-sleeves/reinforced/MR106ZZ-Reinforced-Sleeves-B.zip) · [Instructions](../tools/rear-sleeves/reinforced/README.md). Replace only the two Trial A sleeves. Preserve bearing centers ±14.45, flat shoulder planes ±16.10, 0.30 total end play, M2×6 radial locks and the unchanged shell. The 12.52 mm collar surrounds a 10.64 mm relief to clear the stationary bearing ring. Three journal sizes passed the nominal digital checks. Modeled cone area increased from 6.747 to 10.253 mm². Minimum nominal radial screw envelope margin is 0.108 mm. Confirm actual screw seating, ring clearance, retention, free rotation and return under spring load before powering.
