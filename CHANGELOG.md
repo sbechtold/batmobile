@@ -1,5 +1,9 @@
 # Change record
 
+## December 28, 2026 • MR106ZZ fit plate
+
+[Seven test pieces](tools/rear-sleeves/bench/MR106ZZ-Fit-Test.3mf) for bearing, hex and M2 countersink fit. All seven passed mesh and nominal dimension checks. Physical fit, head angle and screw assignment are pending. Production models unchanged.
+
 ## December 25, 2026 • Rear spring tensioner trial
 
 [Spring layout and Monday checks](specs/Rear-Axle-Bearing-Spec.md#spring-tensioner-and-030-mm-travel). Preserve both V105 cups and the chassis reaction face. Set 0.30 mm total end play with the sleeve screws. The V174 assembly dimensions give 5.55–5.85 mm nominal spring space and a minimum 0.35 mm sleeve-to-cup gap. Verify return and gear engagement on the rear jig before printing the chassis. No production geometry changed.

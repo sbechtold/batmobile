@@ -26,6 +26,22 @@ Keep the tensioner on the negative-Y side of the V106 14T bicone. From the beari
 
 These are nominal dimensions. At center, the reaction face at Y = −12.40 and the hub face at Y ≈ −5.698 leave 6.702 mm. Subtract the two 0.50 mm cup floors. The sleeve tip starts at Y = −12.90. Check the actual spring free length, coil clearance and cup drag on the jig. Spring force and loaded gear engagement remain unverified.
 
+## December 28 • Hardware fit test
+
+[H2D fit plate](../tools/rear-sleeves/bench/MR106ZZ-Fit-Test.3mf) · [Mesh checks and SHA-256](../tools/rear-sleeves/bench/results.txt)
+
+Open as geometry, use PETG at 100%, 0.12 mm layers, 0.4 mm nozzle, solid fill and no supports. Keep the hex bar on a flat and the sleeves upright. Check the thin walls in preview. Count the bumps around each base after cooling.
+
+| Bumps | Tall sleeve OD | Short M2 countersink opening |
+|---|---:|---:|
+| 1 | 5.90 | 3.8 |
+| 2 | 5.95 | 4.2 |
+| 3 | 6.00 | 4.6 |
+
+Slide a bearing onto each sleeve by hand starting with one bump. Keep clear of the base. Insert the hex bar, check for splitting and repeat the spin test with the outer ring held. Record the closest fit with no forcing, wobble or inner ring slip. These gauges have no thrust shoulder.
+
+The M2 flat-head assortment starts at 4 mm length. Rest a screw in each short gauge off the table so the tip can protrude. Record the smallest opening that seats flush without rocking. The 90° angle is a test assumption. Measure actual head OD, head height and overall length before designing the stationary cap. A flush face still requires space for the cone. Do not substitute this screw into the 2.40 mm wide rotating collar. Keep sleeve lock selection open pending hardware confirmation.
+
 ## Monday bench sheet
 
 Record actual dimensions in millimeters. Label the two bearings L and R and keep the same pair through testing.

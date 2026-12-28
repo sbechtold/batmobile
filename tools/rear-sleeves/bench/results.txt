@@ -1,0 +1,8 @@
+1 bump - 5.90 mm 4320 triangles, closed and oriented
+2 bump - 5.95 mm 4320 triangles, closed and oriented
+3 bump - 6.00 mm 4320 triangles, closed and oriented
+4.00 mm hex axle 20 triangles, closed and oriented
+1 bump - M2 seat 3.8 mm 1600 triangles, closed and oriented
+2 bump - M2 seat 4.2 mm 1600 triangles, closed and oriented
+3 bump - M2 seat 4.6 mm 1600 triangles, closed and oriented
+08ee56491d820b01a58b75d50774869ee26e15cd9258eb56a38b895536cad168 MR106ZZ-Fit-Test.3mf
