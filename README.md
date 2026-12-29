@@ -1,5 +1,12 @@
 # 1989 Batmobile · motorized print project
 
+## December 29 • Rear bearing conversion E • Physical trial
+
+[Four-part print kit](tools/rear-sleeves/captive/MR106ZZ-Rear-Captive-E.zip) · [Assembly](tools/rear-sleeves/captive/START-HERE.md) · [CAD checks](tools/rear-sleeves/captive/result.txt)
+
+Use E as a matched conversion for V174 with V175 wheels. Keep V102 and its cover. The V160-derived chassis and matching caps capture MR106ZZ outer rings on both faces at ±14.45 mm. The single Ø5.90 mm shaft includes the V106 tooth profile, flat inboard stops and hex ends. Remove the spring, cups, axle locks and separate bevel. Centered play is 0.15 mm, up to 0.25 mm with outer ring movement. Use four M2×8 cap screws and the two original wheel screws. Production parts remain available below.
+
+
 ## V175 • Narrow wheels for the V174 car
 
 [Wheel kit](tools175/Batmobile-V175-Wheels.zip) · [H2D full set](tools175/V175-H2D-Wheels.3mf) · [Assembly and tests](tools175/README.md)

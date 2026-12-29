@@ -1,5 +1,12 @@
 # Batmobile rear axle • MR106ZZ sleeve prototype
 
+## December 29 • Rear bearing conversion E • Physical trial
+
+[Four-part print kit](../tools/rear-sleeves/captive/MR106ZZ-Rear-Captive-E.zip) · [Assembly](../tools/rear-sleeves/captive/START-HERE.md) · [CAD checks](../tools/rear-sleeves/captive/result.txt)
+
+Use E as a matched conversion for V174 with V175 wheels. Keep V102 and its cover. The V160-derived chassis and matching caps capture MR106ZZ outer rings on both faces at ±14.45 mm. The single Ø5.90 mm shaft includes the V106 tooth profile, flat inboard stops and hex ends. Remove the spring, cups, axle locks and separate bevel. Centered play is 0.15 mm, up to 0.25 mm with outer ring movement. Use four M2×8 cap screws and the two original wheel screws. Production parts remain available below.
+
+
 ## Trial D • Curved seat calibration only
 
 [Plate](../tools/rear-sleeves/seats/MR106ZZ-Seat-Test-D.3mf) · [Method](../tools/rear-sleeves/seats/README.md) · [Checks](../tools/rear-sleeves/seats/checks.txt)

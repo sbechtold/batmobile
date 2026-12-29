@@ -1,0 +1,42 @@
+V174 shell verified 8cd00918bb72cecac510cd1e8ef6199b69ff897d55506fccd24ab5c7eb5b1954
+Chassis-E (-153.1800030517578, -33.652950286865234, -10.125, 27.569996948242192, 33.652950286865234, 7.5) 1
+Chassis-E True 1 [180.75   67.306  17.625]
+Cap-Straight (-8.98, -17.15, 0.0, 8.98, -10.14, 6.5) 1
+Cap-Straight True 1 [17.96  6.5   7.01]
+Cap-Offset (-6.48, 8.850000000000001, 0.0, 8.98, 17.15, 6.5) 1
+Cap-Offset True 1 [15.46  6.5   8.3 ]
+Axle-14T (-6.199465637207027, -43.0, -6.122185707092285, 6.199460144042973, 43.0, 6.122184753417969) 1
+Axle-14T True 1 [12.399 86.    12.244]
+shell -1 0 6.4 10.788130000000002
+shell -1 6.4 12.99 8.88392
+shell -1 12.9 16 4.80411
+shell -1 16 30.73 0.3443699999999996
+shell -1 30.73 32.87 15.192659999999998
+roof gap 0.9149074877687191
+roof gap 0.47810747944265586
+roof gap 0.4509074709183496
+roof gap 0.8242510379318286
+shell 1 0 6.4 10.788130000000002
+shell 1 6.4 12.99 8.88392
+shell 1 12.9 16 4.80411
+shell 1 16 30.73 0.3443699999999996
+shell 1 30.73 32.87 15.192659999999998
+roof gap 0.91490748776872
+roof gap 0.47810747944265586
+roof gap 0.4509074709183487
+roof gap 0.8242510379318286
+309 positions without driven tooth overlap, 103 compound vs mount
+M2 pilot and drive path 6.85 -12.27
+M2 pilot and drive path -6.85 -12.27
+M2 pilot and drive path 6.85 12.27
+M2 pilot and drive path -4.55 10.98
+Chassis-E watertight True euler -18 edges 41991
+Cap-Straight watertight True euler -2 edges 3702
+Cap-Offset watertight True euler -2 edges 3609
+Axle-14T watertight True euler 2 edges 14490
+V175 rear tire cylinder margin -1 1.435
+V175 rear tire cylinder margin 1 1.435
+Optional-Seat-Test True 1 [22.    36.    11.875]
+Continuous rotating envelope clear bearing seat
+Continuous rotating envelope clear shoulder
+Continuous rotating envelope clear shaft

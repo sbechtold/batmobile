@@ -1,5 +1,12 @@
 # 24 · Front bi-cone gear
 
+## December 29 • Rear bearing conversion E • Physical trial
+
+[Four-part print kit](../tools/rear-sleeves/captive/MR106ZZ-Rear-Captive-E.zip) · [Assembly](../tools/rear-sleeves/captive/START-HERE.md) · [CAD checks](../tools/rear-sleeves/captive/result.txt)
+
+Use E as a matched conversion for V174 with V175 wheels. Keep V102 and its cover. The V160-derived chassis and matching caps capture MR106ZZ outer rings on both faces at ±14.45 mm. The single Ø5.90 mm shaft includes the V106 tooth profile, flat inboard stops and hex ends. Remove the spring, cups, axle locks and separate bevel. Centered play is 0.15 mm, up to 0.25 mm with outer ring movement. Use four M2×8 cap screws and the two original wheel screws. Production parts remain available below.
+
+
 ## December 28 • Rear bench prototype A
 
 [Trial kit](../tools/rear-sleeves/trial/MR106ZZ-Rear-Trial-A.zip) · [Printing and assembly](../tools/rear-sleeves/trial/START-HERE.md). This bench revision supersedes the preliminary dimensions below for this trial only. Keep V174 in production until physical validation. Two MR106ZZ bearings at ±14.45, inboard stops, sleeve shoulders at ±16.10 and 0.30 total end play. Three radial countersunk M2×6 screws at −3.55 and ±17.20. Keep wheel and cap hardware. Test the open-sided seats and partial bearing pockets on the jig. Hold the chassis until it passes. No shell changes.

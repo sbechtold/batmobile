@@ -1,5 +1,14 @@
 # Change record
 
+## December 29 • Rear bearing conversion E • Physical trial
+
+[Four-part print kit](tools/rear-sleeves/captive/MR106ZZ-Rear-Captive-E.zip) · [Assembly](tools/rear-sleeves/captive/START-HERE.md) · [CAD checks](tools/rear-sleeves/captive/result.txt)
+
+Use E as a matched conversion for V174 with V175 wheels. Keep V102 and its cover. The V160-derived chassis and matching caps capture MR106ZZ outer rings on both faces at ±14.45 mm. The single Ø5.90 mm shaft includes the V106 tooth profile, flat inboard stops and hex ends. Remove the spring, cups, axle locks and separate bevel. Centered play is 0.15 mm, up to 0.25 mm with outer ring movement. Use four M2×8 cap screws and the two original wheel screws. Production parts remain available below.
+
+Verified four closed parts plus the optional fit section, both 3MF plates, V174 shell hash, 0.344 mm shaft and 0.450 mm roof margins, 309 gear samples and pilot paths. Check printed retention, bearing shield clearance, loaded gear mesh and rolling resistance physically. ZIP SHA256 fba6bc8b0eeb9529c7a1a9d459261143e46611992bedf0052712f8955f55291f.
+
+
 ## Trial D • Curved seat calibration only
 
 [Plate](tools/rear-sleeves/seats/MR106ZZ-Seat-Test-D.3mf) · [Method](tools/rear-sleeves/seats/README.md) · [Checks](tools/rear-sleeves/seats/checks.txt)
