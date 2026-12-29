@@ -1,5 +1,12 @@
 # 24 · Front bi-cone gear
 
+## December 29 • Axle G for the E conversion
+
+[Single replacement axle](../tools/rear-sleeves/shift/Rear-Axle-G-14T-0.425mm.stl) · [Mesh checks](../tools/rear-sleeves/shift/checks.txt)
+
+Shift only the bicone +0.425 mm toward the compound gear to address skipping. Use existing E chassis and E or F caps. Print upright with the long hub down, a wide brim and the previous PETG fit settings. Check support placement and turn by hand before power. At 309 poses the minimum simulated unloaded clearance was 0.047 mm. Forced rotation reached flank interference in both directions at 78 sampled poses. Verify vertical layer strength and engagement under load physically. SHA256 d135e6cf9a5f80d5a969e795114530c4471b4ed0dfddcc375e904099c283b4a9.
+
+
 ## December 29 • Rear bearing conversion E • Physical trial
 
 [Four-part print kit](../tools/rear-sleeves/captive/MR106ZZ-Rear-Captive-E.zip) · [Assembly](../tools/rear-sleeves/captive/START-HERE.md) · [CAD checks](../tools/rear-sleeves/captive/result.txt)

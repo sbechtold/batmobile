@@ -1,0 +1,9 @@
+V174 shell verified 8cd00918bb72cecac510cd1e8ef6199b69ff897d55506fccd24ab5c7eb5b1954
+Rear-Axle-G-14T-0.425mm True 1 [12.399 12.244 86.   ]
+Watertight solid, shaft unchanged beyond hub. SHA256 d135e6cf9a5f80d5a969e795114530c4471b4ed0dfddcc375e904099c283b4a9
+Shell envelope clearance -1 10.788130000000002
+Shell envelope clearance 1 10.788130000000002
+Axial shift, poses, min/max unloaded spacing mm 0 103 0.08663 0.12153
+Axial shift, poses, min/max unloaded spacing mm -0.125 103 0.11639 0.17339
+Axial shift, poses, min/max unloaded spacing mm 0.125 103 0.04703 0.06438
+At 26 phases per position a forced 4-degree axle turn with pinion held reaches interference in both directions. No load or strength test.
