@@ -1,0 +1,12 @@
+V174 8cd00918bb72cecac510cd1e8ef6199b69ff897d55506fccd24ab5c7eb5b1954
+1 ring - test only [ 6.9   6.9  17.73]
+2 ring - test only [ 6.9   6.9  17.73]
+3 ring - test only [ 6.9   6.9  17.73]
+Stub 1 [ 4.619 27.     4.   ]
+Stub 2 [ 4.619 27.     4.   ]
+Stub 3 [ 4.619 27.     4.   ]
+Side -1 drop False conditional radial margins 2.9884 0.1251
+Side -1 drop True conditional radial margins 2.9884 0.1251
+Side 1 drop False conditional radial margins 2.9884 0.1251
+Side 1 drop True conditional radial margins 2.9884 0.1251
+54b0045dd75136cd24bfd62edf0b1ba462b83532ae90f7edb017fd7b3bff2089

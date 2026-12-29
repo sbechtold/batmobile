@@ -1,5 +1,12 @@
 # Change record
 
+## Trial D • Curved seat calibration only
+
+[Plate](tools/rear-sleeves/seats/MR106ZZ-Seat-Test-D.3mf) · [Method](tools/rear-sleeves/seats/README.md) · [Checks](tools/rear-sleeves/seats/checks.txt)
+
+Bearing trial selected 5.90 mm. The 3.75 mm head, 5.88 mm long screw stood about 0.10 mm proud on the flat 4.60 mm coupon. Compare three seat depths on matched short axle samples before revising production parts. Six closed meshes passed. The conditional screw margin is 0.125 mm radially with 0.15–0.25 mm crown recess at nominal alignment. Physical seating and strength remain unverified. Keep identification rings out of the car.
+
+
 ## December 28 • Through-screw Trial C
 
 [Bench kit](tools/rear-sleeves/neck/MR106ZZ-Through-Screw-C.zip) · [Instructions](tools/rear-sleeves/neck/README.md) · [Checks](tools/rear-sleeves/neck/checks.txt)
