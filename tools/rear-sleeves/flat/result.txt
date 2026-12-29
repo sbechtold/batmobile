@@ -1,0 +1,30 @@
+V174 shell verified 8cd00918bb72cecac510cd1e8ef6199b69ff897d55506fccd24ab5c7eb5b1954
+Cap-Straight-F True 1 [19.8   7.93  6.5 ]
+Bed contact mm2 75.6 connected sections 1
+New ear roof clearance bound 0.34448955530647574
+Cap-Offset-F True 1 [16.38  9.22  6.5 ]
+Bed contact mm2 69.88 connected sections 1
+New ear roof clearance bound 0.3444895553064766
+shell -1 0 6.4 10.788130000000002
+shell -1 6.4 12.99 8.88392
+shell -1 12.9 16 4.80411
+shell -1 16 30.73 0.3443699999999996
+shell -1 30.73 32.87 15.192659999999998
+roof gap 0.9149074877687191
+roof gap 0.47810747944265586
+roof gap 0.4509074709183496
+roof gap 0.8242510379318286
+shell 1 0 6.4 10.788130000000002
+shell 1 6.4 12.99 8.88392
+shell 1 12.9 16 4.80411
+shell 1 16 30.73 0.3443699999999996
+shell 1 30.73 32.87 15.192659999999998
+roof gap 0.91490748776872
+roof gap 0.47810747944265586
+roof gap 0.4509074709183487
+roof gap 0.8242510379318286
+309 positions without driven tooth overlap, 103 compound vs mount
+M2 pilot and drive path 6.85 -12.27
+M2 pilot and drive path -6.85 -12.27
+M2 pilot and drive path 6.85 12.27
+M2 pilot and drive path -4.55 10.98

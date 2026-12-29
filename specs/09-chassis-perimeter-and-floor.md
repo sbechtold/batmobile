@@ -1,5 +1,12 @@
 # 09 · Chassis perimeter and floor
 
+## December 29 • Flat cap update F for conversion E
+
+[Replacement pair](../tools/rear-sleeves/flat/Flat-Bearing-Caps-F.zip) · [Printing](../tools/rear-sleeves/flat/START-HERE.md) · [Checks](../tools/rear-sleeves/flat/result.txt)
+
+Use F in place of the two caps on the E plate. Raised ears provide a single flat bed contact face per cap with bearing cradles up. The original M2×8 seats, E chassis, axle, bearings and shell remain unchanged. Verified watertight parts, screw access, at least 0.344 mm nominal clearance above the new ears and 309 gear positions. Check screw recess bridges in slice preview and verify fit physically. ZIP SHA256 edb68767b0b3d793342aec03b534b3fbab9b283318c20bea93c94c7867be97d5.
+
+
 ## December 29 • Rear bearing conversion E • Physical trial
 
 [Four-part print kit](../tools/rear-sleeves/captive/MR106ZZ-Rear-Captive-E.zip) · [Assembly](../tools/rear-sleeves/captive/START-HERE.md) · [CAD checks](../tools/rear-sleeves/captive/result.txt)
