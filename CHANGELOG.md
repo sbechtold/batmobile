@@ -1,5 +1,12 @@
 # Change record
 
+## V176 · Final print set · December 31
+
+[Two gears for PETG-CF](kit176/V176-PETG-CF-Gears.3mf) · [Assembly and calibration](kit176/Drive.md) · [Kit and rebuild instructions](kit176/README.md)
+
+Use the V174 shell, E chassis, F rear caps, I floating hex and sleeves, V175 narrow wheels, V95 front, V102 compound, V106 bicone and one V105 spring seat. The two-gear plate preserves all 6,060 and 4,438 triangles respectively. Assign PETG-CF to both models. The 43-entry offline kit passed source and output checks. The I axle showed initial improvement. Check printed backlash, loaded rolling and gear wear before extended use. The approved exterior is unchanged.
+
+
 ## December 31 • Trial I • V175 narrow rear wheels only
 
 [Three-piece print kit](tools/rear-sleeves/narrow/Rear-I-Narrow.zip) · [Assembly](tools/rear-sleeves/narrow/START-HERE.md) · [Checks](tools/rear-sleeves/narrow/checks.txt)

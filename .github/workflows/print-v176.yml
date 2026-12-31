@@ -1,0 +1,32 @@
+name: Publish V176 print kit
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/print-v176.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Assemble matched components and publish once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release download v174 -p Batmobile-V174-Complete.zip
+          cp kit176/V176-PETG-CF-Gears.3mf /tmp/plate.3mf
+          python3 kit176/build.py
+          python3 - <<'PY'
+          import zipfile
+          a,b=map(zipfile.ZipFile,['/tmp/plate.3mf','kit176/V176-PETG-CF-Gears.3mf'])
+          assert a.namelist()==b.namelist() and all(a.read(n)==b.read(n) for n in a.namelist())
+          PY
+          cd kit176
+          sha256sum Batmobile-V176-Complete.zip V176-PETG-CF-Gears.3mf > SHA256SUMS.txt
+          gh release create v176 --target "$GITHUB_SHA" --title 'V176 · Final print kit and PETG-CF gears' --notes-file README.md Batmobile-V176-Complete.zip V176-PETG-CF-Gears.3mf SHA256SUMS.txt
+          gh release view v176 --json assets,tagName,url
