@@ -1,5 +1,12 @@
 # 1989 Batmobile · motorized print project
 
+## December 31 • Trial I • V175 narrow rear wheels only
+
+[Three-piece print kit](tools/rear-sleeves/narrow/Rear-I-Narrow.zip) · [Assembly](tools/rear-sleeves/narrow/START-HERE.md) · [Checks](tools/rear-sleeves/narrow/checks.txt)
+
+Extend the Ø5.90 barrels 2.25 mm toward the V175 rims, leaving 0.15 mm exposed hex per side. Move H's notch another 0.050 mm toward the compound for a nominal +0.475 mm engaged gear offset. Retain H assembly order, E chassis, F caps, one V105 cup and the V106 gear. Travel is 0.30 mm with bearings seated outward and 0.20 mm centered. Verified mesh integrity, rim and shell clearance and 721 gear positions. Extreme modeled clearance is 0.019 mm. Bench check binding, flex and spring return before power. Kit SHA256 841f37ac3ba11101caa5596e30e58faca9b6827ee6edd37b4d880e179e9027f2.
+
+
 ## December 30 • Trial H • Floating hex and original V106
 
 [Two sleeves and one shaft](tools/rear-sleeves/floating/Rear-H-2-Sleeves-Hex.zip) · [Assembly](tools/rear-sleeves/floating/START-HERE.md) · [Checks](tools/rear-sleeves/floating/final.txt)

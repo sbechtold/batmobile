@@ -1,0 +1,36 @@
+V174 shell verified 8cd00918bb72cecac510cd1e8ef6199b69ff897d55506fccd24ab5c7eb5b1954
+Sleeve-I True 1 [ 6.9  6.9 31.3]
+Hex-I True 1 [ 4.619 34.2    4.   ]
+locator -3.8483901023864746 pilot offset -3.5233901023864744 from short end 13.576609897613526
+E chassis F caps V106 14T V102 7T V105 seats V175 wheel envelope
+outboard offsets, shaft play, minimum drive overlap 0 0 0.2 5.3
+outboard offsets, shaft play, minimum drive overlap 0.05 0.05 0.3 5.2
+outboard offsets, shaft play, minimum drive overlap -0.05 -0.05 0.1 5.4
+outboard offsets, shaft play, minimum drive overlap -0.05 0.05 0.2 5.3
+outboard offsets, shaft play, minimum drive overlap 0.05 -0.05 0.2 5.3
+Outward-seated 0.30 travel. Spring length 5.727 to 6.027.
+Shell interval 0 6.85 drop / installed lower bound 10.4713
+Shell interval 6.85 12.2 drop / installed lower bound 8.8596
+Shell interval 12.2 13 drop / installed lower bound 8.8868
+Shell interval 12.9 16 drop / installed lower bound 4.8041
+Shell interval 16 32.9 drop / installed lower bound 0.3444
+gear offset, poses, min and max running gap 0.05 103 0.17107 0.2583
+gear offset, poses, min and max running gap 0.175 103 0.14327 0.23347
+gear offset, poses, min and max running gap 0.25 103 0.12746 0.19743
+gear offset, poses, min and max running gap 0.325 103 0.11069 0.16245
+gear offset, poses, min and max running gap 0.4 103 0.09284 0.13403
+gear offset, poses, min and max running gap 0.475 103 0.07394 0.0968
+gear offset, poses, min and max running gap 0.6 103 0.019 0.05468
+V175 wheel envelope -1 1.435
+V175 wheel envelope 1 1.435
+Screw pocket and outer hardware clear. Spring force, coil bind and printed sliding fit untested.
+V175 inner face and sleeve stand-off 33.0 0.14999999999999858
+shell to round extension -1 30.35 14.55266
+shell to round extension -1 30.65 14.55266
+shell to round extension -1 32.85 14.552669999999999
+shell to round extension 1 30.35 14.55266
+shell to round extension 1 30.65 14.55266
+shell to round extension 1 32.85 14.552669999999999
+Wheel hex free span 2.40 -> 0.15. Locator movement +0.050. Physical testing pending.
+Larger shift trial: extreme gear position, peak tooth overlap mm3 0.65 2.7320921397527235e-05
+Larger shift trial: extreme gear position, peak tooth overlap mm3 0.7 0.006867930042976938
