@@ -1,5 +1,12 @@
 # 24 · Front bi-cone gear
 
+## December 30 • Trial H • Floating hex and original V106
+
+[Two sleeves and one shaft](../tools/rear-sleeves/floating/Rear-H-2-Sleeves-Hex.zip) · [Assembly](../tools/rear-sleeves/floating/START-HERE.md) · [Checks](../tools/rear-sleeves/floating/final.txt)
+
+Use with E chassis, F caps, original 14T gear, headless M2×3, Ø6 spring and only the gear-side V105 cup. The other spring end seats directly on the sleeve to clear the mount. The 34.20 mm bar has a Ø2.25 × 1.10 locator pocket 13.53 mm from the spring end. Travel is 0.30 mm with bearings seated outward, 0.20 centered and 0.10 inward. Engaged nominal gear offset +0.425. Verified closed parts, 3MF layout, shell envelope and 721 mesh samples. Confirm real spring compression, sliding fit, bearing seating and loaded engagement. Kit SHA256 971d88cf7d9e12a69c7efe55b979240452d9f00fbc2e19d0508a830b36ab4893.
+
+
 ## December 29 • Axle G for the E conversion
 
 [Single replacement axle](../tools/rear-sleeves/shift/Rear-Axle-G-14T-0.425mm.stl) · [Mesh checks](../tools/rear-sleeves/shift/checks.txt)
